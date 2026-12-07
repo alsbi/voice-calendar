@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-07T06:28:13Z",
+  "generated_at": "2026-12-07T12:27:15Z",
   "rows": [
     {
       "date": "2026-11-30",
@@ -14867,6 +14867,26 @@
     },
     {
       "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": "Kyoufu Collector",
+      "aliases": [
+        "Kyoufu Collector"
+      ],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-07",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -14885,6 +14905,26 @@
         "shikimori": 63098,
         "tvdb": 471609,
         "tvmaze": 92733
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Путешествие к Бессмертию",
+      "title_key": "путешествие к бессмертию",
+      "title_orig": "FanRen Xiu Xian Chuan",
+      "aliases": [
+        "FanRen Xiu Xian Chuan"
+      ],
+      "season": null,
+      "episode": 199,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8942289,
+        "imdb": "tt28512830",
+        "shikimori": 41219
       }
     },
     {
@@ -14930,6 +14970,50 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Арт-детективы",
+      "title_key": "арт детективы",
+      "title_orig": null,
+      "aliases": [
+        "Art Detectives"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8053538,
+        "imdb": "tt33045989",
+        "shikimori": null,
+        "tvdb": 454932,
+        "tvmaze": 79884
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Йеллоустоун: Маршалы",
+      "title_key": "йеллоустоун маршалы",
+      "title_orig": null,
+      "aliases": [
+        "Marshals"
+      ],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8251367,
+        "imdb": "tt36849871",
+        "shikimori": null,
+        "tvdb": 463433,
+        "tvmaze": 84526
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Позолоченный век",
       "title_key": "позолоченный век",
       "title_orig": null,
@@ -14950,6 +15034,72 @@
     {
       "date": "2026-12-07",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Самые обычные мужики",
+      "title_key": "самые обычные мужики",
+      "title_orig": null,
+      "aliases": [
+        "Universal Basic Guys"
+      ],
+      "season": 3,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt23469464",
+        "shikimori": null,
+        "tvdb": 426957,
+        "tvmaze": 65072
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": null,
+      "aliases": [
+        "The Simpsons"
+      ],
+      "season": 38,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Следопыт",
+      "title_key": "следопыт",
+      "title_orig": null,
+      "aliases": [
+        "Tracker"
+      ],
+      "season": 4,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 455370,
+        "imdb": "tt3818582",
+        "shikimori": null,
+        "tvdb": 428433,
+        "tvmaze": 63192
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
       "studio": "DorimЭ",
       "studio_key": "dorimэ",
       "title": "Летние каникулы",
@@ -14965,6 +15115,24 @@
         "kinopoisk": 5212978,
         "imdb": "tt47596978",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Flarrow Films",
+      "studio_key": "flarrow films",
+      "title": "Кресло-танк",
+      "title_key": "кресло танк",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15064247,
+        "imdb": "tt43691394",
+        "shikimori": 63751
       }
     },
     {
@@ -15136,6 +15304,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": "灵武大陆",
+      "aliases": [],
+      "season": null,
+      "episode": 240,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Непревзойдённый духовный император",
       "title_key": "непревзойденный духовный император",
       "title_orig": "无上神帝",
@@ -15200,6 +15386,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Противостоящий небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": "逆天至尊",
+      "aliases": [],
+      "season": null,
+      "episode": 574,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Рассекая небеса",
       "title_key": "рассекая небеса",
       "title_orig": "一斩苍穹",
@@ -15243,6 +15447,132 @@
         "kinopoisk": 11280734,
         "imdb": "tt32582999",
         "shikimori": 56854
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Кубик в Кубе",
+      "studio_key": "кубик в кубе",
+      "title": "ТЕЛО",
+      "title_key": "тело",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1043580,
+        "imdb": "tt6594854",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Кубик в Кубе",
+      "studio_key": "кубик в кубе",
+      "title": "ТЕЛО",
+      "title_key": "тело",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1043580,
+        "imdb": "tt6594854",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Кубик в Кубе",
+      "studio_key": "кубик в кубе",
+      "title": "ТЕЛО",
+      "title_key": "тело",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1043580,
+        "imdb": "tt6594854",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "kind": "fact",
+      "studio": "Кубик в Кубе",
+      "studio_key": "кубик в кубе",
+      "title": "ТЕЛО",
+      "title_key": "тело",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1043580,
+        "imdb": "tt6594854",
+        "shikimori": null
       }
     },
     {
@@ -17709,7 +18039,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 240,
+      "episode": 241,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17795,7 +18125,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 574,
+      "episode": 575,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -19816,6 +20146,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [
+        "izdaleka sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Кресло-танк",
       "title_key": "кресло танк",
       "title_orig": null,
@@ -19836,6 +20186,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Несмотря на то, что я очень робкая благородная девушка, я приняла пари от своего хитрого жениха",
+      "title_key": "несмотря на то что я очень робкая благородная девушка я приняла пари от своего хитрого жениха",
+      "title_orig": null,
+      "aliases": [
+        "nesmotrja na to chto ja ochen robkaja blagorodnaja devushka ja prinjala pari ot svoego hitrogo zheniha sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15082184,
+        "imdb": "tt43691418",
+        "shikimori": 62753
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Операция: Семейка Ёдзакура",
       "title_key": "операция семейка едзакура",
       "title_orig": null,
@@ -19849,6 +20219,26 @@
         "kinopoisk": null,
         "imdb": "tt31131310",
         "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": null,
+      "aliases": [
+        "otel dlja neljudej sezon 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35995459",
+        "shikimori": 60260
       }
     },
     {
@@ -19906,6 +20296,22 @@
         "imdb": "tt3105422",
         "shikimori": 18689
       }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": null,
+      "aliases": [
+        "ja ochnulsja buduchi pilotom silnejshego kosmicheskogo korablja a potomu reshil stat mezhgalakticheskim naemnikom sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-14",
@@ -19977,7 +20383,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 241,
+      "episode": 242,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20027,7 +20433,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 575,
+      "episode": 576,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -20048,6 +20454,62 @@
       "episode": 22,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Драконий жемчуг: Супер — Бирус",
+      "title_key": "драконий жемчуг супер бирус",
+      "title_orig": null,
+      "aliases": [
+        "drakonij zhemchug super birus sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39395275",
+        "shikimori": 63367
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Непревзойденный царь небес",
+      "title_key": "непревзойденный царь небес",
+      "title_orig": null,
+      "aliases": [
+        "neprevzojdennyj car nebes sezon 3 2021 1080 hd"
+      ],
+      "season": 3,
+      "episode": 537,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Покемон (2023)",
+      "title_key": "покемон 2023",
+      "title_orig": null,
+      "aliases": [
+        "pokemon 2023 sezon 1"
+      ],
+      "season": 1,
+      "episode": 161,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5354401,
+        "imdb": "tt26692417",
+        "shikimori": 53876
+      }
     },
     {
       "date": "2026-12-15",
@@ -20493,7 +20955,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 242,
+      "episode": 243,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20579,7 +21041,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 576,
+      "episode": 577,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -21073,7 +21535,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 243,
+      "episode": 244,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21123,7 +21585,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 577,
+      "episode": 578,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -21493,7 +21955,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 244,
+      "episode": 245,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21579,7 +22041,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 578,
+      "episode": 579,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -21991,7 +22453,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 245,
+      "episode": 246,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22041,7 +22503,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 579,
+      "episode": 580,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -22331,7 +22793,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 246,
+      "episode": 247,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22417,7 +22879,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 580,
+      "episode": 581,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -22755,7 +23217,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 247,
+      "episode": 248,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22805,7 +23267,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 581,
+      "episode": 582,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
