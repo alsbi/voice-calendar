@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-08T12:27:14Z",
+  "generated_at": "2026-12-08T18:28:19Z",
   "rows": [
     {
       "date": "2026-12-01",
@@ -8060,6 +8060,8 @@
       "episode": null,
       "type": "movie",
       "ids": {
+        "kinopoisk": 5428398,
+        "imdb": "tt28776190",
         "shikimori": 52347
       }
     },
@@ -13291,6 +13293,24 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Авария",
@@ -13414,6 +13434,26 @@
     },
     {
       "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-08",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -13430,6 +13470,48 @@
         "kinopoisk": null,
         "imdb": "tt41295083",
         "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": "Fool Night",
+      "aliases": [
+        "Fool Night"
+      ],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
       }
     },
     {
@@ -13630,6 +13712,50 @@
     },
     {
       "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": "Nia Liston: The Merciless Maiden",
+      "aliases": [
+        "Nia Liston: The Merciless Maiden"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41296544",
+        "shikimori": 63382,
+        "tvdb": 473266,
+        "tvmaze": 94674
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью",
+      "title_key": "изгнанный читер чародей наслаждается беззаботной второй жизнью",
+      "title_orig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "aliases": [
+        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691412",
+        "shikimori": null,
+        "tvdb": 473642,
+        "tvmaze": 94499
+      }
+    },
+    {
+      "date": "2026-12-08",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -13655,6 +13781,26 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Красная река",
+      "title_key": "красная река",
+      "title_orig": "Sora wa Akai Kawa no Hotori",
+      "aliases": [
+        "Sora wa Akai Kawa no Hotori"
+      ],
+      "season": null,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41278592",
+        "shikimori": 63489
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Пожиратель звёзд",
       "title_key": "пожиратель звезд",
       "title_orig": "Tunshi Xingkong",
@@ -13668,6 +13814,28 @@
         "kinopoisk": 4519776,
         "imdb": "tt17050076",
         "shikimori": 44218
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Грех",
+      "title_key": "грех",
+      "title_orig": null,
+      "aliases": [
+        "Hriech"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt28074857",
+        "shikimori": 63051,
+        "tvdb": 481950,
+        "tvmaze": 93888
       }
     },
     {
@@ -13845,6 +14013,26 @@
       "kind": "fact",
       "studio": "DorimЭ",
       "studio_key": "dorimэ",
+      "title": "Вступительный экзамен",
+      "title_key": "вступительный экзамен",
+      "title_orig": null,
+      "aliases": [
+        "Подмена - 5"
+      ],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43360421",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "DorimЭ",
+      "studio_key": "dorimэ",
       "title": "Жаркое прощание",
       "title_key": "жаркое прощание",
       "title_orig": null,
@@ -13953,6 +14141,24 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "Jaskier",
       "studio_key": "jaskier",
       "title": "ЧЁРНЫЕ СЕРДЦА. ВЕСЬ 2 СЕЗОН",
@@ -13963,6 +14169,28 @@
       "episode": null,
       "type": "movie",
       "ids": {}
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Гордость и предубеждение",
+      "title_key": "гордость и предубеждение",
+      "title_orig": "Pride and Prejudice",
+      "aliases": [
+        "Pride and Prejudice"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 843689,
+        "imdb": "tt4284162",
+        "shikimori": null,
+        "tvdb": 462458,
+        "tvmaze": 84008
+      }
     },
     {
       "date": "2026-12-08",
@@ -19555,6 +19783,80 @@
     {
       "date": "2026-12-15",
       "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Не слишком ли ты сладкая, Бог соли Сато?",
+      "title_key": "не слишком ли ты сладкая бог соли сато",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15070760,
+        "imdb": "tt43691365",
+        "shikimori": 63754
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью",
+      "title_key": "изгнанный читер чародей наслаждается беззаботной второй жизнью",
+      "title_orig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "aliases": [
+        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691412",
+        "shikimori": null,
+        "tvdb": 473642,
+        "tvmaze": 94499
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+      "aliases": [
+        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Бегущий по лезвию 2099",
@@ -19727,6 +20029,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Безжалостная леди Ния Листон",
+      "title_key": "безжалостная леди ния листон",
+      "title_orig": null,
+      "aliases": [
+        "bezzhalostnaja ledi nija liston sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14563654,
+        "imdb": "tt41296544",
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Боевой мастер",
       "title_key": "боевой мастер",
       "title_orig": null,
@@ -19741,6 +20063,62 @@
         "imdb": null,
         "shikimori": null
       }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": null,
+      "aliases": [
+        "vechnaja volja sezon 4"
+      ],
+      "season": 4,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Взбодритесь, пони: Полный аншлаг!",
+      "title_key": "взбодритесь пони полный аншлаг",
+      "title_orig": null,
+      "aliases": [
+        "vzbodrites poni polnyj anshlag sezon 1"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt46066849",
+        "shikimori": 64867
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью",
+      "title_key": "изгнанный читер чародей наслаждается беззаботной второй жизнью",
+      "title_orig": null,
+      "aliases": [
+        "izgnannyj chiter charodej naslazhdaetsja bezzabotnoj vtoroj zhiznju sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-15",
@@ -19798,6 +20176,26 @@
         "kinopoisk": 9114286,
         "imdb": "tt33501934",
         "shikimori": 59953
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [
+        "fantazii rechnyh zavodej sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
       }
     },
     {
