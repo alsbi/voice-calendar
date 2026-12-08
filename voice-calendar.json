@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-08T06:26:42Z",
+  "generated_at": "2026-12-08T12:27:14Z",
   "rows": [
     {
       "date": "2026-12-01",
@@ -4914,26 +4914,6 @@
         "kinopoisk": 11733091,
         "imdb": "tt41743360",
         "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Ледяная стена",
-      "title_key": "ледяная стена",
-      "title_orig": null,
-      "aliases": [
-        "ledjanaja stena"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13837656,
-        "imdb": "tt39123061",
-        "shikimori": 60852
       }
     },
     {
@@ -13673,6 +13653,26 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Пожиратель звёзд",
+      "title_key": "пожиратель звезд",
+      "title_orig": "Tunshi Xingkong",
+      "aliases": [
+        "Tunshi Xingkong"
+      ],
+      "season": null,
+      "episode": 253,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4519776,
+        "imdb": "tt17050076",
+        "shikimori": 44218
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
       "title": "Клиника святого Дэниса",
@@ -13717,6 +13717,132 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийства в одном здании",
+      "title_key": "убийства в одном здании",
+      "title_orig": null,
+      "aliases": [
+        "Only Murders in the Building"
+      ],
+      "season": 6,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4295380,
+        "imdb": "tt12851524",
+        "shikimori": null,
+        "tvdb": 399959,
+        "tvmaze": 48830
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийства в одном здании",
+      "title_key": "убийства в одном здании",
+      "title_orig": null,
+      "aliases": [
+        "Only Murders in the Building"
+      ],
+      "season": 6,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4295380,
+        "imdb": "tt12851524",
+        "shikimori": null,
+        "tvdb": 399959,
+        "tvmaze": 48830
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "ФБР",
+      "title_key": "фбр",
+      "title_orig": null,
+      "aliases": [
+        "FBI"
+      ],
+      "season": 9,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 277963,
+        "imdb": "tt0058801",
+        "shikimori": null,
+        "tvdb": 350071,
+        "tvmaze": 32158
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ферма",
+      "title_key": "ферма",
+      "title_orig": null,
+      "aliases": [
+        "Homestead"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt33484648",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "ЦРУ",
+      "title_key": "цру",
+      "title_orig": null,
+      "aliases": [
+        "CIA"
+      ],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11054388,
+        "imdb": "tt35515227",
+        "shikimori": null,
+        "tvdb": 462856,
+        "tvmaze": 82211
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Песнь ночных сов",
+      "title_key": "песнь ночных сов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4747023,
+        "imdb": "tt15975122",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "DorimЭ",
       "studio_key": "dorimэ",
       "title": "Жаркое прощание",
@@ -13732,6 +13858,24 @@
         "kinopoisk": null,
         "imdb": "tt39375461",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
       }
     },
     {
@@ -14037,6 +14181,34 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Сигнал 2",
+      "title_key": "сигнал 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Сигнал 2",
+      "title_key": "сигнал 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
       "title": "Киберпанк: Бегущие по краю 2",
@@ -14052,6 +14224,26 @@
         "kinopoisk": 2000102,
         "imdb": "tt12590266",
         "shikimori": 61990
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [
+        "ledjanaja stena"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
       }
     },
     {
