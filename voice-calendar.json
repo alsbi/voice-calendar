@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-08T00:28:44Z",
+  "generated_at": "2026-12-08T06:26:42Z",
   "rows": [
     {
       "date": "2026-12-01",
@@ -61,20 +61,6 @@
         "tvdb": 460319,
         "tvmaze": 89972
       }
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Я перевоплотился в гоблина, вопросы есть?",
-      "title_key": "я перевоплотился в гоблина вопросы есть",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
     },
     {
       "date": "2026-12-01",
@@ -2775,24 +2761,6 @@
         "kinopoisk": 4294422,
         "imdb": "tt13196080",
         "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Авария",
-      "title_key": "авария",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 471130,
-        "imdb": "tt1753465",
-        "shikimori": null
       }
     },
     {
@@ -13343,6 +13311,56 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Авария",
+      "title_key": "авария",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 471130,
+        "imdb": "tt1753465",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сигнал",
+      "title_key": "сигнал",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 965848,
+        "imdb": "tt5332206",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Я перевоплотился в гоблина, вопросы есть?",
+      "title_key": "я перевоплотился в гоблина вопросы есть",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "AniDub Online",
       "studio_key": "anidub online",
       "title": "Невероятные приключения ДжоДжо: Гонка «Стальной шар»",
@@ -13452,6 +13470,44 @@
         "kinopoisk": 14411895,
         "imdb": "tt44757191",
         "shikimori": 64326
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Токийские мстители: Арка Трёх Небожителей",
+      "title_key": "токийские мстители арка трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [
+        "Tokyo Revengers: Santen Sensou-hen"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Шальной последний босс явился! 2",
+      "title_key": "шальной последний босс явился 2",
+      "title_orig": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "aliases": [
+        "Yasei no Last Boss ga Arawareta! 2nd Season"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 63140
       }
     },
     {
@@ -13612,6 +13668,50 @@
         "shikimori": null,
         "tvdb": 473642,
         "tvmaze": 94499
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Клиника святого Дэниса",
+      "title_key": "клиника святого дэниса",
+      "title_orig": null,
+      "aliases": [
+        "St. Denis Medical"
+      ],
+      "season": 3,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5965210,
+        "imdb": "tt21433690",
+        "shikimori": null,
+        "tvdb": 435916,
+        "tvmaze": 63498
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Падение и взлет Реджи Динкинса",
+      "title_key": "падение и взлет реджи динкинса",
+      "title_orig": null,
+      "aliases": [
+        "The Fall and Rise of Reggie Dinkins"
+      ],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt36153709",
+        "shikimori": null,
+        "tvdb": 463588,
+        "tvmaze": 84605
       }
     },
     {
@@ -13823,6 +13923,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Владыка множества миров",
+      "title_key": "владыка множества миров",
+      "title_orig": "万界独尊",
+      "aliases": [],
+      "season": null,
+      "episode": 508,
+      "type": "series",
+      "ids": {
+        "shikimori": 48684
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Окутывая небеса",
       "title_key": "окутывая небеса",
       "title_orig": "遮天",
@@ -13855,6 +13971,20 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Повелитель бесстрашного духа",
+      "title_key": "повелитель бесстрашного духа",
+      "title_orig": "武神主宰",
+      "aliases": [],
+      "season": null,
+      "episode": 717,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Практикуя ци сто тысяч лет",
       "title_key": "практикуя ци сто тысяч лет",
       "title_orig": "炼气十万年",
@@ -13866,6 +13996,62 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Практикуя ци сто тысяч лет",
+      "title_key": "практикуя ци сто тысяч лет",
+      "title_orig": "炼气十万年",
+      "aliases": [],
+      "season": null,
+      "episode": 402,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8870185,
+        "imdb": "tt28210907",
+        "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Киберпанк: Бегущие по краю 2",
+      "title_key": "киберпанк бегущие по краю 2",
+      "title_orig": null,
+      "aliases": [
+        "kiberpank beguschie po kraju"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 2000102,
+        "imdb": "tt12590266",
+        "shikimori": 61990
       }
     },
     {
@@ -16848,7 +17034,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 508,
+      "episode": 509,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -16918,7 +17104,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 402,
+      "episode": 403,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -17938,7 +18124,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 717,
+      "episode": 718,
       "type": "series",
       "ids": {}
     },
@@ -18441,6 +18627,26 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Токийские мстители: Арка Трёх Небожителей",
+      "title_key": "токийские мстители арка трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [
+        "Tokyo Revengers: Santen Sensou-hen"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Шальной последний босс явился! 2",
       "title_key": "шальной последний босс явился 2",
       "title_orig": "Yasei no Last Boss ga Arawareta! 2nd Season",
@@ -18449,6 +18655,24 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 63140
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Шальной последний босс явился! 2",
+      "title_key": "шальной последний босс явился 2",
+      "title_orig": "Yasei no Last Boss ga Arawareta! 2nd Season",
+      "aliases": [
+        "Yasei no Last Boss ga Arawareta! 2nd Season"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "shikimori": 63140
@@ -19250,7 +19474,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 509,
+      "episode": 510,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -19284,7 +19508,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 718,
+      "episode": 719,
       "type": "series",
       "ids": {}
     },
@@ -19298,7 +19522,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 403,
+      "episode": 404,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -19850,7 +20074,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 510,
+      "episode": 511,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -19920,7 +20144,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 404,
+      "episode": 405,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -20076,7 +20300,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 719,
+      "episode": 720,
       "type": "series",
       "ids": {}
     },
@@ -20376,7 +20600,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 511,
+      "episode": 512,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -20410,7 +20634,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 720,
+      "episode": 721,
       "type": "series",
       "ids": {}
     },
@@ -20424,7 +20648,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 405,
+      "episode": 406,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -20836,7 +21060,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 512,
+      "episode": 513,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -20906,7 +21130,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 406,
+      "episode": 407,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -21028,7 +21252,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 721,
+      "episode": 722,
       "type": "series",
       "ids": {}
     },
@@ -21280,7 +21504,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 513,
+      "episode": 514,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21314,7 +21538,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 722,
+      "episode": 723,
       "type": "series",
       "ids": {}
     },
@@ -21328,7 +21552,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 407,
+      "episode": 408,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -21636,7 +21860,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 514,
+      "episode": 515,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21706,7 +21930,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 408,
+      "episode": 409,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -21828,7 +22052,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 723,
+      "episode": 724,
       "type": "series",
       "ids": {}
     },
@@ -22074,7 +22298,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 515,
+      "episode": 516,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22108,7 +22332,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 724,
+      "episode": 725,
       "type": "series",
       "ids": {}
     },
@@ -22122,7 +22346,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 409,
+      "episode": 410,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
