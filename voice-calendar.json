@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-09T06:28:34Z",
+  "generated_at": "2026-12-09T12:26:59Z",
   "rows": [
     {
       "date": "2026-12-02",
@@ -11110,6 +11110,96 @@
     {
       "date": "2026-12-08",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Красная река",
+      "title_key": "красная река",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41278592",
+        "shikimori": 63489
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Окутывая небеса",
+      "title_key": "окутывая небеса",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 193,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7679842,
+        "imdb": "tt27617390",
+        "shikimori": 51289
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Тёмная машина",
+      "title_key": "темная машина",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390769",
+        "shikimori": 59415
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
@@ -12666,6 +12756,38 @@
     {
       "date": "2026-12-09",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Ранма 3",
+      "title_key": "ранма 3",
+      "title_orig": "Ranma ½ TV3",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Авария",
@@ -12809,6 +12931,26 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [
+        "Romelia Senki"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -12820,6 +12962,26 @@
       ],
       "season": null,
       "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [
+        "Romelia Senki"
+      ],
+      "season": null,
+      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -13182,6 +13344,134 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Лучшее лекарство",
+      "title_key": "лучшее лекарство",
+      "title_orig": null,
+      "aliases": [
+        "Best Medicine"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10644882,
+        "imdb": "tt36885662",
+        "shikimori": null,
+        "tvdb": 463505,
+        "tvmaze": 84556
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Макстон-холл",
+      "title_key": "макстон холл",
+      "title_orig": null,
+      "aliases": [
+        "Maxton Hall: The World Between Us"
+      ],
+      "season": 3,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5454228,
+        "imdb": "tt27792190",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Макстон-холл",
+      "title_key": "макстон холл",
+      "title_orig": null,
+      "aliases": [
+        "Maxton Hall: The World Between Us"
+      ],
+      "season": 3,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5454228,
+        "imdb": "tt27792190",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Морская полиция: Начало",
+      "title_key": "морская полиция начало",
+      "title_orig": null,
+      "aliases": [
+        "NCIS: Origins"
+      ],
+      "season": 3,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6266583,
+        "imdb": "tt30796986",
+        "shikimori": null,
+        "tvdb": 444350,
+        "tvmaze": 73811
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Морская полиция: Нью-Йорк",
+      "title_key": "морская полиция нью йорк",
+      "title_orig": null,
+      "aliases": [
+        "NCIS: New York"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 12080544,
+        "imdb": "tt41814550",
+        "shikimori": null,
+        "tvdb": 476836,
+        "tvmaze": 91405
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Морская полиция: Спецотдел",
+      "title_key": "морская полиция спецотдел",
+      "title_orig": null,
+      "aliases": [
+        "NCIS"
+      ],
+      "season": 24,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 251725,
+        "imdb": "tt0364845",
+        "shikimori": null,
+        "tvdb": 72108,
+        "tvmaze": 60
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Плохая обезьяна",
       "title_key": "плохая обезьяна",
       "title_orig": null,
@@ -13197,6 +13487,46 @@
         "shikimori": null,
         "tvdb": 408436,
         "tvmaze": 56778
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Проклятие острова Оук",
+      "title_key": "проклятие острова оук",
+      "title_orig": null,
+      "aliases": [
+        "The Curse of Oak Island"
+      ],
+      "season": 14,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 820519,
+        "imdb": "tt3455408",
+        "shikimori": null,
+        "tvdb": 276515,
+        "tvmaze": 1209
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Это путешествие",
+      "title_key": "это путешествие",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35437780",
+        "shikimori": 55514
       }
     },
     {
@@ -13238,6 +13568,26 @@
     {
       "date": "2026-12-09",
       "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Институт",
+      "title_key": "институт",
+      "title_orig": "Institute",
+      "aliases": [
+        "Institute"
+      ],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304327,
+        "imdb": "tt10946316",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
       "studio": "New Horizons",
       "studio_key": "new horizons",
       "title": "Маска вермильона",
@@ -13269,6 +13619,26 @@
         "kinopoisk": null,
         "imdb": "tt41295083",
         "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": "The Simpsons",
+      "aliases": [],
+      "season": 38,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
       }
     },
     {
@@ -13332,12 +13702,48 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Стать единственным бессмертным в мире после катаклизма",
+      "title_key": "стать единственным бессмертным в мире после катаклизма",
+      "title_orig": "混在末日，独自成仙",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Стражи гробниц",
       "title_key": "стражи гробниц",
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
       "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62218
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Стражи гробниц",
+      "title_key": "стражи гробниц",
+      "title_orig": "大夏守墓人",
+      "aliases": [],
+      "season": null,
+      "episode": 24,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -13402,6 +13808,20 @@
     {
       "date": "2026-12-09",
       "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Сигнал 2",
+      "title_key": "сигнал 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
       "studio": "Youkai Studio",
       "studio_key": "youkai studio",
       "title": "Играя роль старшей сестры",
@@ -13415,6 +13835,24 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 63396
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
       }
     },
     {
@@ -13674,6 +14112,20 @@
       }
     },
     {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "полукрекеры",
+      "studio_key": "полукрекеры",
+      "title": "Адсский босс",
+      "title_key": "адсский босс",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 14,
+      "type": "series",
+      "ids": {}
+    },
+    {
       "date": "2026-12-10",
       "kind": "expected",
       "studio": "AniLiberty",
@@ -13925,7 +14377,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 24,
+      "episode": 25,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14719,7 +15171,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 10,
+      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18493,7 +18945,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 11,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18511,7 +18963,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 25,
+      "episode": 26,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18617,7 +19069,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 26,
+      "episode": 27,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18879,7 +19331,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 12,
+      "episode": 13,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19557,7 +20009,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 13,
+      "episode": 14,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19575,7 +20027,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 27,
+      "episode": 28,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19661,7 +20113,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 28,
+      "episode": 29,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19879,7 +20331,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 14,
+      "episode": 15,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20467,7 +20919,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 15,
+      "episode": 16,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20485,7 +20937,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 29,
+      "episode": 30,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20577,7 +21029,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 30,
+      "episode": 31,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20717,7 +21169,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 16,
+      "episode": 17,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21309,7 +21761,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 17,
+      "episode": 18,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21327,7 +21779,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 31,
+      "episode": 32,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21397,7 +21849,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 32,
+      "episode": 33,
       "type": "series",
       "ids": {
         "kinopoisk": null,
