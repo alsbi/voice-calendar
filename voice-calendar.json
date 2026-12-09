@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-09T00:29:47Z",
+  "generated_at": "2026-12-09T06:28:34Z",
   "rows": [
     {
       "date": "2026-12-02",
@@ -226,94 +226,6 @@
         "kinopoisk": 4294422,
         "imdb": "tt13196080",
         "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
-      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 63382
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Игра в похищение",
-      "title_key": "игра в похищение",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 12557306,
-        "imdb": "tt42798488",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Красная река",
-      "title_key": "красная река",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41278592",
-        "shikimori": 63489
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Тёмная машина",
-      "title_key": "темная машина",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39390769",
-        "shikimori": 59415
-      }
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
       }
     },
     {
@@ -8809,6 +8721,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Копэн",
+      "title_key": "копэн",
+      "title_orig": null,
+      "aliases": [
+        "kopjen sezon 1"
+      ],
+      "season": 1,
+      "episode": 88,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt36270045",
+        "shikimori": 60534
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Кресло-танк",
       "title_key": "кресло танк",
       "title_orig": null,
@@ -10814,42 +10746,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Авария",
-      "title_key": "авария",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 471130,
-        "imdb": "tt1753465",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сигнал",
-      "title_key": "сигнал",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 965848,
-        "imdb": "tt5332206",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Я перевоплотился в гоблина, вопросы есть?",
       "title_key": "я перевоплотился в гоблина вопросы есть",
       "title_orig": null,
@@ -12769,6 +12665,130 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Авария",
+      "title_key": "авария",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 471130,
+        "imdb": "tt1753465",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Игра в похищение",
+      "title_key": "игра в похищение",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 12557306,
+        "imdb": "tt42798488",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Красная река",
+      "title_key": "красная река",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41278592",
+        "shikimori": 63489
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сигнал",
+      "title_key": "сигнал",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 965848,
+        "imdb": "tt5332206",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Тёмная машина",
+      "title_key": "темная машина",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390769",
+        "shikimori": 59415
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -12809,6 +12829,24 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+      ],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -12820,6 +12858,24 @@
       ],
       "season": null,
       "episode": 9,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+      ],
+      "season": null,
+      "episode": 10,
       "type": "series",
       "ids": {
         "shikimori": 64503
@@ -13081,6 +13137,86 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Король гольфа",
+      "title_key": "король гольфа",
+      "title_orig": null,
+      "aliases": [
+        "Stick"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5511685,
+        "imdb": "tt31710249",
+        "shikimori": null,
+        "tvdb": 455562,
+        "tvmaze": 82227
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Куда пропала Ванда",
+      "title_key": "куда пропала ванда",
+      "title_orig": null,
+      "aliases": [
+        "Where's Wanda?"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6046390,
+        "imdb": "tt29011445",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Плохая обезьяна",
+      "title_key": "плохая обезьяна",
+      "title_orig": null,
+      "aliases": [
+        "Bad Monkey"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4527030,
+        "imdb": "tt15203646",
+        "shikimori": null,
+        "tvdb": 408436,
+        "tvmaze": 56778
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Операция: Семейка Ёдзакура 2",
+      "title_key": "операция семейка едзакура 2",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2",
+      "aliases": [],
+      "season": null,
+      "episode": 21,
+      "type": "series",
+      "ids": {
+        "shikimori": 60055
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
@@ -13097,6 +13233,42 @@
         "kinopoisk": null,
         "imdb": "tt32813343",
         "shikimori": 59204
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
       }
     },
     {
@@ -13178,6 +13350,24 @@
       "kind": "fact",
       "studio": "SHIZA Project",
       "studio_key": "shiza project",
+      "title": "Взбодритесь, пони: Полный аншлаг!",
+      "title_key": "взбодритесь пони полный аншлаг",
+      "title_orig": "Umayuru: Full Gate!",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt46066849",
+        "shikimori": 64867
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
       "title": "Магический исследователь",
       "title_key": "магический исследователь",
       "title_orig": "Magical★Explorer",
@@ -13207,6 +13397,24 @@
       "type": "series",
       "ids": {
         "shikimori": 63712
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Играя роль старшей сестры",
+      "title_key": "играя роль старшей сестры",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 63396
       }
     },
     {
@@ -18142,6 +18350,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Полицейский-экстрасенс Тёдзё!",
+      "title_key": "полицейский экстрасенс тедзе",
+      "title_orig": null,
+      "aliases": [
+        "policejskij jekstrasens tedze sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691391",
+        "shikimori": 62696
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Проект воспитания девочек-волшебниц",
       "title_key": "проект воспитания девочек волшебниц",
       "title_orig": null,
@@ -18193,6 +18421,26 @@
         "kinopoisk": 9114286,
         "imdb": "tt33501934",
         "shikimori": 59953
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Тёмная машина",
+      "title_key": "темная машина",
+      "title_orig": null,
+      "aliases": [
+        "temnaja mashina sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390769",
+        "shikimori": 59415
       }
     },
     {
@@ -18269,6 +18517,26 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62218
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Не слишком ли ты сладкая, Бог соли Сато?",
+      "title_key": "не слишком ли ты сладкая бог соли сато",
+      "title_orig": null,
+      "aliases": [
+        "ne slishkom li ty sladkaja bog soli sato sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15070760,
+        "imdb": "tt43691365",
+        "shikimori": 63754
       }
     },
     {
