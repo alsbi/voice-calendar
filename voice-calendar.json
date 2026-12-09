@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-09T12:26:59Z",
+  "generated_at": "2026-12-09T18:26:57Z",
   "rows": [
     {
       "date": "2026-12-02",
@@ -1064,7 +1064,7 @@
       "episode": 4,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 10646408,
         "imdb": "tt36153709",
         "shikimori": null,
         "tvdb": 463588,
@@ -1563,7 +1563,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15516473,
         "imdb": "tt39463366",
         "shikimori": 50029,
         "tvdb": 480830,
@@ -1585,7 +1585,7 @@
       "episode": 2,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15516473,
         "imdb": "tt39463366",
         "shikimori": 50029,
         "tvdb": 480830,
@@ -1607,7 +1607,7 @@
       "episode": 3,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15516473,
         "imdb": "tt39463366",
         "shikimori": 50029,
         "tvdb": 480830,
@@ -1629,7 +1629,7 @@
       "episode": 4,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15516473,
         "imdb": "tt39463366",
         "shikimori": 50029,
         "tvdb": 480830,
@@ -8343,168 +8343,6 @@
     {
       "date": "2026-12-06",
       "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Одолженная магия",
-      "title_key": "одолженная магия",
-      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
-      "aliases": [],
-      "season": 1,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650419",
-        "shikimori": 62922
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
       "studio": "КОМНАТА ДИДИ",
       "studio_key": "комната диди",
       "title": "Голубая шкатулка 2 сезон  / Ao no Hako season 2",
@@ -11402,7 +11240,7 @@
       "episode": 5,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 10646408,
         "imdb": "tt36153709",
         "shikimori": null,
         "tvdb": 463588,
@@ -12911,6 +12749,24 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -12994,6 +12850,26 @@
       "kind": "fact",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": "Kanata kara",
+      "aliases": [
+        "Kanata kara"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Операция: Семейка Ёдзакура 2. Часть 2",
       "title_key": "операция семейка едзакура 2 часть 2",
       "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
@@ -13081,6 +12957,26 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": "Gensou Suikoden",
+      "aliases": [
+        "Gensou Suikoden"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -13092,6 +12988,26 @@
       ],
       "season": null,
       "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": "Gensou Suikoden",
+      "aliases": [
+        "Gensou Suikoden"
+      ],
+      "season": null,
+      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -13239,6 +13155,44 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Детектив уже мёртв",
+      "title_key": "детектив уже мертв",
+      "title_orig": "Tantei wa Mou, Shindeiru. Season 2",
+      "aliases": [
+        "Tantei wa Mou, Shindeiru. Season 2"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Магия вернувшегося должна быть особенной",
+      "title_key": "магия вернувшегося должна быть особенной",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -13255,6 +13209,46 @@
         "kinopoisk": 5425339,
         "imdb": "tt28313387",
         "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "О моём перерождении в меч",
+      "title_key": "о моем перерождении в меч",
+      "title_orig": "Tensei shitara Ken deshita II",
+      "aliases": [
+        "Tensei shitara Ken deshita II"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4903753,
+        "imdb": "tt15483602",
+        "shikimori": 49891
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сасаки и Пи",
+      "title_key": "сасаки и пи",
+      "title_orig": "Sasaki to Pii-chan Season 2",
+      "aliases": [
+        "Sasaki to Pii-chan Season 2"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 27524116,
+        "imdb": "tt27524116",
+        "shikimori": 52482
       }
     },
     {
@@ -13279,6 +13273,26 @@
     },
     {
       "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сильнейшая ведьма в мире стартовала",
+      "title_key": "сильнейшая ведьма в мире стартовала",
+      "title_orig": "Sekai Saikyou no Majo, Hajimemashita",
+      "aliases": [
+        "Sekai Saikyou no Majo, Hajimemashita"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14670340,
+        "imdb": "tt43691408",
+        "shikimori": 64084
+      }
+    },
+    {
+      "date": "2026-12-09",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -13295,6 +13309,206 @@
         "kinopoisk": 14670340,
         "imdb": "tt43691408",
         "shikimori": 64084
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Закон Алисии",
+      "title_key": "закон алисии",
+      "title_orig": null,
+      "aliases": [
+        "Alicia's Law"
+      ],
+      "season": 1,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390491",
+        "shikimori": null
       }
     },
     {
@@ -13568,6 +13782,46 @@
     {
       "date": "2026-12-09",
       "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "У моего босса определенные вкусы",
+      "title_key": "у моего босса определенные вкусы",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14897951,
+        "imdb": "tt50828583",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Бегущий по лезвию 2099",
+      "title_key": "бегущий по лезвию 2099",
+      "title_orig": "Blade Runner 2099",
+      "aliases": [
+        "Blade Runner 2099"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4855987,
+        "imdb": "tt18224594",
+        "shikimori": null,
+        "tvdb": 424855,
+        "tvmaze": 60458
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
       "studio": "LostFilm",
       "studio_key": "lostfilm",
       "title": "Институт",
@@ -13583,6 +13837,24 @@
         "kinopoisk": 1304327,
         "imdb": "tt10946316",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
       }
     },
     {
@@ -13651,6 +13923,22 @@
       "title_orig": null,
       "aliases": [
         "Menashe"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Чёрный шар",
+      "title_key": "черный шар",
+      "title_orig": null,
+      "aliases": [
+        "La bola negra"
       ],
       "season": null,
       "episode": null,
@@ -13842,6 +14130,24 @@
       "kind": "fact",
       "studio": "Youkai Studio",
       "studio_key": "youkai studio",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
       "title": "Ночь дурака",
       "title_key": "ночь дурака",
       "title_orig": null,
@@ -13871,6 +14177,186 @@
         "kinopoisk": null,
         "imdb": "tt39394153",
         "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
       }
     },
     {
@@ -14148,6 +14634,26 @@
     {
       "date": "2026-12-10",
       "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": "Kanata kara",
+      "aliases": [
+        "Kanata kara"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
       "title": "FX Воин Куруми",
@@ -14215,6 +14721,24 @@
         "kinopoisk": null,
         "imdb": "tt43691398",
         "shikimori": 62615
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "У моего босса определенные вкусы",
+      "title_key": "у моего босса определенные вкусы",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14897951,
+        "imdb": "tt50828583",
+        "shikimori": null
       }
     },
     {
@@ -17036,7 +17560,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -17844,7 +18368,7 @@
       "episode": 2,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -18630,7 +19154,7 @@
       "episode": 3,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -18918,6 +19442,114 @@
     {
       "date": "2026-12-16",
       "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Детектив уже мёртв 2",
+      "title_key": "детектив уже мертв 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 52480
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "О моём перерождении в меч 2",
+      "title_key": "о моем перерождении в меч 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 53913
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Сасаки и Пи 2",
+      "title_key": "сасаки и пи 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 58518
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Магия вернувшегося должна быть особенной",
+      "title_key": "магия вернувшегося должна быть особенной",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сасаки и Пи",
+      "title_key": "сасаки и пи",
+      "title_orig": "Sasaki to Pii-chan Season 2",
+      "aliases": [
+        "Sasaki to Pii-chan Season 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 27524116,
+        "imdb": "tt27524116",
+        "shikimori": 52482
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сильнейшая ведьма в мире стартовала",
+      "title_key": "сильнейшая ведьма в мире стартовала",
+      "title_orig": "Sekai Saikyou no Majo, Hajimemashita",
+      "aliases": [
+        "Sekai Saikyou no Majo, Hajimemashita"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14670340,
+        "imdb": "tt43691408",
+        "shikimori": 64084
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Убийство Джонбенет Рэмси",
@@ -18930,7 +19562,7 @@
       "episode": 4,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -18976,6 +19608,24 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Детектив уже мертв",
+      "title_key": "детектив уже мертв",
+      "title_orig": null,
+      "aliases": [
+        "detektiv uzhe mertv sezon 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Не слишком ли ты сладкая, Бог соли Сато?",
       "title_key": "не слишком ли ты сладкая бог соли сато",
       "title_orig": null,
@@ -18989,6 +19639,66 @@
         "kinopoisk": 15070760,
         "imdb": "tt43691365",
         "shikimori": 63754
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Рыцари магии",
+      "title_key": "рыцари магии",
+      "title_orig": null,
+      "aliases": [
+        "rycari magii sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 352317,
+        "imdb": "tt0112057",
+        "shikimori": 435
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Сасаки и Пи",
+      "title_key": "сасаки и пи",
+      "title_orig": null,
+      "aliases": [
+        "sasaki i pi sezon 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 27524116,
+        "imdb": "tt27524116",
+        "shikimori": 52482
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Сильнейшая ведьма в мире стартовала",
+      "title_key": "сильнейшая ведьма в мире стартовала",
+      "title_orig": null,
+      "aliases": [
+        "silnejshaja vedma v mire startovala sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14670340,
+        "imdb": "tt43691408",
+        "shikimori": 64084
       }
     },
     {
@@ -19194,7 +19904,7 @@
       "episode": 5,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -19386,7 +20096,7 @@
       "episode": 6,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -19612,7 +20322,7 @@
       "episode": 7,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
@@ -19774,7 +20484,7 @@
       "episode": 8,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 6408655,
         "imdb": "tt31614143",
         "shikimori": null
       }
