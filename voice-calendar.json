@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-10T06:28:08Z",
+  "generated_at": "2026-12-10T12:26:40Z",
   "rows": [
     {
       "date": "2026-12-03",
@@ -11730,6 +11730,56 @@
     {
       "date": "2026-12-09",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Детектив уже мёртв 2",
+      "title_key": "детектив уже мертв 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 52480
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Магия вернувшегося должна быть особенной",
+      "title_key": "магия вернувшегося должна быть особенной",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Сасаки и Пи 2",
+      "title_key": "сасаки и пи 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 58518
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Детектив уже мёртв",
@@ -13634,6 +13684,26 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Бивис и Баттхед Майка Джаджа",
+      "title_key": "бивис и баттхед майка джаджа",
+      "title_orig": null,
+      "aliases": [
+        "Mike Judge's Beavis and Butt-Head"
+      ],
+      "season": 4,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5081207,
+        "imdb": "tt20859904",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Клиника",
       "title_key": "клиника",
       "title_orig": null,
@@ -13649,6 +13719,183 @@
         "shikimori": null,
         "tvdb": 465690,
         "tvmaze": 84836
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Первый брак Джорджи и Мэнди",
+      "title_key": "первый брак джорджи и мэнди",
+      "title_orig": null,
+      "aliases": [
+        "Georgie and Mandy's First Marriage"
+      ],
+      "season": 3,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5518151,
+        "imdb": "tt31589662",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство Джонбенет Рэмси",
+      "title_key": "убийство джонбенет рэмси",
+      "title_orig": null,
+      "aliases": [
+        "The Murder of JonBenet Ramsey"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6408655,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство Джонбенет Рэмси",
+      "title_key": "убийство джонбенет рэмси",
+      "title_orig": null,
+      "aliases": [
+        "The Murder of JonBenet Ramsey"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6408655,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство Джонбенет Рэмси",
+      "title_key": "убийство джонбенет рэмси",
+      "title_orig": null,
+      "aliases": [
+        "The Murder of JonBenet Ramsey"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6408655,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство Джонбенет Рэмси",
+      "title_key": "убийство джонбенет рэмси",
+      "title_orig": null,
+      "aliases": [
+        "The Murder of JonBenet Ramsey"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6408655,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство Джонбенет Рэмси",
+      "title_key": "убийство джонбенет рэмси",
+      "title_orig": null,
+      "aliases": [
+        "The Murder of JonBenet Ramsey"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6408655,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство Джонбенет Рэмси",
+      "title_key": "убийство джонбенет рэмси",
+      "title_orig": null,
+      "aliases": [
+        "The Murder of JonBenet Ramsey"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6408655,
+        "imdb": "tt31614143",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Эндрю Тейт: Токсичная империя",
+      "title_key": "эндрю тейт токсичная империя",
+      "title_orig": null,
+      "aliases": [
+        "Andrew Tate: Toxic Empire"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "tvdb": 485552,
+        "tvmaze": 95224
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Песнь ночных сов",
+      "title_key": "песнь ночных сов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4747023,
+        "imdb": "tt15975122",
+        "shikimori": 50346
       }
     },
     {
@@ -13715,6 +13962,38 @@
     },
     {
       "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "Jaskier",
+      "studio_key": "jaskier",
+      "title": "САСАКИ И ПИ. 2 СЕЗОН. 10 СЕРИЯ. ДУБЛЯЖ",
+      "title_key": "сасаки и пи 2 сезон 10 серия дубляж",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-10",
       "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
@@ -13729,6 +14008,28 @@
       "type": "series",
       "ids": {
         "shikimori": 64534
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Гордость и предубеждение",
+      "title_key": "гордость и предубеждение",
+      "title_orig": "Pride and Prejudice",
+      "aliases": [
+        "Pride and Prejudice"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 843689,
+        "imdb": "tt4284162",
+        "shikimori": null,
+        "tvdb": 462458,
+        "tvmaze": 84008
       }
     },
     {
