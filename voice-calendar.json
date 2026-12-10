@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-10T12:26:40Z",
+  "generated_at": "2026-12-10T18:27:06Z",
   "rows": [
     {
       "date": "2026-12-03",
@@ -1531,7 +1531,7 @@
       "episode": 21,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 9274469,
         "imdb": "tt35769369",
         "shikimori": 59517
       }
@@ -11164,7 +11164,7 @@
       "episode": 9,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 9274469,
         "imdb": "tt35769369",
         "shikimori": 59517
       }
@@ -13392,6 +13392,26 @@
     {
       "date": "2026-12-10",
       "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "Hotaru no Yomeiri"
+      ],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
       "studio": "AniBaza",
       "studio_key": "anibaza",
       "title": "Магия вернувшегося должна быть особенной 2",
@@ -13508,6 +13528,26 @@
       "episode": 1,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [
+        "Tempal: Item no Chikara"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
     },
     {
       "date": "2026-12-10",
@@ -13661,6 +13701,26 @@
     },
     {
       "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+      "title_key": "изгнанный реинкарнированный тяжелый рыцарь не имеет себе равных в знаниях игры",
+      "title_orig": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "aliases": [
+        "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru"
+      ],
+      "season": null,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13041489,
+        "imdb": "tt33334216",
+        "shikimori": 59741
+      }
+    },
+    {
+      "date": "2026-12-10",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -13677,6 +13737,86 @@
         "kinopoisk": 13041489,
         "imdb": "tt33334216",
         "shikimori": 59741
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": "Kanata kara",
+      "aliases": [
+        "Kanata kara"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": "Koori no Jouheki 2nd Season",
+      "aliases": [
+        "Koori no Jouheki 2nd Season"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Титосэ внутри бутылки рамунэ",
+      "title_key": "титосэ внутри бутылки рамунэ",
+      "title_orig": "Chitose-kun wa Ramune Bin no Naka",
+      "aliases": [
+        "Chitose-kun wa Ramune Bin no Naka"
+      ],
+      "season": null,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9274469,
+        "imdb": "tt35769369",
+        "shikimori": 59517
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": "Gensou Suikoden",
+      "aliases": [
+        "Gensou Suikoden"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
       }
     },
     {
@@ -13726,6 +13866,50 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Медики Чикаго",
+      "title_key": "медики чикаго",
+      "title_orig": null,
+      "aliases": [
+        "Chicago Med"
+      ],
+      "season": 12,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 913425,
+        "imdb": "tt4655480",
+        "shikimori": null,
+        "tvdb": 295640,
+        "tvmaze": 2246
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Омерта",
+      "title_key": "омерта",
+      "title_orig": null,
+      "aliases": [
+        "Omerta"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt44935554",
+        "shikimori": null,
+        "tvdb": 483180,
+        "tvmaze": 95651
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Первый брак Джорджи и Мэнди",
       "title_key": "первый брак джорджи и мэнди",
       "title_orig": null,
@@ -13738,6 +13922,144 @@
       "ids": {
         "kinopoisk": 5518151,
         "imdb": "tt31589662",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Поездка к северному сиянию",
+      "title_key": "поездка к северному сиянию",
+      "title_orig": null,
+      "aliases": [
+        "The Trip to the Northern Lights"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Поездка к северному сиянию",
+      "title_key": "поездка к северному сиянию",
+      "title_orig": null,
+      "aliases": [
+        "The Trip to the Northern Lights"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Поездка к северному сиянию",
+      "title_key": "поездка к северному сиянию",
+      "title_orig": null,
+      "aliases": [
+        "The Trip to the Northern Lights"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Поездка к северному сиянию",
+      "title_key": "поездка к северному сиянию",
+      "title_orig": null,
+      "aliases": [
+        "The Trip to the Northern Lights"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Поездка к северному сиянию",
+      "title_key": "поездка к северному сиянию",
+      "title_orig": null,
+      "aliases": [
+        "The Trip to the Northern Lights"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Поездка к северному сиянию",
+      "title_key": "поездка к северному сиянию",
+      "title_orig": null,
+      "aliases": [
+        "The Trip to the Northern Lights"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Пожарные Чикаго",
+      "title_key": "пожарные чикаго",
+      "title_orig": null,
+      "aliases": [
+        "Chicago Fire"
+      ],
+      "season": 15,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 669668,
+        "imdb": "tt2261391",
+        "shikimori": null,
+        "tvdb": 258541,
+        "tvmaze": 59
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Полиция Чикаго",
+      "title_key": "полиция чикаго",
+      "title_orig": null,
+      "aliases": [
+        "Chicago P.D."
+      ],
+      "season": 14,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 763776,
+        "imdb": "tt2805096",
         "shikimori": null
       }
     },
@@ -13866,6 +14188,138 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Убить медведя",
+      "title_key": "убить медведя",
+      "title_orig": null,
+      "aliases": [
+        "Matar a un oso"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38578088",
+        "shikimori": null,
+        "tvdb": 468224,
+        "tvmaze": 96204
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убить медведя",
+      "title_key": "убить медведя",
+      "title_orig": null,
+      "aliases": [
+        "Matar a un oso"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38578088",
+        "shikimori": null,
+        "tvdb": 468224,
+        "tvmaze": 96204
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убить медведя",
+      "title_key": "убить медведя",
+      "title_orig": null,
+      "aliases": [
+        "Matar a un oso"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38578088",
+        "shikimori": null,
+        "tvdb": 468224,
+        "tvmaze": 96204
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убить медведя",
+      "title_key": "убить медведя",
+      "title_orig": null,
+      "aliases": [
+        "Matar a un oso"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38578088",
+        "shikimori": null,
+        "tvdb": 468224,
+        "tvmaze": 96204
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убить медведя",
+      "title_key": "убить медведя",
+      "title_orig": null,
+      "aliases": [
+        "Matar a un oso"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38578088",
+        "shikimori": null,
+        "tvdb": 468224,
+        "tvmaze": 96204
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убить медведя",
+      "title_key": "убить медведя",
+      "title_orig": null,
+      "aliases": [
+        "Matar a un oso"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38578088",
+        "shikimori": null,
+        "tvdb": 468224,
+        "tvmaze": 96204
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Эндрю Тейт: Токсичная империя",
       "title_key": "эндрю тейт токсичная империя",
       "title_orig": null,
@@ -13979,6 +14433,22 @@
       "kind": "fact",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
+      "title": "Дядечка, которому нравятся милые вещи",
+      "title_key": "дядечка которому нравятся милые вещи",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 62907
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
       "title": "Коллекционер ужасов",
       "title_key": "коллекционер ужасов",
       "title_orig": null,
@@ -14008,6 +14478,42 @@
       "type": "series",
       "ids": {
         "shikimori": 64534
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Пожалуйста, простите моих младших братьев",
+      "title_key": "пожалуйста простите моих младших братьев",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41293320",
+        "shikimori": 63061
       }
     },
     {
@@ -14159,6 +14665,26 @@
     {
       "date": "2026-12-10",
       "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": "Fool Night",
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
       "studio": "SOFTBOX",
       "studio_key": "softbox",
       "title": "С девяти до шести",
@@ -14185,6 +14711,20 @@
       "aliases": [],
       "season": null,
       "episode": 8,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "Кубик в Кубе",
+      "studio_key": "кубик в кубе",
+      "title": "КАНК ПРО СИНЕМУ (Кино глазами Канк)",
+      "title_key": "канк про синему кино глазами канк",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
       "type": "series",
       "ids": {}
     },
@@ -18877,6 +19417,26 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [
+        "Tempal: Item no Chikara"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Военная хроника Ромелии",
       "title_key": "военная хроника ромелии",
       "title_orig": "Romelia Senki",
@@ -19030,6 +19590,24 @@
       "type": "series",
       "ids": {
         "shikimori": 58518
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "У моего босса определенные вкусы",
+      "title_key": "у моего босса определенные вкусы",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14897951,
+        "imdb": "tt50828583",
+        "shikimori": null
       }
     },
     {
@@ -19304,6 +19882,80 @@
         "kinopoisk": 14670340,
         "imdb": "tt43691408",
         "shikimori": 64084
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "FX Воин Куруми",
+      "title_key": "fx воин куруми",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43119470",
+        "shikimori": 63337
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Любовь по найму",
+      "title_key": "любовь по найму",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1111022,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Изгнанный реинкарнированный тяжёлый рыцарь не имеет себе равных в знаниях игры",
+      "title_key": "изгнанный реинкарнированный тяжелый рыцарь не имеет себе равных в знаниях игры",
+      "title_orig": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "aliases": [
+        "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru"
+      ],
+      "season": null,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13041489,
+        "imdb": "tt33334216",
+        "shikimori": 59741
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "expected",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Ледяная стена 2",
+      "title_key": "ледяная стена 2",
+      "title_orig": "Koori no Jouheki 2",
+      "aliases": [
+        "Koori no Jouheki 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 64534
       }
     },
     {
