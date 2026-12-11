@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-11T06:28:36Z",
+  "generated_at": "2026-12-11T12:28:49Z",
   "rows": [
     {
       "date": "2026-12-04",
@@ -10178,24 +10178,6 @@
     {
       "date": "2026-12-09",
       "kind": "fact",
-      "studio": "AniDub Online",
-      "studio_key": "anidub online",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "fact",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
       "title": "Аой Ашито 2",
@@ -13964,6 +13946,24 @@
     },
     {
       "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-11",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14026,6 +14026,24 @@
     },
     {
       "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "О моём перерождении в меч 2",
+      "title_key": "о моем перерождении в меч 2",
+      "title_orig": "Tensei Shitara Ken Deshita 2nd Season",
+      "aliases": [
+        "Tensei Shitara Ken Deshita 2nd Season"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 53913
+      }
+    },
+    {
+      "date": "2026-12-11",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14037,6 +14055,24 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 53913
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "О моём перерождении в меч 2",
+      "title_key": "о моем перерождении в меч 2",
+      "title_orig": "Tensei Shitara Ken Deshita 2nd Season",
+      "aliases": [
+        "Tensei Shitara Ken Deshita 2nd Season"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "shikimori": 53913
@@ -14263,6 +14299,160 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Алиса",
+      "title_key": "алиса",
+      "title_orig": null,
+      "aliases": [
+        "Alice"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304176,
+        "imdb": "tt12873628",
+        "shikimori": null,
+        "tvdb": 381466,
+        "tvmaze": 47348
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Алиса",
+      "title_key": "алиса",
+      "title_orig": null,
+      "aliases": [
+        "Alice"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304176,
+        "imdb": "tt12873628",
+        "shikimori": null,
+        "tvdb": 381466,
+        "tvmaze": 47348
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Алиса",
+      "title_key": "алиса",
+      "title_orig": null,
+      "aliases": [
+        "Alice"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304176,
+        "imdb": "tt12873628",
+        "shikimori": null,
+        "tvdb": 381466,
+        "tvmaze": 47348
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Бесчестие",
+      "title_key": "бесчестие",
+      "title_orig": null,
+      "aliases": [
+        "Infamia"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt40225961",
+        "shikimori": null,
+        "tvdb": 438514,
+        "tvmaze": 70494
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Декстер: Воскрешение",
+      "title_key": "декстер воскрешение",
+      "title_orig": null,
+      "aliases": [
+        "Dexter: Resurrection"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6058297,
+        "imdb": "tt33043892",
+        "shikimori": null,
+        "tvdb": 452595,
+        "tvmaze": 78665
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Долина соблазна",
+      "title_key": "долина соблазна",
+      "title_orig": null,
+      "aliases": [
+        "P-Valley"
+      ],
+      "season": 3,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1220026,
+        "imdb": "tt9340526",
+        "shikimori": null,
+        "tvdb": 356405,
+        "tvmaze": 19678
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Король Талсы",
+      "title_key": "король талсы",
+      "title_orig": null,
+      "aliases": [
+        "Tulsa King"
+      ],
+      "season": 4,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4760854,
+        "imdb": "tt16358384",
+        "shikimori": null,
+        "tvdb": 413215,
+        "tvmaze": 59344
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Навеки ваши",
       "title_key": "навеки ваши",
       "title_orig": null,
@@ -14297,6 +14487,94 @@
         "shikimori": 33908,
         "tvdb": 430654,
         "tvmaze": 66811
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Перси Джексон и Олимпийцы",
+      "title_key": "перси джексон и олимпийцы",
+      "title_orig": null,
+      "aliases": [
+        "Percy Jackson and the Olympians"
+      ],
+      "season": 3,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1384617,
+        "imdb": "tt12324366",
+        "shikimori": null,
+        "tvdb": 415151,
+        "tvmaze": 48108
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Перси Джексон и Олимпийцы",
+      "title_key": "перси джексон и олимпийцы",
+      "title_orig": null,
+      "aliases": [
+        "Percy Jackson and the Olympians"
+      ],
+      "season": 3,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1384617,
+        "imdb": "tt12324366",
+        "shikimori": null,
+        "tvdb": 415151,
+        "tvmaze": 48108
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Призраки",
+      "title_key": "призраки",
+      "title_orig": null,
+      "aliases": [
+        "Ghosts"
+      ],
+      "season": 6,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt34131978",
+        "shikimori": null,
+        "tvdb": 400267,
+        "tvmaze": 46573
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Призраки",
+      "title_key": "призраки",
+      "title_orig": null,
+      "aliases": [
+        "Ghosts"
+      ],
+      "season": 6,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt34131978",
+        "shikimori": null,
+        "tvdb": 400267,
+        "tvmaze": 46573
       }
     },
     {
@@ -14358,6 +14636,90 @@
       "ids": {
         "kinopoisk": 15305978,
         "imdb": "tt52101992",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийства под омелой",
+      "title_key": "убийства под омелой",
+      "title_orig": null,
+      "aliases": [
+        "Mistletoe Murders"
+      ],
+      "season": 3,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6428963,
+        "imdb": "tt32378211",
+        "shikimori": null,
+        "tvdb": 454545,
+        "tvmaze": 79867
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Шетланд",
+      "title_key": "шетланд",
+      "title_orig": null,
+      "aliases": [
+        "Shetland"
+      ],
+      "season": 11,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 743445,
+        "imdb": "tt2396135",
+        "shikimori": null,
+        "tvdb": 261109,
+        "tvmaze": 1852
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Элсбет",
+      "title_key": "элсбет",
+      "title_orig": null,
+      "aliases": [
+        "Elsbeth"
+      ],
+      "season": 4,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5364708,
+        "imdb": "tt26591110",
+        "shikimori": null,
+        "tvdb": 430543,
+        "tvmaze": 66869
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Тайный контракт ведьмы",
+      "title_key": "тайный контракт ведьмы",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
         "shikimori": null
       }
     },
@@ -14495,6 +14857,22 @@
         "kinopoisk": null,
         "imdb": "tt39394153",
         "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
       }
     },
     {
@@ -14700,6 +15078,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Некромант: Я катастрофа",
+      "title_key": "некромант я катастрофа",
+      "title_orig": "死灵法师！我即是天灾",
+      "aliases": [],
+      "season": null,
+      "episode": 43,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Непревзойдённый духовный император",
       "title_key": "непревзойденный духовный император",
       "title_orig": "无上神帝",
@@ -14779,6 +15175,80 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Падение и взлёт Реджи Динкинса",
+      "title_key": "падение и взлет реджи динкинса",
+      "title_orig": "The Fall and Rise of Reggie Dinkins",
+      "aliases": [
+        "The Fall and Rise of Reggie Dinkins",
+        "padenie i vzljot redzhi dinkinsa the fall and rise of reggie dinkins sezon 2"
+      ],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10646408,
+        "imdb": "tt36153709",
+        "shikimori": null,
+        "tvdb": 463588,
+        "tvmaze": 84605
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Преследуемый. В сетях Каморры",
+      "title_key": "преследуемый в сетях каморры",
+      "title_orig": "Der Gejagte - im Netz der Camorra",
+      "aliases": [
+        "Der Gejagte - im Netz der Camorra",
+        "presleduemyj v setyakh kamorry der gejagte im netz der camorra 2022"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Дядечка, которому нравятся милые вещи",
+      "title_key": "дядечка которому нравятся милые вещи",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 62907
       }
     },
     {
@@ -19631,7 +20101,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 43,
+      "episode": 44,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20635,7 +21105,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 44,
+      "episode": 45,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21477,7 +21947,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 45,
+      "episode": 46,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22279,7 +22749,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 46,
+      "episode": 47,
       "type": "series",
       "ids": {
         "kinopoisk": null,
