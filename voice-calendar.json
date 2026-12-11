@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-11T00:26:40Z",
+  "generated_at": "2026-12-11T06:28:36Z",
   "rows": [
     {
       "date": "2026-12-04",
@@ -36,60 +36,6 @@
         "kinopoisk": null,
         "imdb": "tt39394153",
         "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Волшебник ледяного клинка правит миром",
-      "title_key": "волшебник ледяного клинка правит миром",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5276007,
-        "imdb": "tt25531288",
-        "shikimori": 51711
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Ледяная стена",
-      "title_key": "ледяная стена",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13837656,
-        "imdb": "tt39123061",
-        "shikimori": 60852
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
-      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691398",
-        "shikimori": 62615
       }
     },
     {
@@ -12332,24 +12278,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Сасаки и Пи",
       "title_key": "сасаки и пи",
       "title_orig": null,
@@ -13964,6 +13892,78 @@
     },
     {
       "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Волшебник ледяного клинка правит миром",
+      "title_key": "волшебник ледяного клинка правит миром",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5276007,
+        "imdb": "tt25531288",
+        "shikimori": 51711
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
+      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691398",
+        "shikimori": 62615
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14261,6 +14261,109 @@
     {
       "date": "2026-12-11",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Навеки ваши",
+      "title_key": "навеки ваши",
+      "title_orig": null,
+      "aliases": [
+        "Eternally Yours"
+      ],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "tvdb": 476594,
+        "tvmaze": 78788
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ноктюрн",
+      "title_key": "ноктюрн",
+      "title_orig": null,
+      "aliases": [
+        "Nocturne"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 453163,
+        "imdb": "tt1957985",
+        "shikimori": 33908,
+        "tvdb": 430654,
+        "tvmaze": 66811
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Расследования мадам Блан",
+      "title_key": "расследования мадам блан",
+      "title_orig": null,
+      "aliases": [
+        "The Madame Blanc Mysteries"
+      ],
+      "season": 5,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt15499118",
+        "shikimori": null,
+        "tvdb": 410818,
+        "tvmaze": 53053
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тимберлейк",
+      "title_key": "тимберлейк",
+      "title_orig": null,
+      "aliases": [
+        "Timberlake"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15305978,
+        "imdb": "tt52101992",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тимберлейк",
+      "title_key": "тимберлейк",
+      "title_orig": null,
+      "aliases": [
+        "Timberlake"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15305978,
+        "imdb": "tt52101992",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
       "studio": "DorimЭ",
       "studio_key": "dorimэ",
       "title": "С девяти до шести",
@@ -14278,6 +14381,58 @@
         "shikimori": null,
         "tvdb": 473908,
         "tvmaze": 91455
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "О моём перерождении в меч 2",
+      "title_key": "о моем перерождении в меч 2",
+      "title_orig": "Tensei Shitara Ken Deshita 2",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 53913
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Фантазии речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": "Genso Suikoden",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
       }
     },
     {
@@ -19286,6 +19441,26 @@
         "kinopoisk": 13837656,
         "imdb": "tt39123061",
         "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Путешествие на поезде",
+      "title_key": "путешествие на поезде",
+      "title_orig": null,
+      "aliases": [
+        "puteshestvie na poezde sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691398",
+        "shikimori": 62615
       }
     },
     {
