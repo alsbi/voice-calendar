@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-11T12:28:49Z",
+  "generated_at": "2026-12-11T17:22:07Z",
   "rows": [
     {
       "date": "2026-12-04",
@@ -661,6 +661,9 @@
       "episode": 8,
       "type": "series",
       "ids": {
+        "kinopoisk": 14029992,
+        "imdb": "tt33078239",
+        "shikimori": null,
         "tvdb": 476594,
         "tvmaze": 78788
       }
@@ -12420,6 +12423,60 @@
     {
       "date": "2026-12-10",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Восставший против неба",
+      "title_key": "восставший против неба",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 37,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27517921",
+        "shikimori": 55745
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
+      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691398",
+        "shikimori": 62615
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Волшебник ледяного клинка правит миром",
@@ -14080,6 +14137,46 @@
     },
     {
       "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Псайрен",
+      "title_key": "псайрен",
+      "title_orig": "Psyren",
+      "aliases": [
+        "Psyren"
+      ],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14212190,
+        "imdb": "tt39181351",
+        "shikimori": 63098,
+        "tvdb": 471609,
+        "tvmaze": 92733
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AniLibria",
+      "studio_key": "anilibria",
+      "title": "Монолог фармацевта",
+      "title_key": "монолог фармацевта",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5258557,
+        "imdb": "tt26743760",
+        "shikimori": 54492
+      }
+    },
+    {
+      "date": "2026-12-11",
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
@@ -14195,6 +14292,48 @@
       "episode": 7,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons Crest",
+      "aliases": [
+        "Demons Crest"
+      ],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Монолог фармацевта",
+      "title_key": "монолог фармацевта",
+      "title_orig": "Kusuriya no Hitorigoto 3rd Season",
+      "aliases": [
+        "Kusuriya no Hitorigoto 3rd Season"
+      ],
+      "season": 3,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5258557,
+        "imdb": "tt26743760",
+        "shikimori": 54492
+      }
     },
     {
       "date": "2026-12-11",
@@ -14463,6 +14602,9 @@
       "episode": 9,
       "type": "series",
       "ids": {
+        "kinopoisk": 14029992,
+        "imdb": "tt33078239",
+        "shikimori": null,
         "tvdb": 476594,
         "tvmaze": 78788
       }
@@ -14604,6 +14746,26 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Среди ночной тишины",
+      "title_key": "среди ночной тишины",
+      "title_orig": null,
+      "aliases": [
+        "Wsrod nocnej ciszy"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15109482,
+        "imdb": "tt38961437",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Тимберлейк",
       "title_key": "тимберлейк",
       "title_orig": null,
@@ -14659,6 +14821,28 @@
         "shikimori": null,
         "tvdb": 454545,
         "tvmaze": 79867
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Шершни",
+      "title_key": "шершни",
+      "title_orig": null,
+      "aliases": [
+        "Yellowjackets"
+      ],
+      "season": 4,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1321182,
+        "imdb": "tt11041332",
+        "shikimori": null,
+        "tvdb": 399731,
+        "tvmaze": 36672
       }
     },
     {
@@ -14893,6 +15077,24 @@
         "kinopoisk": null,
         "imdb": "tt41293320",
         "shikimori": 63061
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
       }
     },
     {
@@ -15481,6 +15683,24 @@
         "kinopoisk": 8314105,
         "imdb": "tt32344704",
         "shikimori": 58811
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "fact",
+      "studio": "Ушастая озвучка",
+      "studio_key": "ушастая озвучка",
+      "title": "Раскопки",
+      "title_key": "раскопки",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 453208,
+        "imdb": "tt1148181",
+        "shikimori": null
       }
     },
     {
@@ -17686,6 +17906,28 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Псайрен",
+      "title_key": "псайрен",
+      "title_orig": "Psyren",
+      "aliases": [
+        "Psyren"
+      ],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14212190,
+        "imdb": "tt39181351",
+        "shikimori": 63098,
+        "tvdb": 471609,
+        "tvmaze": 92733
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Путь аса: Акт II 2. Часть 2",
       "title_key": "путь аса акт ii 2 часть 2",
       "title_orig": "Diamond no Ace: Act II Second Season Part 2",
@@ -19658,6 +19900,24 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Волшебник ледяного клинка правит миром 2",
+      "title_key": "волшебник ледяного клинка правит миром 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5276007,
+        "imdb": "tt25531288",
+        "shikimori": 64254
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Любовь по найму",
       "title_key": "любовь по найму",
       "title_orig": null,
@@ -19936,6 +20196,64 @@
     {
       "date": "2026-12-18",
       "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Монолог фармацевта 3",
+      "title_key": "монолог фармацевта 3",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61987
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Монолог фармацевта",
+      "title_key": "монолог фармацевта",
+      "title_orig": "Kusuriya no Hitorigoto 3rd Season",
+      "aliases": [
+        "Kusuriya no Hitorigoto 3rd Season"
+      ],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5258557,
+        "imdb": "tt26743760",
+        "shikimori": 54492
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons' Crest",
+      "aliases": [
+        "Demons' Crest"
+      ],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
       "title": "Некий ITEM тёмной стороны",
@@ -19951,6 +20269,26 @@
         "kinopoisk": null,
         "imdb": "tt41295083",
         "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Пожалуйста, простите моих младших братьев",
+      "title_key": "пожалуйста простите моих младших братьев",
+      "title_orig": "Uchi no Otouto-domo ga Sumimasen",
+      "aliases": [
+        "Uchi no Otouto-domo ga Sumimasen"
+      ],
+      "season": 1,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41293320",
+        "shikimori": 63061
       }
     },
     {
