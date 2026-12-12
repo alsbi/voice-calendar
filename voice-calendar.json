@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-12T06:26:43Z",
+  "generated_at": "2026-12-12T12:28:21Z",
   "rows": [
     {
       "date": "2026-12-05",
@@ -14113,6 +14113,26 @@
     {
       "date": "2026-12-12",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Синяя дорога",
+      "title_key": "синяя дорога",
+      "title_orig": "The Blue Road",
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9088290,
+        "imdb": "tt38336631",
+        "shikimori": null,
+        "tvdb": 460319,
+        "tvmaze": 89972
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Герб демонов",
@@ -14680,6 +14700,26 @@
     },
     {
       "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-12",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -14720,6 +14760,24 @@
     },
     {
       "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Тёмный демон: Водопад Кэгон в Никко",
+      "title_key": "темный демон водопад кэгон в никко",
+      "title_orig": "Tougen Anki: Nikko Kegon no Taki-hen",
+      "aliases": [
+        "Tougen Anki: Nikko Kegon no Taki-hen"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 63181
+      }
+    },
+    {
+      "date": "2026-12-12",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -14756,6 +14814,160 @@
         "kinopoisk": 13323555,
         "imdb": "tt33258199",
         "shikimori": 59644
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Благодетель",
+      "title_key": "благодетель",
+      "title_orig": null,
+      "aliases": [
+        "The Rainmaker"
+      ],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 842278,
+        "imdb": "tt3802668",
+        "shikimori": null,
+        "tvdb": 451143,
+        "tvmaze": 77768
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Голубая кровь: Бостон",
+      "title_key": "голубая кровь бостон",
+      "title_orig": null,
+      "aliases": [
+        "Boston Blue"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35826715",
+        "shikimori": null,
+        "tvdb": 460392,
+        "tvmaze": 82705
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Земля обетованная",
+      "title_key": "земля обетованная",
+      "title_orig": null,
+      "aliases": [
+        "Promised Land"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 329662,
+        "imdb": "tt0115325",
+        "shikimori": 33493,
+        "tvdb": 408611,
+        "tvmaze": 54382
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Земля обетованная",
+      "title_key": "земля обетованная",
+      "title_orig": null,
+      "aliases": [
+        "Promised Land"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 329662,
+        "imdb": "tt0115325",
+        "shikimori": 33493,
+        "tvdb": 408611,
+        "tvmaze": 54382
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Медовая ловушка",
+      "title_key": "медовая ловушка",
+      "title_orig": null,
+      "aliases": [
+        "Honey"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt36329495",
+        "shikimori": 63314,
+        "tvdb": 461881,
+        "tvmaze": 83585
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Страна пожаров",
+      "title_key": "страна пожаров",
+      "title_orig": null,
+      "aliases": [
+        "Fire Country"
+      ],
+      "season": 5,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4921784,
+        "imdb": "tt16098700",
+        "shikimori": null,
+        "tvdb": 420063,
+        "tvmaze": 60339
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Шериф округа",
+      "title_key": "шериф округа",
+      "title_orig": null,
+      "aliases": [
+        "Sheriff Country"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5934555,
+        "imdb": "tt32268630",
+        "shikimori": null,
+        "tvdb": 449708,
+        "tvmaze": 76568
       }
     },
     {
@@ -14836,6 +15048,26 @@
       "type": "series",
       "ids": {
         "shikimori": 63801
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Леон",
+      "title_key": "леон",
+      "title_orig": "Leon",
+      "aliases": [
+        "Leon"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 741323,
+        "imdb": "tt1623187",
+        "shikimori": null
       }
     },
     {
@@ -19075,6 +19307,24 @@
     {
       "date": "2026-12-18",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Тёмный демон: Водопад Кэгон в Никко",
+      "title_key": "темный демон водопад кэгон в никко",
+      "title_orig": "Tougen Anki: Nikko Kegon no Taki-hen",
+      "aliases": [
+        "Tougen Anki: Nikko Kegon no Taki-hen"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 63181
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
       "title": "Герб демонов",
@@ -19494,6 +19744,60 @@
         "kinopoisk": 8314105,
         "imdb": "tt32344704",
         "shikimori": 58811
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Путешествие к бессмертию 5",
+      "title_key": "путешествие к бессмертию 5",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 29,
+      "type": "series",
+      "ids": {
+        "shikimori": 63240
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
       }
     },
     {
