@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-12T00:26:43Z",
+  "generated_at": "2026-12-12T06:26:43Z",
   "rows": [
     {
       "date": "2026-12-05",
@@ -135,24 +135,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Герб демонов",
-      "title_key": "герб демонов",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 14411898,
-        "imdb": "tt41054228",
-        "shikimori": 63045
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Десять храбрецов Санада: Тени десяти ниндзя",
       "title_key": "десять храбрецов санада тени десяти ниндзя",
       "title_orig": null,
@@ -161,24 +143,6 @@
       "episode": null,
       "type": "movie",
       "ids": {}
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
     },
     {
       "date": "2026-12-05",
@@ -210,76 +174,6 @@
         "kinopoisk": null,
         "imdb": "tt41295083",
         "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Пожалуйста, простите моих младших братьев",
-      "title_key": "пожалуйста простите моих младших братьев",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41293320",
-        "shikimori": 63061
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Токийские мстители: Битва трёх небожителей",
-      "title_key": "токийские мстители битва трех небожителей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 4294422,
-        "imdb": "tt13196080",
-        "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Тёмный демон: Водопад Кэгон в Никко",
-      "title_key": "темный демон водопад кэгон в никко",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 63181
       }
     },
     {
@@ -1947,24 +1841,6 @@
       "type": "movie",
       "ids": {
         "shikimori": 59145
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Хороший партнер",
-      "title_key": "хороший партнер",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5900587,
-        "imdb": "tt32840498",
-        "shikimori": null
       }
     },
     {
@@ -14236,6 +14112,144 @@
     },
     {
       "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Монолог фармацевта",
+      "title_key": "монолог фармацевта",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5258557,
+        "imdb": "tt26743760",
+        "shikimori": 54492
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Пожалуйста, простите моих младших братьев",
+      "title_key": "пожалуйста простите моих младших братьев",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41293320",
+        "shikimori": 63061
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сага о Маленькой Девочке",
+      "title_key": "сага о маленькой девочке",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Тёмный демон: Водопад Кэгон в Никко",
+      "title_key": "темный демон водопад кэгон в никко",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63181
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Хороший партнер",
+      "title_key": "хороший партнер",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5900587,
+        "imdb": "tt32840498",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-12",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14822,6 +14836,50 @@
       "type": "series",
       "ids": {
         "shikimori": 63801
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Страйк",
+      "title_key": "страйк",
+      "title_orig": "Strike",
+      "aliases": [
+        "Strike"
+      ],
+      "season": 6,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007909,
+        "imdb": "tt4276618",
+        "shikimori": null,
+        "tvdb": 319742,
+        "tvmaze": 22390
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Черный снег",
+      "title_key": "черный снег",
+      "title_orig": "Black Snow",
+      "aliases": [
+        "Black Snow"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 154888,
+        "imdb": "tt0123450",
+        "shikimori": null,
+        "tvdb": 422279,
+        "tvmaze": 63510
       }
     },
     {
@@ -19376,6 +19434,26 @@
         "kinopoisk": null,
         "imdb": "tt41293320",
         "shikimori": 63061
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "svadba svetljachkov sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
       }
     },
     {
