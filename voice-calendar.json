@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-13T06:29:00Z",
+  "generated_at": "2026-12-13T12:28:50Z",
   "rows": [
     {
       "date": "2026-12-06",
@@ -12856,6 +12856,220 @@
     {
       "date": "2026-12-12",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Вершина силы",
+      "title_key": "вершина силы",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42487863",
+        "shikimori": 63764
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Детектив Конан",
+      "title_key": "детектив конан",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1223,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 52004,
+        "imdb": "tt0131479",
+        "shikimori": 779
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "За гранью времени",
+      "title_key": "за гранью времени",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 52,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62340
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Магический исследователь",
+      "title_key": "магический исследователь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41296506",
+        "shikimori": 56733
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_key": "одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Путешествие к бессмертию",
+      "title_key": "путешествие к бессмертию",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 204,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8942289,
+        "imdb": "tt28512830",
+        "shikimori": 41219
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Ранма 1/2 (2024)",
+      "title_key": "ранма 1 2 2024",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 59145
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Шальной последний босс явился!",
+      "title_key": "шальной последний босс явился",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13323555,
+        "imdb": "tt33258199",
+        "shikimori": 59644
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Военная хроника Ромелии",
@@ -14527,6 +14741,26 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14538,6 +14772,26 @@
       ],
       "season": null,
       "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14583,6 +14837,26 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 61440
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Небеса у берегов Красной реки",
+      "title_key": "небеса у берегов красной реки",
+      "title_orig": "Sora wa Akai Kawa no Hotori",
+      "aliases": [
+        "Sora wa Akai Kawa no Hotori"
+      ],
+      "season": null,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41278592",
+        "shikimori": 63489
       }
     },
     {
@@ -14863,6 +15137,24 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Аой Асито",
+      "title_key": "аой асито",
+      "title_orig": "Ao Ashi Season 2",
+      "aliases": [
+        "Ao Ashi Season 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61603
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -14897,6 +15189,26 @@
         "kinopoisk": null,
         "imdb": "tt43691353",
         "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [
+        "Ao no Hako Season 2"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
       }
     },
     {
@@ -14941,6 +15253,26 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Операция: Семейка Ёдзакура",
+      "title_key": "операция семейка едзакура",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season"
+      ],
+      "season": 2,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31131310",
+        "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -14977,6 +15309,148 @@
         "kinopoisk": null,
         "imdb": "tt43650265",
         "shikimori": 63292
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Путь аса: Второй акт",
+      "title_key": "путь аса второй акт",
+      "title_orig": "Diamond no Ace: Act II Second Season",
+      "aliases": [
+        "Diamond no Ace: Act II Second Season"
+      ],
+      "season": 2,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "shikimori": 58877
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Город бога: Борьба продолжается",
+      "title_key": "город бога борьба продолжается",
+      "title_orig": null,
+      "aliases": [
+        "City of God: The Fight Rages On"
+      ],
+      "season": 2,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5502508,
+        "imdb": "tt27535062",
+        "shikimori": null,
+        "tvdb": 433775,
+        "tvmaze": 77414
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Институт",
+      "title_key": "институт",
+      "title_orig": null,
+      "aliases": [
+        "The Institute"
+      ],
+      "season": 2,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304327,
+        "imdb": "tt10946316",
+        "shikimori": null,
+        "tvdb": 451177,
+        "tvmaze": 77778
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Марокканская мафия: Тоннано",
+      "title_key": "марокканская мафия тоннано",
+      "title_orig": null,
+      "aliases": [
+        "Mocro Mafia: Tonnano"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38454816",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Страйк",
+      "title_key": "страйк",
+      "title_orig": null,
+      "aliases": [
+        "C.B. Strike"
+      ],
+      "season": 7,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007909,
+        "imdb": "tt4276618",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Страйк",
+      "title_key": "страйк",
+      "title_orig": null,
+      "aliases": [
+        "C.B. Strike"
+      ],
+      "season": 7,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007909,
+        "imdb": "tt4276618",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Страйк",
+      "title_key": "страйк",
+      "title_orig": null,
+      "aliases": [
+        "C.B. Strike"
+      ],
+      "season": 7,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007909,
+        "imdb": "tt4276618",
+        "shikimori": null
       }
     },
     {
@@ -15056,6 +15530,20 @@
         "tvmaze": 55549,
         "shikimori": 62907
       }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Даже у студсовета есть свои дыры!",
+      "title_key": "даже у студсовета есть свои дыры",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-13",
@@ -15318,6 +15806,56 @@
         "imdb": "tt33501934",
         "shikimori": 59953
       }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": "Seitokai ni mo Ana wa Aru!",
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Маска вермилиона",
+      "title_key": "маска вермилиона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Голубая шкатулка 2 сезон  / Ao no Hako season 2",
+      "title_key": "голубая шкатулка 2 сезон ao no hako season 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-13",
@@ -18154,6 +18692,26 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Небеса у берегов Красной реки",
+      "title_key": "небеса у берегов красной реки",
+      "title_orig": "Sora wa Akai Kawa no Hotori",
+      "aliases": [
+        "Sora wa Akai Kawa no Hotori"
+      ],
+      "season": null,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41278592",
+        "shikimori": 63489
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "О моём перерождении в меч 2",
       "title_key": "о моем перерождении в меч 2",
       "title_orig": "Tensei Shitara Ken Deshita 2nd Season",
@@ -18924,6 +19482,20 @@
         "imdb": "tt48391033",
         "shikimori": 63053
       }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Люблю тебя, мой босс",
+      "title_key": "люблю тебя мой босс",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-19",
@@ -19900,6 +20472,24 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Ранма 1/2 (2024)",
+      "title_key": "ранма 1 2 2024",
+      "title_orig": null,
+      "aliases": [
+        "ranma 1 2 2024 sezon 3"
+      ],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 59145
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Странники духовного мира",
       "title_key": "странники духовного мира",
       "title_orig": null,
@@ -19953,6 +20543,94 @@
         "kinopoisk": 1049731,
         "imdb": "tt7441658",
         "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Ао Аси 2",
+      "title_key": "ао аси 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61603
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Путь аса: Акт II 2. Часть 2",
+      "title_key": "путь аса акт ii 2 часть 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 840074,
+        "imdb": "tt3105422",
+        "shikimori": 64505
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Аой Асито",
+      "title_key": "аой асито",
+      "title_orig": "Ao Ashi Season 2",
+      "aliases": [
+        "Ao Ashi Season 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61603
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [
+        "Ao no Hako Season 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
       }
     },
     {
