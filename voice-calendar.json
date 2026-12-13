@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-13T12:28:50Z",
+  "generated_at": "2026-12-13T18:27:12Z",
   "rows": [
     {
       "date": "2026-12-06",
@@ -1954,204 +1954,6 @@
     {
       "date": "2026-12-06",
       "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [],
-      "season": 1,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "kind": "fact",
       "studio": "КОМНАТА ДИДИ",
       "studio_key": "комната диди",
       "title": "Голубая шкатулка 2 сезон  / Ao no Hako season 2",
@@ -3324,7 +3126,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 14336912,
         "imdb": "tt39690171",
         "shikimori": null,
         "tvdb": 474399,
@@ -11474,26 +11276,6 @@
       "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
-      "title": "Некий ITEM тёмной стороны",
-      "title_key": "некий item темной стороны",
-      "title_orig": "Toaru Anbu no Item",
-      "aliases": [
-        "Toaru Anbu no Item"
-      ],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "expected",
-      "studio": "FumoDub",
-      "studio_key": "fumodub",
       "title": "Свадьба светлячков",
       "title_key": "свадьба светлячков",
       "title_orig": "Hotaru no Yomeiri",
@@ -11502,26 +11284,6 @@
       ],
       "season": null,
       "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "expected",
-      "studio": "FumoDub",
-      "studio_key": "fumodub",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": "Hotaru no Yomeiri",
-      "aliases": [
-        "Hotaru no Yomeiri"
-      ],
-      "season": null,
-      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -13550,7 +13312,7 @@
       "episode": 6,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 14872055,
         "imdb": "tt36329495",
         "shikimori": 63314,
         "tvdb": 461881,
@@ -14434,6 +14196,64 @@
     {
       "date": "2026-12-13",
       "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Я встречаюсь с тёмным призывателем",
+      "title_key": "я встречаюсь с темным призывателем",
+      "title_orig": null,
+      "aliases": [
+        "Dark Summoner to Dekiteiru"
+      ],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650323",
+        "shikimori": 63509
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Я встречаюсь с тёмным призывателем",
+      "title_key": "я встречаюсь с темным призывателем",
+      "title_orig": null,
+      "aliases": [
+        "Dark Summoner to Dekiteiru"
+      ],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650323",
+        "shikimori": 63509
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Великий король Мунму",
@@ -14657,6 +14477,28 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Блич",
+      "title_key": "блич",
+      "title_orig": "Bleach",
+      "aliases": [
+        "Bleach"
+      ],
+      "season": null,
+      "episode": 361,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007427,
+        "imdb": "tt5979872",
+        "shikimori": 269,
+        "tvdb": 74796,
+        "tvmaze": 1905
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14861,6 +14703,26 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_key": "одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_orig": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "aliases": [
+        "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14872,6 +14734,26 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_key": "одолженная мной магия будет принудительно изъята посредством возобновляемого кредита",
+      "title_orig": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "aliases": [
+        "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15173,6 +15055,26 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [
+        "Tempal: Item no Chikara"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15233,6 +15135,48 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Кресло-танк",
+      "title_key": "кресло танк",
+      "title_orig": "Tank Chair",
+      "aliases": [
+        "Tank Chair"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15064247,
+        "imdb": "tt43691394",
+        "shikimori": 63751,
+        "tvdb": 475617,
+        "tvmaze": 94519
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Несмотря на то, что я очень робкая благородная девушка, я приняла пари от своего хитрого жениха",
+      "title_key": "несмотря на то что я очень робкая благородная девушка я приняла пари от своего хитрого жениха",
+      "title_orig": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "aliases": [
+        "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15082184,
+        "imdb": "tt43691418",
+        "shikimori": 62753
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15273,6 +15217,46 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": "Hotel Inhumans 2",
+      "aliases": [
+        "Hotel Inhumans 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35995459",
+        "shikimori": 60260
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Перерождение в аристократа со способностью анализа",
+      "title_key": "перерождение в аристократа со способностью анализа",
+      "title_orig": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "aliases": [
+        "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season"
+      ],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6361110,
+        "imdb": "tt31975847",
+        "shikimori": 55265
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15289,6 +15273,48 @@
         "kinopoisk": 6361110,
         "imdb": "tt31975847",
         "shikimori": 55265
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Противостояние святого",
+      "title_key": "противостояние святого",
+      "title_orig": "Xian Ni",
+      "aliases": [
+        "Xian Ni"
+      ],
+      "season": null,
+      "episode": 171,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8883818,
+        "imdb": "tt27432264",
+        "shikimori": 55809,
+        "tvdb": 433335,
+        "tvmaze": 71544
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
+      "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
+      "title_orig": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "aliases": [
+        "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650265",
+        "shikimori": 63292
       }
     },
     {
@@ -15316,6 +15342,26 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Путешествие к Бессмертию",
+      "title_key": "путешествие к бессмертию",
+      "title_orig": "FanRen Xiu Xian Chuan",
+      "aliases": [
+        "FanRen Xiu Xian Chuan"
+      ],
+      "season": null,
+      "episode": 200,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8942289,
+        "imdb": "tt28512830",
+        "shikimori": 41219
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Путь аса: Второй акт",
       "title_key": "путь аса второй акт",
       "title_orig": "Diamond no Ace: Act II Second Season",
@@ -15327,6 +15373,28 @@
       "type": "series",
       "ids": {
         "shikimori": 58877
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "aliases": [
+        "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41298100",
+        "shikimori": 60948,
+        "tvdb": 459942,
+        "tvmaze": 82481
       }
     },
     {
@@ -15455,6 +15523,24 @@
     },
     {
       "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-13",
       "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
@@ -15492,6 +15578,20 @@
         "imdb": "tt43650323",
         "shikimori": 63509
       }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-13",
@@ -15536,6 +15636,24 @@
       "kind": "fact",
       "studio": "OnWave",
       "studio_key": "onwave",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
       "title": "Даже у студсовета есть свои дыры!",
       "title_key": "даже у студсовета есть свои дыры",
       "title_orig": null,
@@ -15544,6 +15662,24 @@
       "episode": 10,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
     },
     {
       "date": "2026-12-13",
@@ -15846,10 +15982,296 @@
     {
       "date": "2026-12-13",
       "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Тантара",
+      "title_key": "тантара",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Тантара",
+      "title_key": "тантара",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Тантара",
+      "title_key": "тантара",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Тантара",
+      "title_key": "тантара",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": "Tempal: Item no Chikara",
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
       "studio": "КОМНАТА ДИДИ",
       "studio_key": "комната диди",
       "title": "Голубая шкатулка 2 сезон  / Ao no Hako season 2",
       "title_key": "голубая шкатулка 2 сезон ao no hako season 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-13",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Маска вермильона  / Shuiro no Kamen",
+      "title_key": "маска вермильона shuiro no kamen",
       "title_orig": null,
       "aliases": [],
       "season": null,
@@ -18912,6 +19334,46 @@
     {
       "date": "2026-12-18",
       "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": "Hotaru no Yomeiri",
+      "aliases": [
+        "Hotaru no Yomeiri"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
       "title": "Некий ITEM тёмной стороны",
@@ -19452,6 +19914,24 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Великий король Мунму",
+      "title_key": "великий король мунму",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13929050,
+        "imdb": "tt42152429",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Даже у студсовета есть косяки!",
       "title_key": "даже у студсовета есть косяки",
       "title_orig": null,
@@ -19781,6 +20261,24 @@
         "kinopoisk": null,
         "imdb": "tt48391033",
         "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "expected",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Ранма 1/2 (2024) 3",
+      "title_key": "ранма 1 2 2024 3",
+      "title_orig": "Ranma ½ (2024) 3",
+      "aliases": [
+        "Ranma ½ (2024) 3"
+      ],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 63801
       }
     },
     {
@@ -20582,6 +21080,90 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Дядечка, которому нравятся милые вещи",
+      "title_key": "дядечка которому нравятся милые вещи",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 62907
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Отель для нелюдей 2",
+      "title_key": "отель для нелюдей 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 62590
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
+      "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650265",
+        "shikimori": 63292
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Путь аса: Акт II 2. Часть 2",
       "title_key": "путь аса акт ii 2 часть 2",
       "title_orig": null,
@@ -20593,6 +21175,22 @@
         "kinopoisk": 840074,
         "imdb": "tt3105422",
         "shikimori": 64505
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 60948
       }
     },
     {
@@ -20631,6 +21229,106 @@
         "kinopoisk": 6353148,
         "imdb": "tt32639706",
         "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Несмотря на то, что я очень робкая благородная девушка, я приняла пари от своего хитрого жениха",
+      "title_key": "несмотря на то что я очень робкая благородная девушка я приняла пари от своего хитрого жениха",
+      "title_orig": "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+      "aliases": [
+        "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15082184,
+        "imdb": "tt43691418",
+        "shikimori": 62753
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
+      "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
+      "title_orig": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "aliases": [
+        "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650265",
+        "shikimori": 63292
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Подруга моей девушки",
+      "title_key": "подруга моей девушки",
+      "title_orig": "Kanojo no Tomodachi",
+      "aliases": [
+        "Kanojo no Tomodachi"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650454",
+        "shikimori": 64131
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Я встречаюсь с тёмным призывателем",
+      "title_key": "я встречаюсь с темным призывателем",
+      "title_orig": "Dark Summoner to Dekiteiru",
+      "aliases": [
+        "Dark Summoner to Dekiteiru"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650323",
+        "shikimori": 63509
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Дядечка, которому нравятся милые вещи",
+      "title_key": "дядечка которому нравятся милые вещи",
+      "title_orig": "Ojisan wa Kawaii Mono ga Osuki.",
+      "aliases": [
+        "Ojisan wa Kawaii Mono ga Osuki."
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "tvdb": 386048,
+        "tvmaze": 55549,
+        "shikimori": 62907
       }
     },
     {
@@ -20821,6 +21519,120 @@
         "kinopoisk": 9114286,
         "imdb": "tt33501934",
         "shikimori": 59953
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Аой Асито",
+      "title_key": "аой асито",
+      "title_orig": null,
+      "aliases": [
+        "aoj asito sezon 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": null,
+      "aliases": [
+        "golubaja shkatulka sezon 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Операция: Семейка Ёдзакура",
+      "title_key": "операция семейка едзакура",
+      "title_orig": null,
+      "aliases": [
+        "operacija semejka edzakura sezon 2"
+      ],
+      "season": 2,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31131310",
+        "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": null,
+      "aliases": [
+        "otel dlja neljudej sezon 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35995459",
+        "shikimori": 60260
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Путь аса",
+      "title_key": "путь аса",
+      "title_orig": null,
+      "aliases": [
+        "put asa sezon 4"
+      ],
+      "season": 4,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 840074,
+        "imdb": "tt3105422",
+        "shikimori": 18689
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": null,
+      "aliases": [
+        "ja ochnulsja buduchi pilotom silnejshego kosmicheskogo korablja a potomu reshil stat mezhgalakticheskim naemnikom sezon 1"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 60948
       }
     },
     {
