@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-14T06:27:09Z",
+  "generated_at": "2026-12-14T12:28:36Z",
   "rows": [
     {
       "date": "2026-12-07",
@@ -14307,6 +14307,46 @@
     {
       "date": "2026-12-14",
       "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Fool Night",
+      "title_key": "fool night",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Fool Night",
+      "title_key": "fool night",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Ао Аши",
@@ -14760,6 +14800,22 @@
     },
     {
       "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Фусэ: Детективная история о девушке с ружьём",
+      "title_key": "фусэ детективная история о девушке с ружьем",
+      "title_orig": "Fuse: Teppou Musume no Torimonochou",
+      "aliases": [
+        "Fuse: Teppou Musume no Torimonochou"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-14",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14771,6 +14827,22 @@
       ],
       "season": null,
       "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Фусэ: Детективная история о девушке с ружьём",
+      "title_key": "фусэ детективная история о девушке с ружьем",
+      "title_orig": "Fuse: Teppou Musume no Torimonochou",
+      "aliases": [
+        "Fuse: Teppou Musume no Torimonochou"
+      ],
+      "season": null,
+      "episode": 2,
       "type": "series",
       "ids": {}
     },
@@ -14961,6 +15033,28 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Арт-детективы",
+      "title_key": "арт детективы",
+      "title_orig": null,
+      "aliases": [
+        "Art Detectives"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8053538,
+        "imdb": "tt33045989",
+        "shikimori": null,
+        "tvdb": 454932,
+        "tvmaze": 79884
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Контроль за животными",
       "title_key": "контроль за животными",
       "title_orig": null,
@@ -15099,6 +15193,90 @@
     {
       "date": "2026-12-14",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Самые обычные мужики",
+      "title_key": "самые обычные мужики",
+      "title_orig": null,
+      "aliases": [
+        "Universal Basic Guys"
+      ],
+      "season": 3,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt23469464",
+        "shikimori": null,
+        "tvdb": 426957,
+        "tvmaze": 65072
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": null,
+      "aliases": [
+        "The Simpsons"
+      ],
+      "season": 38,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Уэнтуорт: Дом на полпути",
+      "title_key": "уэнтуорт дом на полпути",
+      "title_orig": null,
+      "aliases": [
+        "Wentworth: Halfway Home"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14336912,
+        "imdb": "tt39690171",
+        "shikimori": null,
+        "tvdb": 474399,
+        "tvmaze": 93302
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Карманы лета",
+      "title_key": "карманы лета",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10017035,
+        "imdb": "tt16741414",
+        "shikimori": 50694
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
       "title": "Даже у студсовета есть косяки!",
@@ -15175,6 +15353,24 @@
       "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
       "title": "Шальной последний босс явился! 2",
       "title_key": "шальной последний босс явился 2",
       "title_orig": "Yasei no Last Boss ga Arawareta! 2nd Season",
@@ -15238,6 +15434,66 @@
         "kinopoisk": 2000102,
         "imdb": "tt12590266",
         "shikimori": 61990
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Курс на Ирландию",
+      "title_key": "курс на ирландию",
+      "title_orig": "A Course Called Ireland",
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt46269844",
+        "shikimori": null,
+        "tvdb": 483382,
+        "tvmaze": 94529
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Курс на Ирландию",
+      "title_key": "курс на ирландию",
+      "title_orig": "A Course Called Ireland",
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt46269844",
+        "shikimori": null,
+        "tvdb": 483382,
+        "tvmaze": 94529
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Курс на Ирландию",
+      "title_key": "курс на ирландию",
+      "title_orig": "A Course Called Ireland",
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt46269844",
+        "shikimori": null,
+        "tvdb": 483382,
+        "tvmaze": 94529
       }
     },
     {
@@ -15311,6 +15567,24 @@
       "aliases": [],
       "season": null,
       "episode": 241,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": "灵武大陆",
+      "aliases": [],
+      "season": null,
+      "episode": 242,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15401,6 +15675,26 @@
       "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [
+        "izdaleka"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
       "title": "Свадьба светлячков",
       "title_key": "свадьба светлячков",
       "title_orig": null,
@@ -15414,6 +15708,24 @@
         "kinopoisk": null,
         "imdb": "tt39394153",
         "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
       }
     },
     {
@@ -17934,7 +18246,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 242,
+      "episode": 243,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20530,7 +20842,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 243,
+      "episode": 244,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20952,7 +21264,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 244,
+      "episode": 245,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21452,7 +21764,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 245,
+      "episode": 246,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21794,7 +22106,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 246,
+      "episode": 247,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22220,7 +22532,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 247,
+      "episode": 248,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22580,7 +22892,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 248,
+      "episode": 249,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22900,7 +23212,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 249,
+      "episode": 250,
       "type": "series",
       "ids": {
         "kinopoisk": null,
