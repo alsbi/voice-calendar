@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-15T06:26:57Z",
+  "generated_at": "2026-12-15T12:31:19Z",
   "rows": [
     {
       "date": "2026-12-08",
@@ -15098,6 +15098,22 @@
     {
       "date": "2026-12-15",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako TV2",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Авария",
@@ -15145,6 +15161,24 @@
       "type": "movie",
       "ids": {
         "shikimori": 63712
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
+      "title": "Киберпанк: Бегущие по краю 2",
+      "title_key": "киберпанк бегущие по краю 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 2000102,
+        "imdb": "tt12590266",
+        "shikimori": 61990
       }
     },
     {
@@ -15450,6 +15484,26 @@
     {
       "date": "2026-12-15",
       "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Пожиратель звёзд",
+      "title_key": "пожиратель звезд",
+      "title_orig": "Tunshi Xingkong",
+      "aliases": [
+        "Tunshi Xingkong"
+      ],
+      "season": null,
+      "episode": 254,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4519776,
+        "imdb": "tt17050076",
+        "shikimori": 44218
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
       "title": "Грех",
@@ -15467,6 +15521,136 @@
         "shikimori": 63051,
         "tvdb": 481950,
         "tvmaze": 93888
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Падение и взлет Реджи Динкинса",
+      "title_key": "падение и взлет реджи динкинса",
+      "title_orig": null,
+      "aliases": [
+        "The Fall and Rise of Reggie Dinkins"
+      ],
+      "season": 2,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10646408,
+        "imdb": "tt36153709",
+        "shikimori": null,
+        "tvdb": 463588,
+        "tvmaze": 84605
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийства в одном здании",
+      "title_key": "убийства в одном здании",
+      "title_orig": null,
+      "aliases": [
+        "Only Murders in the Building"
+      ],
+      "season": 6,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4295380,
+        "imdb": "tt12851524",
+        "shikimori": null,
+        "tvdb": 399959,
+        "tvmaze": 48830
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийства в одном здании",
+      "title_key": "убийства в одном здании",
+      "title_orig": null,
+      "aliases": [
+        "Only Murders in the Building"
+      ],
+      "season": 6,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4295380,
+        "imdb": "tt12851524",
+        "shikimori": null,
+        "tvdb": 399959,
+        "tvmaze": 48830
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "ФБР",
+      "title_key": "фбр",
+      "title_orig": null,
+      "aliases": [
+        "FBI"
+      ],
+      "season": 9,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 277963,
+        "imdb": "tt0058801",
+        "shikimori": null,
+        "tvdb": 350071,
+        "tvmaze": 32158
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ферма",
+      "title_key": "ферма",
+      "title_orig": null,
+      "aliases": [
+        "Homestead"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt33484648",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "ЦРУ",
+      "title_key": "цру",
+      "title_orig": null,
+      "aliases": [
+        "CIA"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11054388,
+        "imdb": "tt35515227",
+        "shikimori": null,
+        "tvdb": 462856,
+        "tvmaze": 82211
       }
     },
     {
@@ -15554,6 +15738,22 @@
         "imdb": "tt39394153",
         "shikimori": 63293
       }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Элайза Шлезингер: Совсем другое животное",
+      "title_key": "элайза шлезингер совсем другое животное",
+      "title_orig": null,
+      "aliases": [
+        "Iliza Shlesinger: A Different Animal"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-15",
@@ -15680,6 +15880,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Владыка множества миров",
+      "title_key": "владыка множества миров",
+      "title_orig": "万界独尊",
+      "aliases": [],
+      "season": null,
+      "episode": 510,
+      "type": "series",
+      "ids": {
+        "shikimori": 48684
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Окутывая небеса",
       "title_key": "окутывая небеса",
       "title_orig": "遮天",
@@ -15777,6 +15993,42 @@
         "tvdb": 386048,
         "tvmaze": 55549,
         "shikimori": 62907
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
       }
     },
     {
@@ -17622,6 +17874,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Противостоящий небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": "逆天至尊",
+      "aliases": [],
+      "season": null,
+      "episode": 576,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Пылающий огонь",
       "title_key": "пылающий огонь",
       "title_orig": "火旺",
@@ -18399,7 +18669,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 510,
+      "episode": 511,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -20605,7 +20875,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 576,
+      "episode": 577,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -20941,7 +21211,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 511,
+      "episode": 512,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21331,7 +21601,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 577,
+      "episode": 578,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -21423,7 +21693,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 512,
+      "episode": 513,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21795,7 +22065,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 578,
+      "episode": 579,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -21869,7 +22139,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 513,
+      "episode": 514,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22173,7 +22443,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 579,
+      "episode": 580,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -22227,7 +22497,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 514,
+      "episode": 515,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22563,7 +22833,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 580,
+      "episode": 581,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -22617,7 +22887,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 515,
+      "episode": 516,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22941,7 +23211,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 581,
+      "episode": 582,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -22995,7 +23265,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 516,
+      "episode": 517,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -23257,24 +23527,6 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 582,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4962868,
-        "imdb": "tt15816496",
-        "shikimori": 49448
-      }
-    },
-    {
-      "date": "2027-01-11",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Противостоящий небесам",
-      "title_key": "противостоящий небесам",
-      "title_orig": "逆天至尊",
-      "aliases": [],
-      "season": null,
       "episode": 583,
       "type": "series",
       "ids": {
@@ -23307,7 +23559,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 517,
+      "episode": 518,
       "type": "series",
       "ids": {
         "shikimori": 48684
