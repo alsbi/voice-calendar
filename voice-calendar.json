@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-16T06:27:12Z",
+  "generated_at": "2026-12-16T12:27:01Z",
   "rows": [
     {
       "date": "2026-12-09",
@@ -14211,6 +14211,24 @@
       "kind": "fact",
       "studio": "РуАниме / DEEP",
       "studio_key": "руаниме deep",
+      "title": "Дитя воды",
+      "title_key": "дитя воды",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13642987,
+        "imdb": "tt32602819",
+        "shikimori": 59878
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
       "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью",
       "title_key": "изгнанный читер чародей наслаждается беззаботной второй жизнью",
       "title_orig": null,
@@ -14231,6 +14249,230 @@
       "aliases": [],
       "season": 1,
       "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 14,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 15,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-15",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Настоящее в настоящем",
+      "title_key": "настоящее в настоящем",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 16,
       "type": "series",
       "ids": {}
     },
@@ -15132,6 +15374,26 @@
     },
     {
       "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [
+        "Romelia Senki"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-16",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15143,6 +15405,26 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [
+        "Romelia Senki"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15433,6 +15715,46 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Макстон-холл",
+      "title_key": "макстон холл",
+      "title_orig": null,
+      "aliases": [
+        "Maxton Hall: The World Between Us"
+      ],
+      "season": 3,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5454228,
+        "imdb": "tt27792190",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Макстон-холл",
+      "title_key": "макстон холл",
+      "title_orig": null,
+      "aliases": [
+        "Maxton Hall: The World Between Us"
+      ],
+      "season": 3,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5454228,
+        "imdb": "tt27792190",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Плохая обезьяна",
       "title_key": "плохая обезьяна",
       "title_orig": null,
@@ -15515,6 +15837,28 @@
     {
       "date": "2026-12-16",
       "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Город Бога: Борьба накаляется",
+      "title_key": "город бога борьба накаляется",
+      "title_orig": "City of God: The Fight Rages On",
+      "aliases": [
+        "City of God: The Fight Rages On"
+      ],
+      "season": 2,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5502508,
+        "imdb": "tt27535062",
+        "shikimori": null,
+        "tvdb": 433775,
+        "tvmaze": 77414
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
       "studio": "New Horizons",
       "studio_key": "new horizons",
       "title": "Маска вермильона",
@@ -15528,6 +15872,26 @@
         "kinopoisk": null,
         "imdb": "tt41153966",
         "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": "The Simpsons",
+      "aliases": [],
+      "season": 38,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
       }
     },
     {
@@ -15637,12 +16001,48 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Стать единственным бессмертным в мире после катаклизма",
+      "title_key": "стать единственным бессмертным в мире после катаклизма",
+      "title_orig": "混在末日，独自成仙",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Стражи гробниц",
       "title_key": "стражи гробниц",
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
       "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62218
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Стражи гробниц",
+      "title_key": "стражи гробниц",
+      "title_orig": "大夏守墓人",
+      "aliases": [],
+      "season": null,
+      "episode": 26,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16230,7 +16630,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 26,
+      "episode": 27,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17008,7 +17408,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 12,
+      "episode": 13,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20834,7 +21234,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 13,
+      "episode": 14,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20852,7 +21252,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 27,
+      "episode": 28,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20938,7 +21338,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 28,
+      "episode": 29,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21156,7 +21556,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 14,
+      "episode": 15,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21748,7 +22148,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 15,
+      "episode": 16,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21766,7 +22166,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 29,
+      "episode": 30,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21858,7 +22258,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 30,
+      "episode": 31,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21998,7 +22398,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 16,
+      "episode": 17,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22496,7 +22896,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 17,
+      "episode": 18,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22514,7 +22914,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 31,
+      "episode": 32,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22584,7 +22984,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 32,
+      "episode": 33,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22766,7 +23166,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 18,
+      "episode": 19,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -23196,7 +23596,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 19,
+      "episode": 20,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -23214,7 +23614,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 33,
+      "episode": 34,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -23284,7 +23684,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 34,
+      "episode": 35,
       "type": "series",
       "ids": {
         "kinopoisk": null,
