@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-16T00:27:19Z",
+  "generated_at": "2026-12-16T06:27:12Z",
   "rows": [
     {
       "date": "2026-12-09",
@@ -49,94 +49,6 @@
       "episode": 10,
       "type": "series",
       "ids": {}
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
-      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 63382
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Игра в похищение",
-      "title_key": "игра в похищение",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 12557306,
-        "imdb": "tt42798488",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Красная река",
-      "title_key": "красная река",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41278592",
-        "shikimori": 63489
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Тёмная машина",
-      "title_key": "темная машина",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39390769",
-        "shikimori": 59415
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
-      }
     },
     {
       "date": "2026-12-09",
@@ -13166,42 +13078,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Авария",
-      "title_key": "авария",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 471130,
-        "imdb": "tt1753465",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сигнал",
-      "title_key": "сигнал",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 965848,
-        "imdb": "tt5332206",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Я перевоплотился в гоблина, вопросы есть?",
       "title_key": "я перевоплотился в гоблина вопросы есть",
       "title_orig": null,
@@ -15078,6 +14954,144 @@
     },
     {
       "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Авария",
+      "title_key": "авария",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 471130,
+        "imdb": "tt1753465",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Игра в похищение",
+      "title_key": "игра в похищение",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 12557306,
+        "imdb": "tt42798488",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Красная река",
+      "title_key": "красная река",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41278592",
+        "shikimori": 63489
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сигнал",
+      "title_key": "сигнал",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 965848,
+        "imdb": "tt5332206",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Ты, фейерверки и обещание",
+      "title_key": "ты фейерверки и обещание",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Тёмная машина",
+      "title_key": "темная машина",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390769",
+        "shikimori": 59415
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-16",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15395,6 +15409,72 @@
     {
       "date": "2026-12-16",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Король гольфа",
+      "title_key": "король гольфа",
+      "title_orig": null,
+      "aliases": [
+        "Stick"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5511685,
+        "imdb": "tt31710249",
+        "shikimori": null,
+        "tvdb": 455562,
+        "tvmaze": 82227
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Плохая обезьяна",
+      "title_key": "плохая обезьяна",
+      "title_orig": null,
+      "aliases": [
+        "Bad Monkey"
+      ],
+      "season": 2,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4527030,
+        "imdb": "tt15203646",
+        "shikimori": null,
+        "tvdb": 408436,
+        "tvmaze": 56778
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Проклятие острова Оук",
+      "title_key": "проклятие острова оук",
+      "title_orig": null,
+      "aliases": [
+        "The Curse of Oak Island"
+      ],
+      "season": 14,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 820519,
+        "imdb": "tt3455408",
+        "shikimori": null,
+        "tvdb": 276515,
+        "tvmaze": 1209
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
       "studio": "DorimЭ",
       "studio_key": "dorimэ",
       "title": "Жаркое прощание",
@@ -15431,6 +15511,88 @@
         "imdb": "tt47596978",
         "shikimori": 38817
       }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "«Странное путешествие»: история «Рокки Хоррора»",
+      "title_key": "странное путешествие история рокки хоррора",
+      "title_orig": null,
+      "aliases": [
+        "Strange Journey: The Story of Rocky Horror"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Бёрден",
+      "title_key": "берден",
+      "title_orig": null,
+      "aliases": [
+        "Burden"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Мать-Земля",
+      "title_key": "мать земля",
+      "title_orig": null,
+      "aliases": [
+        "Earth Mama"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Медуза делюкс",
+      "title_key": "медуза делюкс",
+      "title_orig": null,
+      "aliases": [
+        "Medusa Deluxe"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-16",
