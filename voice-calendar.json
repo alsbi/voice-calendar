@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-17T00:27:14Z",
+  "generated_at": "2026-12-17T06:27:11Z",
   "rows": [
     {
       "date": "2026-12-10",
@@ -38,76 +38,6 @@
         "kinopoisk": 5425339,
         "imdb": "tt28313387",
         "shikimori": 57612
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Детектив уже мёртв",
-      "title_key": "детектив уже мертв",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Магия вернувшегося должна быть особенной",
-      "title_key": "магия вернувшегося должна быть особенной",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 54852
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "О моём перерождении в меч",
-      "title_key": "о моем перерождении в меч",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 4903753,
-        "imdb": "tt15483602",
-        "shikimori": 49891
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
       }
     },
     {
@@ -1815,24 +1745,6 @@
         "kinopoisk": null,
         "imdb": "tt43691398",
         "shikimori": 62615
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
       }
     },
     {
@@ -15397,6 +15309,94 @@
     },
     {
       "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Детектив уже мёртв",
+      "title_key": "детектив уже мертв",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Магия вернувшегося должна быть особенной",
+      "title_key": "магия вернувшегося должна быть особенной",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "О моём перерождении в меч",
+      "title_key": "о моем перерождении в меч",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 4903753,
+        "imdb": "tt15483602",
+        "shikimori": 49891
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сасаки и Пи",
+      "title_key": "сасаки и пи",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 27524116,
+        "imdb": "tt27524116",
+        "shikimori": 52482
+      }
+    },
+    {
+      "date": "2026-12-17",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15623,6 +15623,24 @@
     },
     {
       "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Во всеоружии: Сила артефактов",
+      "title_key": "во всеоружии сила артефактов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691353",
+        "shikimori": 64340
+      }
+    },
+    {
+      "date": "2026-12-17",
       "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
@@ -15725,6 +15743,24 @@
         "kinopoisk": null,
         "imdb": "tt43650454",
         "shikimori": 64131
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
       }
     },
     {
