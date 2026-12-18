@@ -1,61 +1,7 @@
 {
   "version": 3,
-  "generated_at": "2026-12-18T00:26:49Z",
+  "generated_at": "2026-12-18T06:26:59Z",
   "rows": [
-    {
-      "date": "2026-12-11",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Волшебник ледяного клинка правит миром",
-      "title_key": "волшебник ледяного клинка правит миром",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5276007,
-        "imdb": "tt25531288",
-        "shikimori": 51711
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Ледяная стена",
-      "title_key": "ледяная стена",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13837656,
-        "imdb": "tt39123061",
-        "shikimori": 60852
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
-      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691398",
-        "shikimori": 62615
-      }
-    },
     {
       "date": "2026-12-11",
       "kind": "fact",
@@ -7418,7 +7364,9 @@
       "season": null,
       "episode": 1,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "shikimori": 13335
+      }
     },
     {
       "date": "2026-12-14",
@@ -7434,7 +7382,9 @@
       "season": null,
       "episode": 1,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "shikimori": 13335
+      }
     },
     {
       "date": "2026-12-14",
@@ -13721,24 +13671,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Сасаки и Пи",
       "title_key": "сасаки и пи",
       "title_orig": null,
@@ -15806,6 +15738,92 @@
     },
     {
       "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Волшебник ледяного клинка правит миром",
+      "title_key": "волшебник ледяного клинка правит миром",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5276007,
+        "imdb": "tt25531288",
+        "shikimori": 51711
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Квизтопия",
+      "title_key": "квизтопия",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
+      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691398",
+        "shikimori": 62615
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-18",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16071,6 +16089,70 @@
     {
       "date": "2026-12-18",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ноктюрн",
+      "title_key": "ноктюрн",
+      "title_orig": null,
+      "aliases": [
+        "Nocturne"
+      ],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 453163,
+        "imdb": "tt1957985",
+        "shikimori": 33908,
+        "tvdb": 430654,
+        "tvmaze": 66811
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тимберлейк",
+      "title_key": "тимберлейк",
+      "title_orig": null,
+      "aliases": [
+        "Timberlake"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15305978,
+        "imdb": "tt52101992",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийство на борту",
+      "title_key": "убийство на борту",
+      "title_orig": null,
+      "aliases": [
+        "The Good Ship Murder"
+      ],
+      "season": 4,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5394623,
+        "imdb": "tt26346233",
+        "shikimori": null,
+        "tvdb": 429785,
+        "tvmaze": 64815
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
       "studio": "DorimЭ",
       "studio_key": "dorimэ",
       "title": "С девяти до шести",
@@ -16189,6 +16271,38 @@
         "imdb": "tt41293320",
         "shikimori": 63061
       }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Будь естественным: Нерассказанная история Алис Ги-Блаше",
+      "title_key": "будь естественным нерассказанная история алис ги блаше",
+      "title_orig": null,
+      "aliases": [
+        "Be Natural: The Untold Story of Alice Guy-Blaché"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Эту страну не победить",
+      "title_key": "эту страну не победить",
+      "title_orig": null,
+      "aliases": [
+        "This Place Rules"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-18",
@@ -16448,6 +16562,42 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
       }
     },
     {
@@ -19146,7 +19296,9 @@
       "season": null,
       "episode": 2,
       "type": "series",
-      "ids": {}
+      "ids": {
+        "shikimori": 13335
+      }
     },
     {
       "date": "2026-12-21",
