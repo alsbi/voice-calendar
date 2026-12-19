@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-19T06:27:03Z",
+  "generated_at": "2026-12-19T12:26:59Z",
   "rows": [
     {
       "date": "2026-12-12",
@@ -795,26 +795,6 @@
       ],
       "season": null,
       "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41153966",
-        "shikimori": 61999
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Маска вермильона",
-      "title_key": "маска вермильона",
-      "title_orig": "Shuiro no Kamen",
-      "aliases": [
-        "Shuiro no Kamen"
-      ],
-      "season": null,
-      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16783,6 +16763,26 @@
     },
     {
       "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Пожалуйста, простите моих младших братьев",
+      "title_key": "пожалуйста простите моих младших братьев",
+      "title_orig": "Uchi no Otouto-domo ga Sumimasen",
+      "aliases": [
+        "Uchi no Otouto-domo ga Sumimasen"
+      ],
+      "season": null,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41293320",
+        "shikimori": 63061
+      }
+    },
+    {
+      "date": "2026-12-19",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -17065,6 +17065,26 @@
     },
     {
       "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": "Kanata kara",
+      "aliases": [
+        "Kanata kara"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-19",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -17087,7 +17107,7 @@
     },
     {
       "date": "2026-12-19",
-      "kind": "expected",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Маска вермильона",
@@ -17097,7 +17117,7 @@
         "Shuiro no Kamen"
       ],
       "season": null,
-      "episode": 12,
+      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17147,6 +17167,86 @@
     },
     {
       "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "Huowang",
+      "aliases": [
+        "Huowang"
+      ],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Титосэ внутри бутылки рамунэ",
+      "title_key": "титосэ внутри бутылки рамунэ",
+      "title_orig": "Chitose-kun wa Ramune Bin no Naka",
+      "aliases": [
+        "Chitose-kun wa Ramune Bin no Naka"
+      ],
+      "season": null,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9274469,
+        "imdb": "tt35769369",
+        "shikimori": 59517
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": "Gensou Suikoden",
+      "aliases": [
+        "Gensou Suikoden"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Чёрный клевер",
+      "title_key": "черный клевер",
+      "title_orig": "Black Clover 2nd Season",
+      "aliases": [
+        "Black Clover 2nd Season"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1049731,
+        "imdb": "tt7441658",
+        "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-19",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -17163,6 +17263,94 @@
         "kinopoisk": 1049731,
         "imdb": "tt7441658",
         "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Благодетель",
+      "title_key": "благодетель",
+      "title_orig": null,
+      "aliases": [
+        "The Rainmaker"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 842278,
+        "imdb": "tt3802668",
+        "shikimori": null,
+        "tvdb": 451143,
+        "tvmaze": 77768
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Голубая кровь: Бостон",
+      "title_key": "голубая кровь бостон",
+      "title_orig": null,
+      "aliases": [
+        "Boston Blue"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35826715",
+        "shikimori": null,
+        "tvdb": 460392,
+        "tvmaze": 82705
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Страна пожаров",
+      "title_key": "страна пожаров",
+      "title_orig": null,
+      "aliases": [
+        "Fire Country"
+      ],
+      "season": 5,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4921784,
+        "imdb": "tt16098700",
+        "shikimori": null,
+        "tvdb": 420063,
+        "tvmaze": 60339
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Шериф округа",
+      "title_key": "шериф округа",
+      "title_orig": null,
+      "aliases": [
+        "Sheriff Country"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5934555,
+        "imdb": "tt32268630",
+        "shikimori": null,
+        "tvdb": 449708,
+        "tvmaze": 76568
       }
     },
     {
@@ -17243,6 +17431,28 @@
       "type": "series",
       "ids": {
         "shikimori": 63801
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Двое: Я и моя тень",
+      "title_key": "двое я и моя тень",
+      "title_orig": "It Takes Two",
+      "aliases": [
+        "It Takes Two"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 735291,
+        "imdb": "tt0083431",
+        "shikimori": null,
+        "tvdb": 78603,
+        "tvmaze": 42256
       }
     },
     {
@@ -17500,6 +17710,38 @@
         "imdb": "tt28210907",
         "shikimori": 54437
       }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Вы арестованы!",
+      "title_key": "вы арестованы",
+      "title_orig": "Taiho Shichau zo (TV)",
+      "aliases": [],
+      "season": null,
+      "episode": 51,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 81376,
+        "imdb": "tt0377008",
+        "shikimori": 2013
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "fact",
+      "studio": "TapTapDub",
+      "studio_key": "taptapdub",
+      "title": "Провожающая Фрирен 2",
+      "title_key": "провожающая фрирен 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-19",
@@ -20548,6 +20790,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Титосэ внутри бутылки рамунэ",
+      "title_key": "титосэ внутри бутылки рамунэ",
+      "title_orig": null,
+      "aliases": [
+        "titosje vnutri butylki ramunje sezon 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9274469,
+        "imdb": "tt35769369",
+        "shikimori": 59517
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Тёмная машина",
       "title_key": "темная машина",
       "title_orig": null,
@@ -22105,6 +22367,62 @@
         "kinopoisk": 5416358,
         "imdb": "tt28651453",
         "shikimori": 49759
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Путешествие к бессмертию 5",
+      "title_key": "путешествие к бессмертию 5",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 30,
+      "type": "series",
+      "ids": {
+        "shikimori": 63240
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Чёрный клевер",
+      "title_key": "черный клевер",
+      "title_orig": "Black Clover 2nd Season",
+      "aliases": [
+        "Black Clover 2nd Season"
+      ],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1049731,
+        "imdb": "tt7441658",
+        "shikimori": 34572
       }
     },
     {
