@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-20T06:26:48Z",
+  "generated_at": "2026-12-20T12:27:11Z",
   "rows": [
     {
       "date": "2026-12-13",
@@ -16682,6 +16682,24 @@
     {
       "date": "2026-12-20",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Великий король Мунму",
@@ -16937,6 +16955,46 @@
     },
     {
       "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-20",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16948,6 +17006,26 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17008,6 +17086,26 @@
       ],
       "season": null,
       "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 647602,
+        "imdb": "tt2098220",
+        "shikimori": 11061
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Хантер х Хантер",
+      "title_key": "хантер х хантер",
+      "title_orig": "Hunter x Hunter (2011)",
+      "aliases": [
+        "Hunter x Hunter (2011)"
+      ],
+      "season": null,
+      "episode": 15,
       "type": "series",
       "ids": {
         "kinopoisk": 647602,
@@ -17223,6 +17321,24 @@
     },
     {
       "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Аой Асито",
+      "title_key": "аой асито",
+      "title_orig": "Ao Ashi Season 2",
+      "aliases": [
+        "Ao Ashi Season 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61603
+      }
+    },
+    {
+      "date": "2026-12-20",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -17237,6 +17353,26 @@
       "type": "series",
       "ids": {
         "shikimori": 61603
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [
+        "Ao no Hako Season 2"
+      ],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
       }
     },
     {
@@ -17297,6 +17433,232 @@
         "kinopoisk": null,
         "imdb": "tt43650265",
         "shikimori": 63292
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Путь аса: Второй акт",
+      "title_key": "путь аса второй акт",
+      "title_orig": "Diamond no Ace: Act II Second Season",
+      "aliases": [
+        "Diamond no Ace: Act II Second Season"
+      ],
+      "season": 2,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "shikimori": 58877
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "Huowang",
+      "aliases": [
+        "Huowang"
+      ],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Декстер: Воскрешение",
+      "title_key": "декстер воскрешение",
+      "title_orig": null,
+      "aliases": [
+        "Dexter: Resurrection"
+      ],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6058297,
+        "imdb": "tt33043892",
+        "shikimori": null,
+        "tvdb": 452595,
+        "tvmaze": 78665
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Другая сестра Беннет",
+      "title_key": "другая сестра беннет",
+      "title_orig": null,
+      "aliases": [
+        "The Other Bennet Sister"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11608629,
+        "imdb": "tt37022512",
+        "shikimori": null,
+        "tvdb": 455324,
+        "tvmaze": 80059
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Другая сестра Беннет",
+      "title_key": "другая сестра беннет",
+      "title_orig": null,
+      "aliases": [
+        "The Other Bennet Sister"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11608629,
+        "imdb": "tt37022512",
+        "shikimori": null,
+        "tvdb": 455324,
+        "tvmaze": 80059
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Другая сестра Беннет",
+      "title_key": "другая сестра беннет",
+      "title_orig": null,
+      "aliases": [
+        "The Other Bennet Sister"
+      ],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11608629,
+        "imdb": "tt37022512",
+        "shikimori": null,
+        "tvdb": 455324,
+        "tvmaze": 80059
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Институт",
+      "title_key": "институт",
+      "title_orig": null,
+      "aliases": [
+        "The Institute"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304327,
+        "imdb": "tt10946316",
+        "shikimori": null,
+        "tvdb": 451177,
+        "tvmaze": 77778
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Институт",
+      "title_key": "институт",
+      "title_orig": null,
+      "aliases": [
+        "The Institute"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1304327,
+        "imdb": "tt10946316",
+        "shikimori": null,
+        "tvdb": 451177,
+        "tvmaze": 77778
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Марокканская мафия: Тоннано",
+      "title_key": "марокканская мафия тоннано",
+      "title_orig": null,
+      "aliases": [
+        "Mocro Mafia: Tonnano"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38454816",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "Flarrow Films",
+      "studio_key": "flarrow films",
+      "title": "Киберпанк: Бегущие по краю",
+      "title_key": "киберпанк бегущие по краю",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 2000102,
+        "imdb": "tt12590266",
+        "shikimori": 42310
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "Flarrow Films",
+      "studio_key": "flarrow films",
+      "title": "Киберпанк: Бегущие по краю",
+      "title_key": "киберпанк бегущие по краю",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 2000102,
+        "imdb": "tt12590266",
+        "shikimori": 42310
       }
     },
     {
@@ -17594,6 +17956,34 @@
         "imdb": "tt33501934",
         "shikimori": 59953
       }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Голубая шкатулка 2 сезон  / Ao no Hako season 2",
+      "title_key": "голубая шкатулка 2 сезон ao no hako season 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Маска вермильона  / Shuiro no Kamen",
+      "title_key": "маска вермильона shuiro no kamen",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-20",
@@ -20998,6 +21388,26 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Мой счастливый брак: Спецвыпуски",
       "title_key": "мой счастливый брак спецвыпуски",
       "title_orig": "Watashi no Shiawase na Kekkon Special",
@@ -21479,6 +21889,108 @@
         "kinopoisk": 1049731,
         "imdb": "tt7441658",
         "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Люблю тебя, мой босс",
+      "title_key": "люблю тебя мой босс",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Путь аса: Акт II 2. Часть 2",
+      "title_key": "путь аса акт ii 2 часть 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 840074,
+        "imdb": "tt3105422",
+        "shikimori": 64505
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Аой Асито",
+      "title_key": "аой асито",
+      "title_orig": "Ao Ashi Season 2",
+      "aliases": [
+        "Ao Ashi Season 2"
+      ],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 61603
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [
+        "Ao no Hako Season 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
       }
     },
     {
