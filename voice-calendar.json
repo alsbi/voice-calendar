@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-20T00:29:56Z",
+  "generated_at": "2026-12-20T06:26:48Z",
   "rows": [
     {
       "date": "2026-12-13",
@@ -65,126 +65,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Военная хроника Ромелии",
-      "title_key": "военная хроника ромелии",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42727894",
-        "shikimori": 59787
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Даже у студсовета есть косяки!",
-      "title_key": "даже у студсовета есть косяки",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650242",
-        "shikimori": 61578
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Коллекционер ужасов",
-      "title_key": "коллекционер ужасов",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt48391033",
-        "shikimori": 63053
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Магический исследователь",
-      "title_key": "магический исследователь",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41296506",
-        "shikimori": 56733
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Маска вермильона",
-      "title_key": "маска вермильона",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41153966",
-        "shikimori": 61999
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Покемон (2023) : Горизонты",
-      "title_key": "покемон 2023 горизонты",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Ранма 1/2 (2024)",
-      "title_key": "ранма 1 2 2024",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 59145
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Сага о Маленькой Девочке",
       "title_key": "сага о маленькой девочке",
       "title_orig": null,
@@ -207,24 +87,6 @@
       "episode": null,
       "type": "movie",
       "ids": {}
-    },
-    {
-      "date": "2026-12-13",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Чёрный клевер",
-      "title_key": "черный клевер",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 1049731,
-        "imdb": "tt7441658",
-        "shikimori": 34572
-      }
     },
     {
       "date": "2026-12-13",
@@ -2841,24 +2703,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Великий король Мунму",
-      "title_key": "великий король мунму",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13929050,
-        "imdb": "tt42152429",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Голубая шкатулка",
       "title_key": "голубая шкатулка",
       "title_orig": null,
@@ -2870,24 +2714,6 @@
         "kinopoisk": 6353148,
         "imdb": "tt32639706",
         "shikimori": 57181
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Дар",
-      "title_key": "дар",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 1253036,
-        "imdb": "tt10075318",
-        "shikimori": null
       }
     },
     {
@@ -14704,24 +14530,6 @@
     {
       "date": "2026-12-19",
       "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Хороший партнер",
-      "title_key": "хороший партнер",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5900587,
-        "imdb": "tt32840498",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "fact",
       "studio": "AniDub Online",
       "studio_key": "anidub online",
       "title": "Голубая шкатулка 2",
@@ -16873,6 +16681,198 @@
     },
     {
       "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Великий король Мунму",
+      "title_key": "великий король мунму",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13929050,
+        "imdb": "tt42152429",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Дар",
+      "title_key": "дар",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 1253036,
+        "imdb": "tt10075318",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Магический исследователь",
+      "title_key": "магический исследователь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41296506",
+        "shikimori": 56733
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Покемон (2023) : Горизонты",
+      "title_key": "покемон 2023 горизонты",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Ранма 1/2 (2024)",
+      "title_key": "ранма 1 2 2024",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 59145
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Хороший партнер",
+      "title_key": "хороший партнер",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5900587,
+        "imdb": "tt32840498",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Чёрный клевер",
+      "title_key": "черный клевер",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 1049731,
+        "imdb": "tt7441658",
+        "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-20",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -17338,6 +17338,34 @@
         "imdb": "tt43650323",
         "shikimori": 63509
       }
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-20",
@@ -21331,6 +21359,26 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "В поисках зомби",
+      "title_key": "в поисках зомби",
+      "title_orig": null,
+      "aliases": [
+        "v poiskah zombi sezon 1"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691424",
+        "shikimori": 62524
       }
     },
     {
