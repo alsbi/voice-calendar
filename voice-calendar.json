@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-21T00:26:39Z",
+  "generated_at": "2026-12-21T06:27:39Z",
   "rows": [
     {
       "date": "2026-12-14",
@@ -79,108 +79,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Голубая шкатулка",
-      "title_key": "голубая шкатулка",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 6353148,
-        "imdb": "tt32639706",
-        "shikimori": 57181
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Драгонболл: Супер - Бирус",
-      "title_key": "драгонболл супер бирус",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Дядечка, которому нравятся милые вещи",
-      "title_key": "дядечка которому нравятся милые вещи",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 62907
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Издалека",
-      "title_key": "издалека",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691315",
-        "shikimori": 63753
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Операция: Семейка Ёдзакура",
-      "title_key": "операция семейка едзакура",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt31131310",
-        "shikimori": 53865
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Отель для нелюдей",
-      "title_key": "отель для нелюдей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt35995459",
-        "shikimori": 60260
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Перерождение в аристократа со способностью анализа",
       "title_key": "перерождение в аристократа со способностью анализа",
       "title_orig": null,
@@ -192,36 +90,6 @@
         "kinopoisk": 6361110,
         "imdb": "tt31975847",
         "shikimori": 55265
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Путь аса: Акт 2",
-      "title_key": "путь аса акт 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
-      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 60948
       }
     },
     {
@@ -14350,24 +14218,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Великий король Мунму",
-      "title_key": "великий король мунму",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13929050,
-        "imdb": "tt42152429",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Военная хроника Ромелии",
       "title_key": "военная хроника ромелии",
       "title_orig": null,
@@ -14397,24 +14247,6 @@
         "kinopoisk": null,
         "imdb": "tt43650242",
         "shikimori": 61578
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Дар",
-      "title_key": "дар",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 1253036,
-        "imdb": "tt10075318",
-        "shikimori": null
       }
     },
     {
@@ -16545,6 +16377,210 @@
     },
     {
       "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Великий король Мунму",
+      "title_key": "великий король мунму",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13929050,
+        "imdb": "tt42152429",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Дар",
+      "title_key": "дар",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 1253036,
+        "imdb": "tt10075318",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Драгонболл: Супер - Бирус",
+      "title_key": "драгонболл супер бирус",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Дядечка, которому нравятся милые вещи",
+      "title_key": "дядечка которому нравятся милые вещи",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 62907
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Операция: Семейка Ёдзакура",
+      "title_key": "операция семейка едзакура",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31131310",
+        "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35995459",
+        "shikimori": 60260
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Признание",
+      "title_key": "признание",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 1049712,
+        "imdb": "tt13182834",
+        "shikimori": 31634
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Путь аса: Акт 2",
+      "title_key": "путь аса акт 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 60948
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako 2nd Season",
+      "aliases": [
+        "Ao no Hako 2nd Season"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-21",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16556,6 +16592,24 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako 2nd Season",
+      "aliases": [
+        "Ao no Hako 2nd Season"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "shikimori": 61323
@@ -16581,6 +16635,28 @@
         "shikimori": 13759,
         "tvdb": 262114,
         "tvmaze": 5673
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Магический исследователь",
+      "title_key": "магический исследователь",
+      "title_orig": "Magical★Explorer",
+      "aliases": [
+        "Magical★Explorer"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41296506",
+        "shikimori": 56733,
+        "tvdb": 440056,
+        "tvmaze": 93848
       }
     },
     {
@@ -16986,6 +17062,28 @@
     {
       "date": "2026-12-21",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Позолоченный век",
+      "title_key": "позолоченный век",
+      "title_orig": null,
+      "aliases": [
+        "The Gilded Age"
+      ],
+      "season": 4,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1140676,
+        "imdb": "tt4406178",
+        "shikimori": null,
+        "tvdb": 364412,
+        "tvmaze": 34685
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
       "title": "Военная хроника Ромелии",
@@ -17258,6 +17356,20 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Непревзойдённый духовный император",
+      "title_key": "непревзойденный духовный император",
+      "title_orig": "无上神帝",
+      "aliases": [],
+      "season": null,
+      "episode": 669,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Пожиратель звёзд",
       "title_key": "пожиратель звезд",
       "title_orig": "吞噬星空",
@@ -17319,6 +17431,22 @@
         "tvdb": 386048,
         "tvmaze": 55549,
         "shikimori": 62907
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Ранма 1/2 (2024) 3",
+      "title_key": "ранма 1 2 2024 3",
+      "title_orig": "Ranma ½ (2024) 3rd Season",
+      "aliases": [],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 63801
       }
     },
     {
@@ -19579,7 +19707,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 669,
+      "episode": 670,
       "type": "series",
       "ids": {}
     },
@@ -21385,7 +21513,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 670,
+      "episode": 671,
       "type": "series",
       "ids": {}
     },
@@ -21797,7 +21925,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 671,
+      "episode": 672,
       "type": "series",
       "ids": {}
     },
@@ -22187,7 +22315,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 672,
+      "episode": 673,
       "type": "series",
       "ids": {}
     },
@@ -22599,7 +22727,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 673,
+      "episode": 674,
       "type": "series",
       "ids": {}
     },
@@ -22883,7 +23011,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 674,
+      "episode": 675,
       "type": "series",
       "ids": {}
     },
@@ -23269,7 +23397,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 675,
+      "episode": 676,
       "type": "series",
       "ids": {}
     },
@@ -23553,7 +23681,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 676,
+      "episode": 677,
       "type": "series",
       "ids": {}
     },
