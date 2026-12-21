@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-21T06:27:39Z",
+  "generated_at": "2026-12-21T12:27:03Z",
   "rows": [
     {
       "date": "2026-12-14",
@@ -16617,6 +16617,28 @@
     },
     {
       "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Кошечка из Сакурасо — новая озвучка",
+      "title_key": "кошечка из сакурасо новая озвучка",
+      "title_orig": "Sakurasou no Pet na Kanojo",
+      "aliases": [
+        "Sakurasou no Pet na Kanojo"
+      ],
+      "season": null,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 705745,
+        "imdb": "tt2296348",
+        "shikimori": 13759,
+        "tvdb": 262114,
+        "tvmaze": 5673
+      }
+    },
+    {
+      "date": "2026-12-21",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16628,6 +16650,28 @@
       ],
       "season": null,
       "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 705745,
+        "imdb": "tt2296348",
+        "shikimori": 13759,
+        "tvdb": 262114,
+        "tvmaze": 5673
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Кошечка из Сакурасо — новая озвучка",
+      "title_key": "кошечка из сакурасо новая озвучка",
+      "title_orig": "Sakurasou no Pet na Kanojo",
+      "aliases": [
+        "Sakurasou no Pet na Kanojo"
+      ],
+      "season": null,
+      "episode": 20,
       "type": "series",
       "ids": {
         "kinopoisk": 705745,
@@ -17001,6 +17045,26 @@
     },
     {
       "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": "Hotel Inhumans 2",
+      "aliases": [
+        "Hotel Inhumans 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt35995459",
+        "shikimori": 60260
+      }
+    },
+    {
+      "date": "2026-12-21",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -17064,6 +17128,48 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Контроль за животными",
+      "title_key": "контроль за животными",
+      "title_orig": null,
+      "aliases": [
+        "Animal Control"
+      ],
+      "season": 5,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5155291,
+        "imdb": "tt21376524",
+        "shikimori": null,
+        "tvdb": 423022,
+        "tvmaze": 63266
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Мэйфейрские ведьмы",
+      "title_key": "мэйфейрские ведьмы",
+      "title_orig": null,
+      "aliases": [
+        "Mayfair Witches"
+      ],
+      "season": 3,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4765525,
+        "imdb": "tt15428778",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Позолоченный век",
       "title_key": "позолоченный век",
       "title_orig": null,
@@ -17079,6 +17185,72 @@
         "shikimori": null,
         "tvdb": 364412,
         "tvmaze": 34685
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Самые обычные мужики",
+      "title_key": "самые обычные мужики",
+      "title_orig": null,
+      "aliases": [
+        "Universal Basic Guys"
+      ],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt23469464",
+        "shikimori": null,
+        "tvdb": 426957,
+        "tvmaze": 65072
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": null,
+      "aliases": [
+        "The Simpsons"
+      ],
+      "season": 38,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Уэнтуорт: Дом на полпути",
+      "title_key": "уэнтуорт дом на полпути",
+      "title_orig": null,
+      "aliases": [
+        "Wentworth: Halfway Home"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14336912,
+        "imdb": "tt39690171",
+        "shikimori": null,
+        "tvdb": 474399,
+        "tvmaze": 93302
       }
     },
     {
@@ -17447,6 +17619,44 @@
       "type": "series",
       "ids": {
         "shikimori": 63801
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": "Hotaru no Yomeiri",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [
+        "kollekcioner uzhasov"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
       }
     },
     {
@@ -22248,6 +22458,24 @@
     {
       "date": "2027-01-04",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Дневник сорокалетнего мудреца в другом мире",
+      "title_key": "дневник сорокалетнего мудреца в другом мире",
+      "title_orig": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "aliases": [
+        "Around 40 Kenja no Isekai Seikatsu Nikki"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63998
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -22889,6 +23117,42 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Магия и мускулы",
+      "title_key": "магия и мускулы",
+      "title_orig": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+      "aliases": [
+        "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen"
+      ],
+      "season": 3,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5332447,
+        "imdb": "tt21209804",
+        "shikimori": 52211
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Реинкарнация в игровом мире «Жизнь в подземелье»: Геймер проходит «Руководство по трудоустройству в подземельях» с самого начала",
+      "title_key": "реинкарнация в игровом мире жизнь в подземелье геймер проходит руководство по трудоустройству в подземельях с самого начала",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63706
       }
     },
     {
