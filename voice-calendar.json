@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-22T06:26:46Z",
+  "generated_at": "2026-12-22T12:26:55Z",
   "rows": [
     {
       "date": "2026-12-15",
@@ -14902,6 +14902,40 @@
     {
       "date": "2026-12-21",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Пожиратель звёзд",
+      "title_key": "пожиратель звезд",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 255,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4519776,
+        "imdb": "tt17050076",
+        "shikimori": 44218
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Я перевоплотился в гоблина, вопросы есть?",
+      "title_key": "я перевоплотился в гоблина вопросы есть",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 63712
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Коллекционер ужасов",
@@ -16246,6 +16280,24 @@
     {
       "date": "2026-12-22",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Военная хроника Ромелии",
+      "title_key": "военная хроника ромелии",
+      "title_orig": "Romelia Senki",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42727894",
+        "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Авария",
@@ -16409,6 +16461,26 @@
     },
     {
       "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-22",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16420,6 +16492,26 @@
       ],
       "season": null,
       "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 11,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16485,6 +16577,26 @@
         "kinopoisk": 14411895,
         "imdb": "tt44757191",
         "shikimori": 64326
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Токийские мстители: Арка Трёх Небожителей",
+      "title_key": "токийские мстители арка трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [
+        "Tokyo Revengers: Santen Sensou-hen"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
       }
     },
     {
@@ -16623,6 +16735,110 @@
         "kinopoisk": null,
         "imdb": "tt42938834",
         "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Пожиратель звёзд",
+      "title_key": "пожиратель звезд",
+      "title_orig": "Tunshi Xingkong",
+      "aliases": [
+        "Tunshi Xingkong"
+      ],
+      "season": null,
+      "episode": 255,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4519776,
+        "imdb": "tt17050076",
+        "shikimori": 44218
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Клиника святого Дэниса",
+      "title_key": "клиника святого дэниса",
+      "title_orig": null,
+      "aliases": [
+        "St. Denis Medical"
+      ],
+      "season": 3,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5965210,
+        "imdb": "tt21433690",
+        "shikimori": null,
+        "tvdb": 435916,
+        "tvmaze": 63498
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Падение и взлет Реджи Динкинса",
+      "title_key": "падение и взлет реджи динкинса",
+      "title_orig": null,
+      "aliases": [
+        "The Fall and Rise of Reggie Dinkins"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10646408,
+        "imdb": "tt36153709",
+        "shikimori": null,
+        "tvdb": 463588,
+        "tvmaze": 84605
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Убийства в одном здании",
+      "title_key": "убийства в одном здании",
+      "title_orig": null,
+      "aliases": [
+        "Only Murders in the Building"
+      ],
+      "season": 6,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4295380,
+        "imdb": "tt12851524",
+        "shikimori": null,
+        "tvdb": 399959,
+        "tvmaze": 48830
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Песнь ночных сов",
+      "title_key": "песнь ночных сов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4747023,
+        "imdb": "tt15975122",
+        "shikimori": 50346
       }
     },
     {
@@ -16948,6 +17164,22 @@
       "aliases": [],
       "season": null,
       "episode": 720,
+      "type": "series",
+      "ids": {
+        "shikimori": 41409
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Повелитель бесстрашного духа",
+      "title_key": "повелитель бесстрашного духа",
+      "title_orig": "武神主宰",
+      "aliases": [],
+      "season": null,
+      "episode": 721,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -19963,7 +20195,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 721,
+      "episode": 722,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -20478,6 +20710,26 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Токийские мстители: Арка Трёх Небожителей",
+      "title_key": "токийские мстители арка трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [
+        "Tokyo Revengers: Santen Sensou-hen"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
       "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
       "title_orig": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
@@ -20817,7 +21069,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 722,
+      "episode": 723,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -21367,7 +21619,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 723,
+      "episode": 724,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -21617,7 +21869,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 724,
+      "episode": 725,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -21806,6 +22058,24 @@
     {
       "date": "2027-01-08",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Мужчина, лишённый лицензии авантюриста, наслаждается спокойной жизнью, потому что у него есть прекрасная дочь",
+      "title_key": "мужчина лишенный лицензии авантюриста наслаждается спокойной жизнью потому что у него есть прекрасная дочь",
+      "title_orig": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
+      "aliases": [
+        "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63256
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -21988,6 +22258,24 @@
     {
       "date": "2027-01-09",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Рана и бинт",
+      "title_key": "рана и бинт",
+      "title_orig": "Kizuguchi to Houtai",
+      "aliases": [
+        "Kizuguchi to Houtai"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 64600
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
       "title": "Владыка множества миров",
@@ -22112,6 +22400,26 @@
     {
       "date": "2027-01-10",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Рубеж Шангри-Ла: Любитель игрошлака бросает вызов топ-игре",
+      "title_key": "рубеж шангри ла любитель игрошлака бросает вызов топ игре",
+      "title_orig": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season",
+      "aliases": [
+        "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su 3rd Season"
+      ],
+      "season": 3,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5428398,
+        "imdb": "tt28776190",
+        "shikimori": 52347
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Герб демонов",
@@ -22159,7 +22467,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 725,
+      "episode": 726,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -22327,7 +22635,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 726,
+      "episode": 727,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -22811,7 +23119,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 727,
+      "episode": 728,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -22988,6 +23296,26 @@
     {
       "date": "2027-01-19",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Дни Сакамото",
+      "title_key": "дни сакамото",
+      "title_orig": "Sakamoto Days 2nd Season",
+      "aliases": [
+        "Sakamoto Days 2nd Season"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9164643,
+        "imdb": "tt38488719",
+        "shikimori": 58939
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
       "title": "Владыка множества миров",
@@ -23029,7 +23357,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 728,
+      "episode": 729,
       "type": "series",
       "ids": {
         "shikimori": 41409
