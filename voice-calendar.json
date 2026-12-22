@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-22T12:26:55Z",
+  "generated_at": "2026-12-22T18:27:09Z",
   "rows": [
     {
       "date": "2026-12-15",
@@ -16016,6 +16016,474 @@
       "kind": "fact",
       "studio": "РуАниме / DEEP",
       "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 21,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Ким и Джим",
+      "title_key": "ким и джим",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 26,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425465,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
       "title": "Я ведьма, которую возлюбленный попросил создать любовное зелье",
       "title_key": "я ведьма которую возлюбленный попросил создать любовное зелье",
       "title_orig": null,
@@ -16298,6 +16766,20 @@
     {
       "date": "2026-12-22",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Ранма 3",
+      "title_key": "ранма 3",
+      "title_orig": "Ranma ½ TV3",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Авария",
@@ -16561,6 +17043,24 @@
     },
     {
       "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Ранма 1/2 (2024) 3",
+      "title_key": "ранма 1 2 2024 3",
+      "title_orig": "Ranma ½ (2024) 3rd Season",
+      "aliases": [
+        "Ranma ½ (2024) 3rd Season"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 63801
+      }
+    },
+    {
+      "date": "2026-12-22",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16742,6 +17242,50 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": "Nia Liston: The Merciless Maiden",
+      "aliases": [
+        "Nia Liston: The Merciless Maiden"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41296544",
+        "shikimori": 63382,
+        "tvdb": 473266,
+        "tvmaze": 94674
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью",
+      "title_key": "изгнанный читер чародей наслаждается беззаботной второй жизнью",
+      "title_orig": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "aliases": [
+        "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691412",
+        "shikimori": null,
+        "tvdb": 473642,
+        "tvmaze": 94499
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Пожиратель звёзд",
       "title_key": "пожиратель звезд",
       "title_orig": "Tunshi Xingkong",
@@ -16799,6 +17343,186 @@
         "shikimori": null,
         "tvdb": 463588,
         "tvmaze": 84605
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тайный дневник Адриана Моула, 13¾ года",
+      "title_key": "тайный дневник адриана моула 13 года",
+      "title_orig": null,
+      "aliases": [
+        "The Secret Diary of Adrian Mole Aged 13¾"
+      ],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 592303,
+        "imdb": "tt0088604",
+        "shikimori": null
       }
     },
     {
@@ -16886,6 +17610,22 @@
       "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako 2",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
       "title": "Операция: Семейка Ёдзакура 2",
       "title_key": "операция семейка едзакура 2",
       "title_orig": "Yozakura-san Chi no Daisakusen 2",
@@ -16965,6 +17705,44 @@
       "type": "series",
       "ids": {
         "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": "The Simpsons",
+      "aliases": [],
+      "season": 38,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
       }
     },
     {
@@ -17220,6 +17998,56 @@
         "imdb": "tt28210907",
         "shikimori": 54437
       }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": "Fool Night",
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Тантара",
+      "title_key": "тантара",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-22",
@@ -19738,6 +20566,22 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Поглощая звезду",
+      "title_key": "поглощая звезду",
+      "title_orig": null,
+      "aliases": [
+        "pogloschaja zvezdu sezon 2 2022 1080 hd"
+      ],
+      "season": 2,
+      "episode": 230,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Семь рыцарей королевства Марронье",
       "title_key": "семь рыцарей королевства марронье",
       "title_orig": null,
@@ -20986,6 +21830,22 @@
     {
       "date": "2026-12-29",
       "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Институт",
@@ -21091,6 +21951,230 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Безжалостная леди Ния Листон",
+      "title_key": "безжалостная леди ния листон",
+      "title_orig": null,
+      "aliases": [
+        "bezzhalostnaja ledi nija liston sezon 1"
+      ],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14563654,
+        "imdb": "tt41296544",
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Боевой континент 2: Непревзойдённая секта Тан",
+      "title_key": "боевой континент 2 непревзойденная секта тан",
+      "title_orig": null,
+      "aliases": [
+        "boevoj kontinent 2 neprevzojdennaja sekta tan sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 185,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Боевой мастер",
+      "title_key": "боевой мастер",
+      "title_orig": null,
+      "aliases": [
+        "boevoj_master_sezon_1_2020_1080_hd"
+      ],
+      "season": 1,
+      "episode": 721,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4291417,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": null,
+      "aliases": [
+        "vechnaja volja sezon 4"
+      ],
+      "season": 4,
+      "episode": 26,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Дух битвы: Небеса изолированного мира",
+      "title_key": "дух битвы небеса изолированного мира",
+      "title_orig": null,
+      "aliases": [
+        "duh bitvy nebesa izolirovannogo mira sezon 1"
+      ],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": null,
+      "aliases": [
+        "kontinent sily i duha sezon 1"
+      ],
+      "season": 1,
+      "episode": 244,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Копэн",
+      "title_key": "копэн",
+      "title_orig": null,
+      "aliases": [
+        "kopjen sezon 1"
+      ],
+      "season": 1,
+      "episode": 90,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt36270045",
+        "shikimori": 60534
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Непревзойденный царь небес",
+      "title_key": "непревзойденный царь небес",
+      "title_orig": null,
+      "aliases": [
+        "neprevzojdennyj car nebes sezon 3 2021 1080 hd"
+      ],
+      "season": 3,
+      "episode": 541,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Почтенный мастер всех миров",
+      "title_key": "почтенный мастер всех миров",
+      "title_orig": null,
+      "aliases": [
+        "pochtennyj master vseh mirov sezon 3"
+      ],
+      "season": 3,
+      "episode": 238,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Практикуя ци сто тысяч лет",
+      "title_key": "практикуя ци сто тысяч лет",
+      "title_orig": null,
+      "aliases": [
+        "praktikuja ci sto tysjach let sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 406,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8870185,
+        "imdb": "tt28210907",
+        "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Противостоящий Небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": null,
+      "aliases": [
+        "protivostojaschij nebesam sezon 1 2021 1080 hd"
+      ],
+      "season": 1,
+      "episode": 578,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Рассекая небосвод",
+      "title_key": "рассекая небосвод",
+      "title_orig": null,
+      "aliases": [
+        "rassekaja nebosvod sezon 1"
+      ],
+      "season": 1,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15020761,
+        "imdb": "tt44687828",
+        "shikimori": 62789
       }
     },
     {
@@ -21802,6 +22886,24 @@
       "episode": 25,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+      "aliases": [
+        "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 63382
+      }
     },
     {
       "date": "2027-01-05",
