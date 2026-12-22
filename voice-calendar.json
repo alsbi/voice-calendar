@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-22T00:29:53Z",
+  "generated_at": "2026-12-22T06:26:46Z",
   "rows": [
     {
       "date": "2026-12-15",
@@ -49,22 +49,6 @@
       "episode": 11,
       "type": "series",
       "ids": {}
-    },
-    {
-      "date": "2026-12-15",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Я перевоплотился в гоблина, вопросы есть?",
-      "title_key": "я перевоплотился в гоблина вопросы есть",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 63712
-      }
     },
     {
       "date": "2026-12-15",
@@ -2268,24 +2252,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Авария",
-      "title_key": "авария",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 471130,
-        "imdb": "tt1753465",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
       "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
       "title_orig": null,
@@ -2331,24 +2297,6 @@
         "kinopoisk": null,
         "imdb": "tt41278592",
         "shikimori": 63489
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сигнал",
-      "title_key": "сигнал",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 965848,
-        "imdb": "tt5332206",
-        "shikimori": null
       }
     },
     {
@@ -16298,6 +16246,58 @@
     {
       "date": "2026-12-22",
       "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Авария",
+      "title_key": "авария",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 471130,
+        "imdb": "tt1753465",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сигнал",
+      "title_key": "сигнал",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 965848,
+        "imdb": "tt5332206",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Я перевоплотился в гоблина, вопросы есть?",
+      "title_key": "я перевоплотился в гоблина вопросы есть",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63712
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
       "studio": "AniDub Online",
       "studio_key": "anidub online",
       "title": "Военная хроника Ромелии",
@@ -16311,6 +16311,24 @@
         "kinopoisk": null,
         "imdb": "tt42727894",
         "shikimori": 59787
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
       }
     },
     {
@@ -16735,6 +16753,86 @@
     },
     {
       "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Бунтари на пуантах",
+      "title_key": "бунтари на пуантах",
+      "title_orig": null,
+      "aliases": [
+        "Rebels on Pointe"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Джерри Ли Льюис: Проблемы в голове",
+      "title_key": "джерри ли льюис проблемы в голове",
+      "title_orig": null,
+      "aliases": [
+        "Jerry Lee Lewis: Trouble in Mind"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Машина доверия",
+      "title_key": "машина доверия",
+      "title_orig": null,
+      "aliases": [
+        "Trust Machine: The Story of Blockchain"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Мои Меркурии",
+      "title_key": "мои меркурии",
+      "title_orig": null,
+      "aliases": [
+        "My Mercury"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Революция изображения",
+      "title_key": "революция изображения",
+      "title_orig": null,
+      "aliases": [
+        "The Image Revolution"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-22",
       "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
@@ -16810,6 +16908,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Владыка множества миров",
+      "title_key": "владыка множества миров",
+      "title_orig": "万界独尊",
+      "aliases": [],
+      "season": null,
+      "episode": 512,
+      "type": "series",
+      "ids": {
+        "shikimori": 48684
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Окутывая небеса",
       "title_key": "окутывая небеса",
       "title_orig": "遮天",
@@ -16850,6 +16964,24 @@
       "aliases": [],
       "season": null,
       "episode": 405,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8870185,
+        "imdb": "tt28210907",
+        "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Практикуя ци сто тысяч лет",
+      "title_key": "практикуя ци сто тысяч лет",
+      "title_orig": "炼气十万年",
+      "aliases": [],
+      "season": null,
+      "episode": 406,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -19193,7 +19325,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 512,
+      "episode": 513,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -19263,7 +19395,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 406,
+      "episode": 407,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -20651,7 +20783,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 513,
+      "episode": 514,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -20701,7 +20833,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 407,
+      "episode": 408,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -21043,7 +21175,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 514,
+      "episode": 515,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21113,7 +21245,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 408,
+      "episode": 409,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -21451,7 +21583,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 515,
+      "episode": 516,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21501,7 +21633,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 409,
+      "episode": 410,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -21863,7 +21995,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 516,
+      "episode": 517,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -21933,7 +22065,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 410,
+      "episode": 411,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -22161,7 +22293,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 517,
+      "episode": 518,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22211,7 +22343,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 411,
+      "episode": 412,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -22551,7 +22683,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 518,
+      "episode": 519,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22621,7 +22753,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 412,
+      "episode": 413,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -22863,7 +22995,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 519,
+      "episode": 520,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -22913,7 +23045,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 413,
+      "episode": 414,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
