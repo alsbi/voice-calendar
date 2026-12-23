@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-23T00:26:33Z",
+  "generated_at": "2026-12-23T06:27:38Z",
   "rows": [
     {
       "date": "2026-12-16",
@@ -20,22 +20,6 @@
         "kinopoisk": null,
         "imdb": "tt43650323",
         "shikimori": 63509
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
-      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 63382
       }
     },
     {
@@ -90,42 +74,6 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 63366
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Тёмная машина",
-      "title_key": "темная машина",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39390769",
-        "shikimori": 59415
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
       }
     },
     {
@@ -10425,7 +10373,7 @@
       "episode": 12,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15788005,
         "imdb": "tt35995459",
         "shikimori": 60260
       }
@@ -11939,7 +11887,7 @@
       "episode": 12,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15788005,
         "imdb": "tt35995459",
         "shikimori": 60260
       }
@@ -12221,7 +12169,7 @@
       "episode": null,
       "type": "movie",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15788005,
         "imdb": "tt35995459",
         "shikimori": 60260
       }
@@ -12743,7 +12691,7 @@
       "episode": 12,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15788005,
         "imdb": "tt35995459",
         "shikimori": 60260
       }
@@ -14557,42 +14505,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Авария",
-      "title_key": "авария",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 471130,
-        "imdb": "tt1753465",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сигнал",
-      "title_key": "сигнал",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 965848,
-        "imdb": "tt5332206",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Я перевоплотился в гоблина, вопросы есть?",
       "title_key": "я перевоплотился в гоблина вопросы есть",
       "title_orig": null,
@@ -16112,6 +16024,124 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AlexFilm",
+      "studio_key": "alexfilm",
+      "title": "Херши",
+      "title_key": "херши",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Авария",
+      "title_key": "авария",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 471130,
+        "imdb": "tt1753465",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
+      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63382
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Пупелль из города дымоходов: Часовая башня обещания",
+      "title_key": "пупелль из города дымоходов часовая башня обещания",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 61492
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сигнал",
+      "title_key": "сигнал",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 965848,
+        "imdb": "tt5332206",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Тёмная машина",
+      "title_key": "темная машина",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390769",
+        "shikimori": 59415
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16376,6 +16406,110 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Зачистка",
+      "title_key": "зачистка",
+      "title_orig": null,
+      "aliases": [
+        "The Cleaner"
+      ],
+      "season": 4,
+      "episode": 0,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4531090,
+        "imdb": "tt20833440",
+        "shikimori": null,
+        "tvdb": 387642,
+        "tvmaze": 49930
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ноктюрн",
+      "title_key": "ноктюрн",
+      "title_orig": null,
+      "aliases": [
+        "Nocturne"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 453163,
+        "imdb": "tt1957985",
+        "shikimori": 33908,
+        "tvdb": 430654,
+        "tvmaze": 66811
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Плохая обезьяна",
+      "title_key": "плохая обезьяна",
+      "title_orig": null,
+      "aliases": [
+        "Bad Monkey"
+      ],
+      "season": 2,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4527030,
+        "imdb": "tt15203646",
+        "shikimori": null,
+        "tvdb": 408436,
+        "tvmaze": 56778
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Тимберлейк",
+      "title_key": "тимберлейк",
+      "title_orig": null,
+      "aliases": [
+        "Timberlake"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15305978,
+        "imdb": "tt52101992",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
@@ -16442,6 +16576,24 @@
         "kinopoisk": null,
         "imdb": "tt41153966",
         "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
       }
     },
     {
@@ -19125,7 +19277,7 @@
       "episode": 13,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15788005,
         "imdb": "tt35995459",
         "shikimori": 60260
       }
