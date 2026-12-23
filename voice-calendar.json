@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-23T12:26:48Z",
+  "generated_at": "2026-12-23T18:27:14Z",
   "rows": [
     {
       "date": "2026-12-16",
@@ -12227,24 +12227,6 @@
       "kind": "fact",
       "studio": "AniDub Online",
       "studio_key": "anidub online",
-      "title": "Даже у студсовета есть косяки!",
-      "title_key": "даже у студсовета есть косяки",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650242",
-        "shikimori": 61578
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "kind": "fact",
-      "studio": "AniDub Online",
-      "studio_key": "anidub online",
       "title": "Киберпанк: Бегущие по краю 2",
       "title_key": "киберпанк бегущие по краю 2",
       "title_orig": null,
@@ -14829,6 +14811,96 @@
     {
       "date": "2026-12-22",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Дух битвы [Перезапуск]: Небеса изолированного мира",
+      "title_key": "дух битвы перезапуск небеса изолированного мира",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295113",
+        "shikimori": 63818
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Окутывая небеса",
+      "title_key": "окутывая небеса",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 195,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7679842,
+        "imdb": "tt27617390",
+        "shikimori": 51289
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Тёмная машина",
+      "title_key": "темная машина",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39390769",
+        "shikimori": 59415
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
@@ -16399,6 +16471,38 @@
     {
       "date": "2026-12-23",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako TV2",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Я хочу любить тебя до самой смерти",
+      "title_key": "я хочу любить тебя до самой смерти",
+      "title_orig": "Kimi ga Shinu made Koi wo Shitai",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61126
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Авария",
@@ -16443,6 +16547,8 @@
       "episode": null,
       "type": "movie",
       "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39371353",
         "shikimori": 61492
       }
     },
@@ -16505,6 +16611,24 @@
       "kind": "fact",
       "studio": "AniDub Online",
       "studio_key": "anidub online",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
       "title": "Свадьба светлячков",
       "title_key": "свадьба светлячков",
       "title_orig": null,
@@ -16560,6 +16684,24 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16581,6 +16723,62 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Отель для нелюдей 2",
+      "title_key": "отель для нелюдей 2",
+      "title_orig": "Hotel Inhumans 2nd Season",
+      "aliases": [
+        "Hotel Inhumans 2nd Season"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 62590
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Путь аса: Акт II 2. Часть 2",
+      "title_key": "путь аса акт ii 2 часть 2",
+      "title_orig": "Diamond no Ace: Act II Second Season Part 2",
+      "aliases": [
+        "Diamond no Ace: Act II Second Season Part 2"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 840074,
+        "imdb": "tt3105422",
+        "shikimori": 64505
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Ранма 1/2 (2024) 3",
       "title_key": "ранма 1 2 2024 3",
       "title_orig": "Ranma ½ (2024) 3rd Season",
@@ -16592,6 +16790,26 @@
       "type": "series",
       "ids": {
         "shikimori": 63801
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": "Marronnier Oukoku no Shichinin no Kishi",
+      "aliases": [
+        "Marronnier Oukoku no Shichinin no Kishi"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
       }
     },
     {
@@ -16742,6 +16960,44 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Детектив уже мёртв",
+      "title_key": "детектив уже мертв",
+      "title_orig": "Tantei wa Mou, Shindeiru. Season 2",
+      "aliases": [
+        "Tantei wa Mou, Shindeiru. Season 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Магия вернувшегося должна быть особенной",
+      "title_key": "магия вернувшегося должна быть особенной",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -16782,6 +17038,26 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сасаки и Пи",
+      "title_key": "сасаки и пи",
+      "title_orig": "Sasaki to Pii-chan Season 2",
+      "aliases": [
+        "Sasaki to Pii-chan Season 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 27524116,
+        "imdb": "tt27524116",
+        "shikimori": 52482
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -16798,6 +17074,26 @@
         "kinopoisk": 27524116,
         "imdb": "tt27524116",
         "shikimori": 52482
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сильнейшая ведьма в мире стартовала",
+      "title_key": "сильнейшая ведьма в мире стартовала",
+      "title_orig": "Sekai Saikyou no Majo, Hajimemashita",
+      "aliases": [
+        "Sekai Saikyou no Majo, Hajimemashita"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14670340,
+        "imdb": "tt43691408",
+        "shikimori": 64084
       }
     },
     {
@@ -16825,6 +17121,28 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Декстер: Воскрешение",
+      "title_key": "декстер воскрешение",
+      "title_orig": null,
+      "aliases": [
+        "Dexter: Resurrection"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6058297,
+        "imdb": "tt33043892",
+        "shikimori": null,
+        "tvdb": 452595,
+        "tvmaze": 78665
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Зачистка",
       "title_key": "зачистка",
       "title_orig": null,
@@ -16840,6 +17158,50 @@
         "shikimori": null,
         "tvdb": 387642,
         "tvmaze": 49930
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Игры Биста",
+      "title_key": "игры биста",
+      "title_orig": null,
+      "aliases": [
+        "Beast Games"
+      ],
+      "season": 3,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6862575,
+        "imdb": "tt31812476",
+        "shikimori": null,
+        "tvdb": 447806,
+        "tvmaze": 75430
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Игры Биста",
+      "title_key": "игры биста",
+      "title_orig": null,
+      "aliases": [
+        "Beast Games"
+      ],
+      "season": 3,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6862575,
+        "imdb": "tt31812476",
+        "shikimori": null,
+        "tvdb": 447806,
+        "tvmaze": 75430
       }
     },
     {
@@ -17011,6 +17373,24 @@
     {
       "date": "2026-12-23",
       "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Семейный план",
+      "title_key": "семейный план",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5436874,
+        "imdb": "tt31510539",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
       "studio": "LostFilm",
       "studio_key": "lostfilm",
       "title": "САС: Неизвестные герои",
@@ -17028,6 +17408,28 @@
         "shikimori": null,
         "tvdb": 368401,
         "tvmaze": 43539
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Третий лишний: Мультсериал",
+      "title_key": "третий лишний мультсериал",
+      "title_orig": "Ted: The Animated Series",
+      "aliases": [
+        "Ted: The Animated Series"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7918857,
+        "imdb": "tt36881756",
+        "shikimori": null,
+        "tvdb": 463501,
+        "tvmaze": 84576
       }
     },
     {
@@ -17139,6 +17541,24 @@
     {
       "date": "2026-12-23",
       "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Дар",
+      "title_key": "дар",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1253036,
+        "imdb": "tt10075318",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
       "studio": "Youkai Studio",
       "studio_key": "youkai studio",
       "title": "Маска Вермильона",
@@ -17152,6 +17572,24 @@
         "kinopoisk": null,
         "imdb": "tt41153966",
         "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
       }
     },
     {
@@ -20105,6 +20543,24 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Отель для нелюдей 2",
+      "title_key": "отель для нелюдей 2",
+      "title_orig": "Hotel Inhumans 2nd Season",
+      "aliases": [
+        "Hotel Inhumans 2nd Season"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 62590
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
       "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
       "title_orig": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -20155,6 +20611,26 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 840074,
+        "imdb": "tt3105422",
+        "shikimori": 64505
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Путь аса: Акт II 2. Часть 2",
+      "title_key": "путь аса акт ii 2 часть 2",
+      "title_orig": "Diamond no Ace: Act II Second Season Part 2",
+      "aliases": [
+        "Diamond no Ace: Act II Second Season Part 2"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": 840074,
@@ -20551,6 +21027,26 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": "Marronnier Oukoku no Shichinin no Kishi",
+      "aliases": [
+        "Marronnier Oukoku no Shichinin no Kishi"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": 14411895,
@@ -20958,6 +21454,38 @@
         "kinopoisk": 15020761,
         "imdb": "tt44687828",
         "shikimori": 62789
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Детектив уже мёртв 2",
+      "title_key": "детектив уже мертв 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 52480
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 60348
       }
     },
     {
