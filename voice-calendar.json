@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-23T06:27:38Z",
+  "generated_at": "2026-12-23T12:26:48Z",
   "rows": [
     {
       "date": "2026-12-16",
@@ -15735,6 +15735,366 @@
       "kind": "fact",
       "studio": "РуАниме / DEEP",
       "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Госпожа Чунь - судебный защитник",
+      "title_key": "госпожа чунь судебный защитник",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751675,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
       "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью",
       "title_key": "изгнанный читер чародей наслаждается беззаботной второй жизнью",
       "title_orig": null,
@@ -16142,6 +16502,24 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16258,6 +16636,24 @@
     },
     {
       "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Я перевоплотился в гоблина, вопросы есть?",
+      "title_key": "я перевоплотился в гоблина вопросы есть",
+      "title_orig": "Tensei Goblin dakedo Shitsumon Aru?",
+      "aliases": [
+        "Tensei Goblin dakedo Shitsumon Aru?"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 63712
+      }
+    },
+    {
+      "date": "2026-12-23",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16322,6 +16718,26 @@
       "type": "series",
       "ids": {
         "shikimori": 58518
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": "Yi Nian Yong Heng: Wanjie Ji",
+      "aliases": [
+        "Yi Nian Yong Heng: Wanjie Ji"
+      ],
+      "season": 4,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
       }
     },
     {
@@ -16431,6 +16847,68 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Король гольфа",
+      "title_key": "король гольфа",
+      "title_orig": null,
+      "aliases": [
+        "Stick"
+      ],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5511685,
+        "imdb": "tt31710249",
+        "shikimori": null,
+        "tvdb": 455562,
+        "tvmaze": 82227
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Макстон-холл",
+      "title_key": "макстон холл",
+      "title_orig": null,
+      "aliases": [
+        "Maxton Hall: The World Between Us"
+      ],
+      "season": 3,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5454228,
+        "imdb": "tt27792190",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Макстон-холл",
+      "title_key": "макстон холл",
+      "title_orig": null,
+      "aliases": [
+        "Maxton Hall: The World Between Us"
+      ],
+      "season": 3,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5454228,
+        "imdb": "tt27792190",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Ноктюрн",
       "title_key": "ноктюрн",
       "title_orig": null,
@@ -16475,6 +16953,28 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Проклятие острова Оук",
+      "title_key": "проклятие острова оук",
+      "title_orig": null,
+      "aliases": [
+        "The Curse of Oak Island"
+      ],
+      "season": 14,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 820519,
+        "imdb": "tt3455408",
+        "shikimori": null,
+        "tvdb": 276515,
+        "tvmaze": 1209
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Тимберлейк",
       "title_key": "тимберлейк",
       "title_orig": null,
@@ -16488,6 +16988,46 @@
         "kinopoisk": 15305978,
         "imdb": "tt52101992",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Тайный контракт ведьмы",
+      "title_key": "тайный контракт ведьмы",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "САС: Неизвестные герои",
+      "title_key": "сас неизвестные герои",
+      "title_orig": "SAS: Rogue Heroes",
+      "aliases": [
+        "SAS: Rogue Heroes"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4441587,
+        "imdb": "tt10405370",
+        "shikimori": null,
+        "tvdb": 368401,
+        "tvmaze": 43539
       }
     },
     {
@@ -16547,12 +17087,48 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Стать единственным бессмертным в мире после катаклизма",
+      "title_key": "стать единственным бессмертным в мире после катаклизма",
+      "title_orig": "混在末日，独自成仙",
+      "aliases": [],
+      "season": null,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Стражи гробниц",
       "title_key": "стражи гробниц",
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
       "episode": 27,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62218
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Стражи гробниц",
+      "title_key": "стражи гробниц",
+      "title_orig": "大夏守墓人",
+      "aliases": [],
+      "season": null,
+      "episode": 28,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16595,6 +17171,20 @@
         "imdb": "tt39394153",
         "shikimori": 63293
       }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Искажённая страна чудес: Эпизод Саванакло / Disney Twisted-Wonderland 2",
+      "title_key": "искаженная страна чудес эпизод саванакло disney twisted wonderland 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-23",
@@ -17208,7 +17798,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 28,
+      "episode": 29,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17784,7 +18374,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 14,
+      "episode": 15,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20402,7 +20992,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 15,
+      "episode": 16,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20420,7 +21010,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 29,
+      "episode": 30,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20546,7 +21136,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 30,
+      "episode": 31,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20686,7 +21276,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 16,
+      "episode": 17,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21193,6 +21783,24 @@
     {
       "date": "2027-01-06",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Реинкарнация и растроение личности",
+      "title_key": "реинкарнация и растроение личности",
+      "title_orig": "Isekai Tensei Soudouki",
+      "aliases": [
+        "Isekai Tensei Soudouki"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63730
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -21222,7 +21830,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 17,
+      "episode": 18,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21240,7 +21848,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 31,
+      "episode": 32,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21344,7 +21952,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 32,
+      "episode": 33,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21546,7 +22154,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 18,
+      "episode": 19,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21570,6 +22178,26 @@
       "type": "series",
       "ids": {
         "shikimori": 64600
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Яйба",
+      "title_key": "яйба",
+      "title_orig": "Shin Samurai-den Yaiba: Kaguya-hen",
+      "aliases": [
+        "Shin Samurai-den Yaiba: Kaguya-hen"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9238877,
+        "imdb": "tt33332400",
+        "shikimori": 58812
       }
     },
     {
@@ -21961,6 +22589,22 @@
     {
       "date": "2027-01-13",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Я получил читерские способности в другом мире и стал экстраординарным в реальном мире: История о том, как повышение уровня изменило мою жизнь",
+      "title_key": "я получил читерские способности в другом мире и стал экстраординарным в реальном мире история о том как повышение уровня изменило мою жизнь",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 52830
+      }
+    },
+    {
+      "date": "2027-01-13",
+      "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
       "title": "Стать единственным бессмертным в мире после катаклизма",
@@ -21968,7 +22612,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 19,
+      "episode": 20,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21986,12 +22630,32 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 33,
+      "episode": 34,
       "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62218
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Волчица и пряности: Торговец встречает мудрую волчицу",
+      "title_key": "волчица и пряности торговец встречает мудрую волчицу",
+      "title_orig": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+      "aliases": [
+        "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6046174,
+        "imdb": "tt28534254",
+        "shikimori": 51122
       }
     },
     {
@@ -22090,7 +22754,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 34,
+      "episode": 35,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22272,7 +22936,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 20,
+      "episode": 21,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22740,7 +23404,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 21,
+      "episode": 22,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22758,7 +23422,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 35,
+      "episode": 36,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22846,7 +23510,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 36,
+      "episode": 37,
       "type": "series",
       "ids": {
         "kinopoisk": null,
