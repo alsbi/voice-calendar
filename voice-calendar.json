@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-24T00:26:30Z",
+  "generated_at": "2026-12-24T06:29:30Z",
   "rows": [
     {
       "date": "2026-12-17",
@@ -25,40 +25,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Детектив уже мёртв",
-      "title_key": "детектив уже мертв",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Магия вернувшегося должна быть особенной",
-      "title_key": "магия вернувшегося должна быть особенной",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 54852
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "О моём перерождении в меч",
       "title_key": "о моем перерождении в меч",
       "title_orig": null,
@@ -70,24 +36,6 @@
         "kinopoisk": 4903753,
         "imdb": "tt15483602",
         "shikimori": 49891
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
       }
     },
     {
@@ -2262,24 +2210,6 @@
         "kinopoisk": null,
         "imdb": "tt43691398",
         "shikimori": 62615
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
       }
     },
     {
@@ -6780,7 +6710,7 @@
       "ids": {
         "kinopoisk": 5416358,
         "imdb": "tt28651453",
-        "shikimori": null
+        "shikimori": 49759
       }
     },
     {
@@ -15247,6 +15177,90 @@
     },
     {
       "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Детектив уже мёртв",
+      "title_key": "детектив уже мертв",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Магия вернувшегося должна быть особенной",
+      "title_key": "магия вернувшегося должна быть особенной",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 54852
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Могура",
+      "title_key": "могура",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сасаки и Пи",
+      "title_key": "сасаки и пи",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 27524116,
+        "imdb": "tt27524116",
+        "shikimori": 52482
+      }
+    },
+    {
+      "date": "2026-12-24",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15395,6 +15409,28 @@
         "kinopoisk": 13041489,
         "imdb": "tt33334216",
         "shikimori": 59741
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Омерта",
+      "title_key": "омерта",
+      "title_orig": null,
+      "aliases": [
+        "Omerta"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt44935554",
+        "shikimori": null,
+        "tvdb": 483180,
+        "tvmaze": 95651
       }
     },
     {
@@ -16436,7 +16472,7 @@
       "ids": {
         "kinopoisk": 5416358,
         "imdb": "tt28651453",
-        "shikimori": null
+        "shikimori": 49759
       }
     },
     {
