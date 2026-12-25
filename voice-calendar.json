@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-25T12:27:01Z",
+  "generated_at": "2026-12-25T18:26:10Z",
   "rows": [
     {
       "date": "2026-12-18",
@@ -13720,6 +13720,60 @@
     {
       "date": "2026-12-24",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Восставший против неба",
+      "title_key": "восставший против неба",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 39,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27517921",
+        "shikimori": 55745
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
+      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691398",
+        "shikimori": 62615
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Волшебник ледяного клинка правит миром",
@@ -14985,6 +15039,68 @@
     },
     {
       "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons Crest",
+      "aliases": [
+        "Demons Crest"
+      ],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Некий Айтем тёмной стороны",
+      "title_key": "некий айтем темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": "Hotaru no Yomeiri",
+      "aliases": [
+        "Hotaru no Yomeiri"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-25",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15094,6 +15210,28 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Король Фриско",
+      "title_key": "король фриско",
+      "title_orig": null,
+      "aliases": [
+        "Frisco King"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8251366,
+        "imdb": "tt37196475",
+        "shikimori": null,
+        "tvdb": 464494,
+        "tvmaze": 85216
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "О всех созданиях — больших и малых",
       "title_key": "о всех созданиях больших и малых",
       "title_orig": null,
@@ -15122,6 +15260,186 @@
       ],
       "season": 2,
       "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 10,
       "type": "series",
       "ids": {
         "kinopoisk": 565768,
@@ -15189,6 +15507,24 @@
         "shikimori": null,
         "tvdb": 473908,
         "tvmaze": 91455
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
       }
     },
     {
@@ -15274,6 +15610,24 @@
     {
       "date": "2026-12-25",
       "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
       "studio": "Jaskier",
       "studio_key": "jaskier",
       "title": "САСАКИ И ПИ. 2 СЕЗОН. 12 СЕРИЯ. ФИНАЛ СЕЗОНА. ДУБЛЯЖ",
@@ -15304,6 +15658,58 @@
         "imdb": "tt41295083",
         "shikimori": 61014
       }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Заряженное оружие",
+      "title_key": "заряженное оружие",
+      "title_orig": "National Lampoon's Loaded Weapon 1",
+      "aliases": [
+        "National Lampoon's Loaded Weapon 1"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Черный снег",
+      "title_key": "черный снег",
+      "title_orig": "Black Snow",
+      "aliases": [
+        "Black Snow"
+      ],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 154888,
+        "imdb": "tt0123450",
+        "shikimori": null,
+        "tvdb": 422279,
+        "tvmaze": 63510
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Гарри Поттер и Философский Камень",
+      "title_key": "гарри поттер и философский камень",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-25",
@@ -18697,6 +19103,28 @@
     {
       "date": "2027-01-01",
       "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons' Crest",
+      "aliases": [
+        "Demons' Crest"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
       "title": "Континент силы и духа",
@@ -18832,6 +19260,26 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": null,
+      "aliases": [
+        "gerb demonov sezon 1"
+      ],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045
       }
     },
     {
