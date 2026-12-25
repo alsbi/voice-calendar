@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-25T06:25:47Z",
+  "generated_at": "2026-12-25T12:27:01Z",
   "rows": [
     {
       "date": "2026-12-18",
@@ -15028,6 +15028,72 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Гарри Поттер",
+      "title_key": "гарри поттер",
+      "title_orig": null,
+      "aliases": [
+        "Harry Potter"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4324441,
+        "imdb": "tt13918446",
+        "shikimori": null,
+        "tvdb": 433637,
+        "tvmaze": 68803
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Гарри Поттер",
+      "title_key": "гарри поттер",
+      "title_orig": null,
+      "aliases": [
+        "Harry Potter"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4324441,
+        "imdb": "tt13918446",
+        "shikimori": null,
+        "tvdb": 433637,
+        "tvmaze": 68803
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Долина соблазна",
+      "title_key": "долина соблазна",
+      "title_orig": null,
+      "aliases": [
+        "P-Valley"
+      ],
+      "season": 3,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1220026,
+        "imdb": "tt9340526",
+        "shikimori": null,
+        "tvdb": 356405,
+        "tvmaze": 19678
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "О всех созданиях — больших и малых",
       "title_key": "о всех созданиях больших и малых",
       "title_orig": null,
@@ -15041,6 +15107,66 @@
         "kinopoisk": 1309507,
         "imdb": "tt10590066",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Ученик",
+      "title_key": "ученик",
+      "title_orig": null,
+      "aliases": [
+        "Çirak"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 565768,
+        "imdb": "tt0364782",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Шершни",
+      "title_key": "шершни",
+      "title_orig": null,
+      "aliases": [
+        "Yellowjackets"
+      ],
+      "season": 4,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1321182,
+        "imdb": "tt11041332",
+        "shikimori": null,
+        "tvdb": 399731,
+        "tvmaze": 36672
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "DOBROVOICE",
+      "studio_key": "dobrovoice",
+      "title": "Песнь ночных сов",
+      "title_key": "песнь ночных сов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4747023,
+        "imdb": "tt15975122",
+        "shikimori": 50346
       }
     },
     {
@@ -15063,6 +15189,24 @@
         "shikimori": null,
         "tvdb": 473908,
         "tvmaze": 91455
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "DubClub",
+      "studio_key": "dubclub",
+      "title": "Кайдзю номер восемь: Рабочий день Наруми",
+      "title_key": "кайдзю номер восемь рабочий день наруми",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 63138
       }
     },
     {
@@ -15129,6 +15273,20 @@
     },
     {
       "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "Jaskier",
+      "studio_key": "jaskier",
+      "title": "САСАКИ И ПИ. 2 СЕЗОН. 12 СЕРИЯ. ФИНАЛ СЕЗОНА. ДУБЛЯЖ",
+      "title_key": "сасаки и пи 2 сезон 12 серия финал сезона дубляж",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-25",
       "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
@@ -15145,6 +15303,25 @@
         "kinopoisk": null,
         "imdb": "tt41295083",
         "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Билли Боб Торнтон представляет: Мейфлауэр",
+      "title_key": "билли боб торнтон представляет мейфлауэр",
+      "title_orig": null,
+      "aliases": [
+        "Billy Bob Thornton Presents: The Mayflower"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "tvdb": 485437,
+        "tvmaze": 96542
       }
     },
     {
@@ -15272,6 +15449,24 @@
       "aliases": [],
       "season": null,
       "episode": 46,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt37517738",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Некромант: Я катастрофа",
+      "title_key": "некромант я катастрофа",
+      "title_orig": "死灵法师！我即是天灾",
+      "aliases": [],
+      "season": null,
+      "episode": 47,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18545,7 +18740,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 47,
+      "episode": 48,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18637,6 +18832,24 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": null,
+      "aliases": [
+        "iskazhennaja strana chudes jepizod savanaklo sezon 2"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 60348
       }
     },
     {
@@ -19178,6 +19391,26 @@
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2",
+      "aliases": [
+        "Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Реинкарнация и растроение личности",
       "title_key": "реинкарнация и растроение личности",
       "title_orig": "Isekai Tensei Soudouki",
@@ -19267,6 +19500,26 @@
         "tvdb": 464221,
         "tvmaze": 96144,
         "shikimori": 61756
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
+      "title_key": "эльф реинкарнатор достигший вершин магии стал живой легендой благодаря своей долгой жизни",
+      "title_orig": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "aliases": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48276204",
+        "shikimori": 62978
       }
     },
     {
@@ -19396,6 +19649,26 @@
     {
       "date": "2027-01-08",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Эта девушка милая... но опасная?",
+      "title_key": "эта девушка милая но опасная",
+      "title_orig": "Jirai nan desu ka? Chihara-san",
+      "aliases": [
+        "Jirai nan desu ka? Chihara-san"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691472",
+        "shikimori": 63174
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Плохая обезьяна",
@@ -19481,7 +19754,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 48,
+      "episode": 49,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19739,6 +20012,24 @@
         "kinopoisk": 5332447,
         "imdb": "tt21209804",
         "shikimori": 52211
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Мерседес пропавшей луны",
+      "title_key": "мерседес пропавшей луны",
+      "title_orig": "Kaketa Tsuki no Mercedes",
+      "aliases": [
+        "Kaketa Tsuki no Mercedes"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 62188
       }
     },
     {
@@ -20283,7 +20574,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 49,
+      "episode": 50,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20953,7 +21244,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 50,
+      "episode": 51,
       "type": "series",
       "ids": {
         "kinopoisk": null,
