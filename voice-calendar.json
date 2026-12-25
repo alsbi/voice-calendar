@@ -1,25 +1,7 @@
 {
   "version": 3,
-  "generated_at": "2026-12-25T00:26:03Z",
+  "generated_at": "2026-12-25T06:25:47Z",
   "rows": [
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Волшебник ледяного клинка правит миром",
-      "title_key": "волшебник ледяного клинка правит миром",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5276007,
-        "imdb": "tt25531288",
-        "shikimori": 51711
-      }
-    },
     {
       "date": "2026-12-18",
       "kind": "fact",
@@ -33,42 +15,6 @@
       "episode": null,
       "type": "movie",
       "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Ледяная стена",
-      "title_key": "ледяная стена",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13837656,
-        "imdb": "tt39123061",
-        "shikimori": 60852
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
-      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691398",
-        "shikimori": 62615
-      }
     },
     {
       "date": "2026-12-18",
@@ -13590,24 +13536,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Сасаки и Пи",
       "title_key": "сасаки и пи",
       "title_orig": null,
@@ -14861,6 +14789,78 @@
     },
     {
       "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Волшебник ледяного клинка правит миром",
+      "title_key": "волшебник ледяного клинка правит миром",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5276007,
+        "imdb": "tt25531288",
+        "shikimori": 51711
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Путешествие на поезде! Встреча с девушками-железнодорожницами",
+      "title_key": "путешествие на поезде встреча с девушками железнодорожницами",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691398",
+        "shikimori": 62615
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15021,6 +15021,48 @@
         "kinopoisk": 4294422,
         "imdb": "tt13196080",
         "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "О всех созданиях — больших и малых",
+      "title_key": "о всех созданиях больших и малых",
+      "title_orig": null,
+      "aliases": [
+        "All Creatures Great & Small"
+      ],
+      "season": 7,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1309507,
+        "imdb": "tt10590066",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "DorimЭ",
+      "studio_key": "dorimэ",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [
+        "Nine to Six"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null,
+        "tvdb": 473908,
+        "tvmaze": 91455
       }
     },
     {
