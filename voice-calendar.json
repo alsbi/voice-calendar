@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-26T12:29:18Z",
+  "generated_at": "2026-12-26T18:27:01Z",
   "rows": [
     {
       "date": "2026-12-19",
@@ -4365,26 +4365,6 @@
       "episode": 10,
       "type": "series",
       "ids": {}
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Киберпанк: Бегущие по краю 2",
-      "title_key": "киберпанк бегущие по краю 2",
-      "title_orig": null,
-      "aliases": [
-        "kiberpank beguschie po kraju"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 2000102,
-        "imdb": "tt12590266",
-        "shikimori": 61990
-      }
     },
     {
       "date": "2026-12-20",
@@ -14134,6 +14114,24 @@
     },
     {
       "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-25",
       "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
@@ -15060,6 +15058,24 @@
     },
     {
       "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Ледяная стена 2",
+      "title_key": "ледяная стена 2",
+      "title_orig": "Koori no Jouheki 2nd Season",
+      "aliases": [
+        "Koori no Jouheki 2nd Season"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 64534
+      }
+    },
+    {
+      "date": "2026-12-26",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15089,6 +15105,26 @@
       ],
       "season": null,
       "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5425339,
+        "imdb": "tt28313387",
+        "shikimori": 57612
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Магия вернувшегося должна быть особенной 2",
+      "title_key": "магия вернувшегося должна быть особенной 2",
+      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
+      "aliases": [
+        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
+      ],
+      "season": null,
+      "episode": 12,
       "type": "series",
       "ids": {
         "kinopoisk": 5425339,
@@ -15315,6 +15351,26 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "За гранью времени",
+      "title_key": "за гранью времени",
+      "title_orig": "Guangyin Zhi Wai",
+      "aliases": [
+        "Guangyin Zhi Wai"
+      ],
+      "season": null,
+      "episode": 54,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62340
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Маска вермильона",
       "title_key": "маска вермильона",
       "title_orig": "Shuiro no Kamen",
@@ -15348,6 +15404,26 @@
         "kinopoisk": null,
         "imdb": "tt41153966",
         "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Чёрный клевер",
+      "title_key": "черный клевер",
+      "title_orig": "Black Clover 2nd Season",
+      "aliases": [
+        "Black Clover 2nd Season"
+      ],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1049731,
+        "imdb": "tt7441658",
+        "shikimori": 34572
       }
     },
     {
@@ -15369,6 +15445,20 @@
         "imdb": "tt7441658",
         "shikimori": 34572
       }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "BlackCat",
+      "studio_key": "blackcat",
+      "title": "Искаженная страна чудес 2",
+      "title_key": "искаженная страна чудес 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-26",
@@ -15408,6 +15498,62 @@
     },
     {
       "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Jaskier",
+      "studio_key": "jaskier",
+      "title": "ДЮНА: ЧАСТЬ ТРЕТЬЯ. ФИЛЬМ",
+      "title_key": "дюна часть третья фильм",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Jaskier",
+      "studio_key": "jaskier",
+      "title": "МСТИТЕЛИ: СУДНЫЙ ДЕНЬ. ФИЛЬМ",
+      "title_key": "мстители судный день фильм",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Jaskier",
+      "studio_key": "jaskier",
+      "title": "ПРОЗА БРОДЯЧИХ ПСОВ. ФИЛЬМ. ДУБЛЯЖ",
+      "title_key": "проза бродячих псов фильм дубляж",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
       "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
@@ -15429,6 +15575,40 @@
     {
       "date": "2026-12-26",
       "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Рэй Ганн",
+      "title_key": "рэй ганн",
+      "title_orig": "Ray Gunn",
+      "aliases": [
+        "Ray Gunn"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
       "studio": "New Horizons",
       "studio_key": "new horizons",
       "title": "Голубая шкатулка 2",
@@ -15440,6 +15620,60 @@
       "type": "series",
       "ids": {
         "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "NextVoice",
+      "studio_key": "nextvoice",
+      "title": "НОЧЬ ДУРАКА",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "NextVoice",
+      "studio_key": "nextvoice",
+      "title": "СВАДЬБА СВЕТЛЯЧКОВ",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
       }
     },
     {
@@ -15571,6 +15805,92 @@
     {
       "date": "2026-12-26",
       "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Дар",
+      "title_key": "дар",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1253036,
+        "imdb": "tt10075318",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Сигнал 2",
+      "title_key": "сигнал 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Сигнал 2",
+      "title_key": "сигнал 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [
+        "izdaleka"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Киберпанк: Бегущие по краю 2",
+      "title_key": "киберпанк бегущие по краю 2",
+      "title_orig": null,
+      "aliases": [
+        "kiberpank beguschie po kraju"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 2000102,
+        "imdb": "tt12590266",
+        "shikimori": 61990
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
       "title": "Мурсьелаго",
@@ -15585,6 +15905,81 @@
       "ids": {
         "shikimori": 64555
       }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [
+        "noch duraka"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "svadba svetljachkov"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Голодные игры: Рассвет Жатвы",
+      "title_key": "голодные игры рассвет жатвы",
+      "title_orig": "The Hunger Games: Sunrise on the Reaping",
+      "aliases": [
+        "The Hunger Games: Sunrise on the Reaping",
+        "golodnye igry rassvet zhatvy the hunger games sunrise on the reaping 2026"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Миссия «Крест» 2",
+      "title_key": "миссия крест 2",
+      "title_orig": "Keuroseu 2",
+      "aliases": [
+        "Keuroseu 2",
+        "Mission: Cross 2",
+        "missiya krest 2 keuroseu 2 mission cross 2 2026"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-26",
@@ -20114,6 +20509,46 @@
       }
     },
     {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Лазурное наследие",
+      "title_key": "лазурное наследие",
+      "title_orig": null,
+      "aliases": [
+        "lazurnoe nasledie sezon 3"
+      ],
+      "season": 3,
+      "episode": 41,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27497430",
+        "shikimori": 55655
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Пробуждение источника силы",
+      "title_key": "пробуждение источника силы",
+      "title_orig": null,
+      "aliases": [
+        "probuzhdenie istochnika sily sezon 1"
+      ],
+      "season": 1,
+      "episode": 45,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62526
+      }
+    },
+    {
       "date": "2027-01-02",
       "kind": "expected",
       "studio": "AniMaunt",
@@ -20127,6 +20562,24 @@
       "type": "series",
       "ids": {
         "shikimori": 63240
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
       }
     },
     {
@@ -20215,6 +20668,166 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "День моего вознесения",
+      "title_key": "день моего вознесения",
+      "title_orig": null,
+      "aliases": [
+        "den moego voznesenija sezon 1"
+      ],
+      "season": 1,
+      "episode": 27,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 61619
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "За гранью времени",
+      "title_key": "за гранью времени",
+      "title_orig": null,
+      "aliases": [
+        "za granju vremeni sezon 2"
+      ],
+      "season": 2,
+      "episode": 29,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62340
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": null,
+      "aliases": [
+        "kontinent sily i duha sezon 1"
+      ],
+      "season": 1,
+      "episode": 245,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Практикуя ци сто тысяч лет",
+      "title_key": "практикуя ци сто тысяч лет",
+      "title_orig": null,
+      "aliases": [
+        "praktikuja ci sto tysjach let sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 407,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8870185,
+        "imdb": "tt28210907",
+        "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Противостоящий Небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": null,
+      "aliases": [
+        "protivostojaschij nebesam sezon 1 2021 1080 hd"
+      ],
+      "season": 1,
+      "episode": 579,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Путешествие к Бессмертию",
+      "title_key": "путешествие к бессмертию",
+      "title_orig": null,
+      "aliases": [
+        "puteshestvie k bessmertiju sezon 5"
+      ],
+      "season": 5,
+      "episode": 31,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8942289,
+        "imdb": "tt28512830",
+        "shikimori": 41219
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": null,
+      "aliases": [
+        "pylajuschij ogon sezon 1"
+      ],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": null,
+      "aliases": [
+        "sem rycarej korolevstva marrone sezon 1"
+      ],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
       }
     },
     {
