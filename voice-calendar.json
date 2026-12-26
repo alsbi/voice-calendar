@@ -1,1940 +1,7 @@
 {
   "version": 3,
-  "generated_at": "2026-12-25T18:26:10Z",
+  "generated_at": "2026-12-26T00:26:27Z",
   "rows": [
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Квизтопия",
-      "title_key": "квизтопия",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniDub Online",
-      "studio_key": "anidub online",
-      "title": "Ранма ½ (2024) 3",
-      "title_key": "ранма 2024 3",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Ван-Пис",
-      "title_key": "ван пис",
-      "title_orig": "One Piece",
-      "aliases": [
-        "One Piece"
-      ],
-      "season": null,
-      "episode": 46,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 324625,
-        "imdb": "tt1012788",
-        "shikimori": 466,
-        "tvdb": 392276,
-        "tvmaze": 46065
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [
-        "Tempal: Item no Chikara"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Небеса у берегов Красной реки",
-      "title_key": "небеса у берегов красной реки",
-      "title_orig": "Sora wa Akai Kawa no Hotori",
-      "aliases": [
-        "Sora wa Akai Kawa no Hotori"
-      ],
-      "season": null,
-      "episode": 23,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41278592",
-        "shikimori": 63489
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Ночь дурака",
-      "title_key": "ночь дурака",
-      "title_orig": "Fool Night",
-      "aliases": [
-        "Fool Night"
-      ],
-      "season": null,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43613803",
-        "shikimori": 64459,
-        "tvdb": 479566,
-        "tvmaze": 92747
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "О моём перерождении в меч 2",
-      "title_key": "о моем перерождении в меч 2",
-      "title_orig": "Tensei Shitara Ken Deshita 2nd Season",
-      "aliases": [
-        "Tensei Shitara Ken Deshita 2nd Season"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 53913
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "О моём перерождении в меч 2",
-      "title_key": "о моем перерождении в меч 2",
-      "title_orig": "Tensei Shitara Ken Deshita 2nd Season",
-      "aliases": [
-        "Tensei Shitara Ken Deshita 2nd Season"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 53913
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AniLibria",
-      "studio_key": "anilibria",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": null,
-      "aliases": [],
-      "season": 3,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Монолог фармацевта 3",
-      "title_key": "монолог фармацевта 3",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 61987
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Пожалуйста, простите моих младших братьев",
-      "title_key": "пожалуйста простите моих младших братьев",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 24,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41293320",
-        "shikimori": 63061
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Токийские мстители: Битва трёх небожителей",
-      "title_key": "токийские мстители битва трех небожителей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4294422,
-        "imdb": "tt13196080",
-        "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Тёмный демон: Водопад Кэгон в Никко",
-      "title_key": "темный демон водопад кэгон в никко",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 63181
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Хороший партнер 2",
-      "title_key": "хороший партнер 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 9,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Герб демонов",
-      "title_key": "герб демонов",
-      "title_orig": "Demons Crest",
-      "aliases": [
-        "Demons Crest"
-      ],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14411898,
-        "imdb": "tt41054228",
-        "shikimori": 63045,
-        "tvdb": 471128,
-        "tvmaze": 95047
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": "Kusuriya no Hitorigoto 3rd Season",
-      "aliases": [
-        "Kusuriya no Hitorigoto 3rd Season"
-      ],
-      "season": 3,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": "Kusuriya no Hitorigoto 3rd Season",
-      "aliases": [
-        "Kusuriya no Hitorigoto 3rd Season"
-      ],
-      "season": 3,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Некий Айтем тёмной стороны",
-      "title_key": "некий айтем темной стороны",
-      "title_orig": "Toaru Anbu no Item",
-      "aliases": [
-        "Toaru Anbu no Item"
-      ],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": "Hotaru no Yomeiri",
-      "aliases": [
-        "Hotaru no Yomeiri"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": "Hotaru no Yomeiri",
-      "aliases": [
-        "Hotaru no Yomeiri"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Токийские мстители: Битва трёх небожителей",
-      "title_key": "токийские мстители битва трех небожителей",
-      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
-      "aliases": [
-        "Tokyo Revengers: Santen Sensou-hen"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4294422,
-        "imdb": "tt13196080",
-        "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Токийские мстители: Битва трёх небожителей",
-      "title_key": "токийские мстители битва трех небожителей",
-      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
-      "aliases": [
-        "Tokyo Revengers: Santen Sensou-hen"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4294422,
-        "imdb": "tt13196080",
-        "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Тёмный демон: Водопад Кэгон в Никко",
-      "title_key": "темный демон водопад кэгон в никко",
-      "title_orig": "Tougen Anki: Nikko Kegon no Taki-hen",
-      "aliases": [
-        "Tougen Anki: Nikko Kegon no Taki-hen"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 63181
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Тёмный демон: Водопад Кэгон в Никко",
-      "title_key": "темный демон водопад кэгон в никко",
-      "title_orig": "Tougen Anki: Nikko Kegon no Taki-hen",
-      "aliases": [
-        "Tougen Anki: Nikko Kegon no Taki-hen"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 63181
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Бесчестие",
-      "title_key": "бесчестие",
-      "title_orig": null,
-      "aliases": [
-        "Infamia"
-      ],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt40225961",
-        "shikimori": null,
-        "tvdb": 438514,
-        "tvmaze": 70494
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Декстер: Воскрешение",
-      "title_key": "декстер воскрешение",
-      "title_orig": null,
-      "aliases": [
-        "Dexter: Resurrection"
-      ],
-      "season": 2,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6058297,
-        "imdb": "tt33043892",
-        "shikimori": null,
-        "tvdb": 452595,
-        "tvmaze": 78665
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Долина соблазна",
-      "title_key": "долина соблазна",
-      "title_orig": null,
-      "aliases": [
-        "P-Valley"
-      ],
-      "season": 3,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1220026,
-        "imdb": "tt9340526",
-        "shikimori": null,
-        "tvdb": 356405,
-        "tvmaze": 19678
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Король Талсы",
-      "title_key": "король талсы",
-      "title_orig": null,
-      "aliases": [
-        "Tulsa King"
-      ],
-      "season": 4,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4760854,
-        "imdb": "tt16358384",
-        "shikimori": null,
-        "tvdb": 413215,
-        "tvmaze": 59344
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Король Фриско",
-      "title_key": "король фриско",
-      "title_orig": null,
-      "aliases": [
-        "Frisco King"
-      ],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 8251366,
-        "imdb": "tt37196475",
-        "shikimori": null,
-        "tvdb": 464494,
-        "tvmaze": 85216
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Король Фриско",
-      "title_key": "король фриско",
-      "title_orig": null,
-      "aliases": [
-        "Frisco King"
-      ],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 8251366,
-        "imdb": "tt37196475",
-        "shikimori": null,
-        "tvdb": 464494,
-        "tvmaze": 85216
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Ноктюрн",
-      "title_key": "ноктюрн",
-      "title_orig": null,
-      "aliases": [
-        "Nocturne"
-      ],
-      "season": 1,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 453163,
-        "imdb": "tt1957985",
-        "shikimori": 33908,
-        "tvdb": 430654,
-        "tvmaze": 66811
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Среди ночной тишины",
-      "title_key": "среди ночной тишины",
-      "title_orig": null,
-      "aliases": [
-        "Wsrod nocnej ciszy"
-      ],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15109482,
-        "imdb": "tt38961437",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Тимберлейк",
-      "title_key": "тимберлейк",
-      "title_orig": null,
-      "aliases": [
-        "Timberlake"
-      ],
-      "season": 1,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15305978,
-        "imdb": "tt52101992",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Убийство на борту",
-      "title_key": "убийство на борту",
-      "title_orig": null,
-      "aliases": [
-        "The Good Ship Murder"
-      ],
-      "season": 4,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5394623,
-        "imdb": "tt26346233",
-        "shikimori": null,
-        "tvdb": 429785,
-        "tvmaze": 64815
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Шершни",
-      "title_key": "шершни",
-      "title_orig": null,
-      "aliases": [
-        "Yellowjackets"
-      ],
-      "season": 4,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1321182,
-        "imdb": "tt11041332",
-        "shikimori": null,
-        "tvdb": 399731,
-        "tvmaze": 36672
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Шетланд",
-      "title_key": "шетланд",
-      "title_orig": null,
-      "aliases": [
-        "Shetland"
-      ],
-      "season": 11,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 743445,
-        "imdb": "tt2396135",
-        "shikimori": null,
-        "tvdb": 261109,
-        "tvmaze": 1852
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "DOBROVOICE",
-      "studio_key": "dobrovoice",
-      "title": "Песнь ночных сов",
-      "title_key": "песнь ночных сов",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4747023,
-        "imdb": "tt15975122",
-        "shikimori": 50346
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "DorimЭ",
-      "studio_key": "dorimэ",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [
-        "Nine to Six - 7"
-      ],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "DubClub",
-      "studio_key": "dubclub",
-      "title": "Экзе - Счётчик охоты",
-      "title_key": "экзе счетчик охоты",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Flarrow Films",
-      "studio_key": "flarrow films",
-      "title": "Невероятные приключения ДжоДжо: Steel Ball Run",
-      "title_key": "невероятные приключения джоджо steel ball run",
-      "title_orig": null,
-      "aliases": [],
-      "season": 6,
-      "episode": 6,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "FumoDub",
-      "studio_key": "fumodub",
-      "title": "Герб демонов",
-      "title_key": "герб демонов",
-      "title_orig": "Demons' Crest",
-      "aliases": [
-        "Demons' Crest"
-      ],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14411898,
-        "imdb": "tt41054228",
-        "shikimori": 63045,
-        "tvdb": 471128,
-        "tvmaze": 95047
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "FumoDub",
-      "studio_key": "fumodub",
-      "title": "Некий ITEM тёмной стороны",
-      "title_key": "некий item темной стороны",
-      "title_orig": "Toaru Anbu no Item",
-      "aliases": [
-        "Toaru Anbu no Item"
-      ],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "FumoDub",
-      "studio_key": "fumodub",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": "Hotaru no Yomeiri",
-      "aliases": [
-        "Hotaru no Yomeiri"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "HighHopes",
-      "studio_key": "highhopes",
-      "title": "Слава любой ценой",
-      "title_key": "слава любой ценой",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 6,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Kazoku Project",
-      "studio_key": "kazoku project",
-      "title": "Дядечка, которому нравятся милые вещи",
-      "title_key": "дядечка которому нравятся милые вещи",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "shikimori": 62907
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Kazoku Project",
-      "studio_key": "kazoku project",
-      "title": "Некий ITEM тёмной стороны",
-      "title_key": "некий item темной стороны",
-      "title_orig": "Toaru Anbu no Item",
-      "aliases": [
-        "Toaru Anbu no Item"
-      ],
-      "season": 1,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Kazoku Project",
-      "studio_key": "kazoku project",
-      "title": "Пожалуйста, простите моих младших братьев",
-      "title_key": "пожалуйста простите моих младших братьев",
-      "title_orig": "Uchi no Otouto-domo ga Sumimasen",
-      "aliases": [
-        "Uchi no Otouto-domo ga Sumimasen"
-      ],
-      "season": 1,
-      "episode": 24,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41293320",
-        "shikimori": 63061
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "LostFilm",
-      "studio_key": "lostfilm",
-      "title": "Черный снег",
-      "title_key": "черный снег",
-      "title_orig": "Black Snow",
-      "aliases": [
-        "Black Snow"
-      ],
-      "season": 2,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 154888,
-        "imdb": "tt0123450",
-        "shikimori": null,
-        "tvdb": 422279,
-        "tvmaze": 63510
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "OnWave",
-      "studio_key": "onwave",
-      "title": "Некий ITEM тёмной стороны",
-      "title_key": "некий item темной стороны",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "OnWave",
-      "studio_key": "onwave",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Pazl Voice",
-      "studio_key": "pazl voice",
-      "title": "Будь естественным: Нерассказанная история Алис Ги-Блаше",
-      "title_key": "будь естественным нерассказанная история алис ги блаше",
-      "title_orig": null,
-      "aliases": [
-        "Be Natural: The Untold Story of Alice Guy-Blaché"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Pazl Voice",
-      "studio_key": "pazl voice",
-      "title": "Эту страну не победить",
-      "title_key": "эту страну не победить",
-      "title_orig": null,
-      "aliases": [
-        "This Place Rules"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Red Head Sound",
-      "studio_key": "red head sound",
-      "title": "Король гольфа",
-      "title_key": "король гольфа",
-      "title_orig": null,
-      "aliases": [
-        "lilli kei"
-      ],
-      "season": 2,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5511685,
-        "imdb": "tt31710249",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Red Head Sound",
-      "studio_key": "red head sound",
-      "title": "Красная река",
-      "title_key": "красная река",
-      "title_orig": null,
-      "aliases": [
-        "krasnaia reka"
-      ],
-      "season": 1,
-      "episode": 24,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41278592",
-        "shikimori": 63489
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Red Head Sound",
-      "studio_key": "red head sound",
-      "title": "Плохая обезьяна",
-      "title_key": "плохая обезьяна",
-      "title_orig": null,
-      "aliases": [
-        "Bad Monkey"
-      ],
-      "season": 2,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4527030,
-        "imdb": "tt15203646",
-        "shikimori": null,
-        "tvdb": 408436,
-        "tvmaze": 56778
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Red Head Sound",
-      "studio_key": "red head sound",
-      "title": "Рассекая небосвод",
-      "title_key": "рассекая небосвод",
-      "title_orig": null,
-      "aliases": [
-        "rassekaia nebosvod"
-      ],
-      "season": 1,
-      "episode": 22,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15020761,
-        "imdb": "tt44687828",
-        "shikimori": 62789
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Red Head Sound",
-      "studio_key": "red head sound",
-      "title": "Убийство Джонбенет Рэмси",
-      "title_key": "убийство джонбенет рэмси",
-      "title_orig": null,
-      "aliases": [
-        "dzonbenet remsi"
-      ],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6408655,
-        "imdb": "tt31614143",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Континент силы и духа",
-      "title_key": "континент силы и духа",
-      "title_orig": "灵武大陆",
-      "aliases": [],
-      "season": null,
-      "episode": 242,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43615608",
-        "shikimori": 59410
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Лазурное наследие",
-      "title_key": "лазурное наследие",
-      "title_orig": "沧元图",
-      "aliases": [],
-      "season": null,
-      "episode": 108,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt27497430",
-        "shikimori": 55655
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Некромант: Я катастрофа",
-      "title_key": "некромант я катастрофа",
-      "title_orig": "死灵法师！我即是天灾",
-      "aliases": [],
-      "season": null,
-      "episode": 44,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt37517738",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Некромант: Я катастрофа",
-      "title_key": "некромант я катастрофа",
-      "title_orig": "死灵法师！我即是天灾",
-      "aliases": [],
-      "season": null,
-      "episode": 45,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt37517738",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Непревзойдённый духовный император",
-      "title_key": "непревзойденный духовный император",
-      "title_orig": "无上神帝",
-      "aliases": [],
-      "season": null,
-      "episode": 667,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Пробуждение источника силы",
-      "title_key": "пробуждение источника силы",
-      "title_orig": "启运丹田：开局签到至尊丹田",
-      "aliases": [],
-      "season": null,
-      "episode": 43,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 62526
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Противостоящий небесам",
-      "title_key": "противостоящий небесам",
-      "title_orig": "逆天至尊",
-      "aliases": [],
-      "season": null,
-      "episode": 575,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4962868,
-        "imdb": "tt15816496",
-        "shikimori": 49448
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Противостоящий небесам",
-      "title_key": "противостоящий небесам",
-      "title_orig": "逆天至尊",
-      "aliases": [],
-      "season": null,
-      "episode": 576,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4962868,
-        "imdb": "tt15816496",
-        "shikimori": 49448
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Пылающий огонь",
-      "title_key": "пылающий огонь",
-      "title_orig": "火旺",
-      "aliases": [],
-      "season": null,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 59637
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Стать единственным бессмертным в мире после катаклизма",
-      "title_key": "стать единственным бессмертным в мире после катаклизма",
-      "title_orig": "混在末日，独自成仙",
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "SHIZA Project",
-      "studio_key": "shiza project",
-      "title": "Ледяная стена 2",
-      "title_key": "ледяная стена 2",
-      "title_orig": "Koori no Jouheki 2nd Season",
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 64534
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "SOFTBOX",
-      "studio_key": "softbox",
-      "title": "С девяти до шести",
-      "title_key": "с девяти до шести",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 11733091,
-        "imdb": "tt41743360",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "SOFTBOX",
-      "studio_key": "softbox",
-      "title": "Тантара",
-      "title_key": "тантара",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 5,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Viruse Project",
-      "studio_key": "viruse project",
-      "title": "Падение и взлёт Реджи Динкинса",
-      "title_key": "падение и взлет реджи динкинса",
-      "title_orig": "The Fall and Rise of Reggie Dinkins",
-      "aliases": [
-        "The Fall and Rise of Reggie Dinkins",
-        "padenie i vzljot redzhi dinkinsa the fall and rise of reggie dinkins sezon 2"
-      ],
-      "season": 2,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 10646408,
-        "imdb": "tt36153709",
-        "shikimori": null,
-        "tvdb": 463588,
-        "tvmaze": 84605
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Маска Вермильона",
-      "title_key": "маска вермильона",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41153966",
-        "shikimori": 61999
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Ночь дурака",
-      "title_key": "ночь дурака",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43613803",
-        "shikimori": 64459
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Ночь дурака",
-      "title_key": "ночь дурака",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43613803",
-        "shikimori": 64459
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "Закадровый Отдел",
-      "studio_key": "закадровый отдел",
-      "title": "Завтрашний Дзё [ТВ-1]",
-      "title_key": "завтрашний дзе тв 1",
-      "title_orig": "Ashita no Joe",
-      "aliases": [],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 571322,
-        "imdb": "tt1690397",
-        "shikimori": 2402,
-        "tvdb": 81232,
-        "tvmaze": 10291
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "КОМНАТА ДИДИ",
-      "studio_key": "комната диди",
-      "title": "Токийские мстители: Битва трёх небожителей",
-      "title_key": "токийские мстители битва трех небожителей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4294422,
-        "imdb": "tt13196080",
-        "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 13,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 14,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 15,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Мой босс хочет жениться на мне",
-      "title_key": "мой босс хочет жениться на мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 16,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1252269,
-        "imdb": "tt9886950",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": null,
-      "aliases": [],
-      "season": 3,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": null,
-      "aliases": [],
-      "season": 3,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Ракшаса — улица демонов",
-      "title_key": "ракшаса улица демонов",
-      "title_orig": null,
-      "aliases": [],
-      "season": 5,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt6971052",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Ракшаса — улица демонов",
-      "title_key": "ракшаса улица демонов",
-      "title_orig": null,
-      "aliases": [],
-      "season": 5,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt6971052",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Герб демонов",
-      "title_key": "герб демонов",
-      "title_orig": null,
-      "aliases": [
-        "gerb demonov sezon 1"
-      ],
-      "season": 1,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14411898,
-        "imdb": "tt41054228",
-        "shikimori": 63045
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Монолог фармацевта",
-      "title_key": "монолог фармацевта",
-      "title_orig": null,
-      "aliases": [
-        "monolog farmacevta sezon 3"
-      ],
-      "season": 3,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5258557,
-        "imdb": "tt26743760",
-        "shikimori": 54492
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Пожалуйста, простите моих младших братьев",
-      "title_key": "пожалуйста простите моих младших братьев",
-      "title_orig": null,
-      "aliases": [
-        "pozhalujsta prostite moih mladshih bratev sezon 1"
-      ],
-      "season": 1,
-      "episode": 24,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41293320",
-        "shikimori": 63061
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [
-        "svadba svetljachkov sezon 1"
-      ],
-      "season": 1,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Токийские мстители",
-      "title_key": "токийские мстители",
-      "title_orig": null,
-      "aliases": [
-        "tokijskie mstiteli sezon 4"
-      ],
-      "season": 4,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1355954,
-        "imdb": "tt11923304",
-        "shikimori": 42249
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Тёмный демон",
-      "title_key": "темный демон",
-      "title_orig": null,
-      "aliases": [
-        "temnyj demon sezon 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 8314105,
-        "imdb": "tt32344704",
-        "shikimori": 58811
-      }
-    },
     {
       "date": "2026-12-19",
       "kind": "fact",
@@ -12628,26 +10695,6 @@
     {
       "date": "2026-12-23",
       "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Коллекционер ужасов",
-      "title_key": "коллекционер ужасов",
-      "title_orig": null,
-      "aliases": [
-        "kollekcioner uzhasov"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt48391033",
-        "shikimori": 63053
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
       "studio": "Youkai Studio",
       "studio_key": "youkai studio",
       "title": "Дядечка, которому нравятся милые вещи - 11",
@@ -13183,6 +11230,438 @@
         "kinopoisk": 14670340,
         "imdb": "tt43691408",
         "shikimori": 64084
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 21,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Удивительные девушки",
+      "title_key": "удивительные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6751730,
+        "imdb": null,
+        "shikimori": null
       }
     },
     {
@@ -14918,28 +13397,6 @@
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
-      "title": "Ван-Пис",
-      "title_key": "ван пис",
-      "title_orig": "One Piece",
-      "aliases": [
-        "One Piece"
-      ],
-      "season": null,
-      "episode": 51,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 324625,
-        "imdb": "tt1012788",
-        "shikimori": 466,
-        "tvdb": 392276,
-        "tvmaze": 46065
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
       "title": "Небеса у берегов Красной реки",
       "title_key": "небеса у берегов красной реки",
       "title_orig": "Sora wa Akai Kawa no Hotori",
@@ -15117,6 +13574,26 @@
         "kinopoisk": null,
         "imdb": "tt39394153",
         "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [
+        "Tokyo Revengers: Santen Sensou-hen"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
       }
     },
     {
@@ -15680,6 +14157,50 @@
       "kind": "fact",
       "studio": "LostFilm",
       "studio_key": "lostfilm",
+      "title": "САС: Неизвестные герои",
+      "title_key": "сас неизвестные герои",
+      "title_orig": "SAS: Rogue Heroes",
+      "aliases": [
+        "SAS: Rogue Heroes"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4441587,
+        "imdb": "tt10405370",
+        "shikimori": null,
+        "tvdb": 368401,
+        "tvmaze": 43539
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Третий лишний: Мультсериал",
+      "title_key": "третий лишний мультсериал",
+      "title_orig": "Ted: The Animated Series",
+      "aliases": [
+        "Ted: The Animated Series"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7918857,
+        "imdb": "tt36881756",
+        "shikimori": null,
+        "tvdb": 463501,
+        "tvmaze": 84576
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
       "title": "Черный снег",
       "title_key": "черный снег",
       "title_orig": "Black Snow",
@@ -15700,6 +14221,24 @@
     {
       "date": "2026-12-25",
       "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
       "studio": "OnWave",
       "studio_key": "onwave",
       "title": "Гарри Поттер и Философский Камень",
@@ -15710,6 +14249,56 @@
       "episode": 1,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Гарри Поттер и Философский Камень",
+      "title_key": "гарри поттер и философский камень",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
     },
     {
       "date": "2026-12-25",
@@ -15935,24 +14524,6 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Пылающий огонь",
-      "title_key": "пылающий огонь",
-      "title_orig": "火旺",
-      "aliases": [],
-      "season": null,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 59637
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Стать единственным бессмертным в мире после катаклизма",
       "title_key": "стать единственным бессмертным в мире после катаклизма",
       "title_orig": "混在末日，独自成仙",
@@ -15964,6 +14535,61 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [
+        "kollekcioner uzhasov"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Новые похождения Клиффа Бута",
+      "title_key": "новые похождения клиффа бута",
+      "title_orig": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth",
+        "novye pokhozhdeniya kliffa buta the further mis adventures of cliff booth 2026"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
       }
     },
     {
@@ -16256,6 +14882,42 @@
     },
     {
       "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": "Hotaru no Yomeiri",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-26",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -16481,6 +15143,20 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Хороший партнер 2",
+      "title_key": "хороший партнер 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Чёрный клевер 2",
       "title_key": "черный клевер 2",
       "title_orig": null,
@@ -16570,6 +15246,22 @@
         "kinopoisk": null,
         "imdb": "tt48391033",
         "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
       }
     },
     {
@@ -16696,6 +15388,1870 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Мурсьелаго",
+      "title_key": "мурсьелаго",
+      "title_orig": null,
+      "aliases": [
+        "murselago"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 64555
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 21,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 21,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 15,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 18,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 19,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 20,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 21,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 22,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 23,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 26,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 27,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 28,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 29,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов",
+      "title_key": "атака титанов",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 30,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 749374,
+        "imdb": "tt2560140",
+        "shikimori": 16498
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов OVA",
+      "title_key": "атака титанов ova",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 18397
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов OVA",
+      "title_key": "атака титанов ova",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 18397
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов OVA",
+      "title_key": "атака титанов ova",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 18397
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Выбор без сожалений",
+      "title_key": "атака титанов выбор без сожалений",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 25781
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Выбор без сожалений",
+      "title_key": "атака титанов выбор без сожалений",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 25781
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Потерянные девушки",
+      "title_key": "атака титанов потерянные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 36106
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Потерянные девушки",
+      "title_key": "атака титанов потерянные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 36106
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Потерянные девушки",
+      "title_key": "атака титанов потерянные девушки",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 36106
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Атака титанов: Финал. Расширенная версия",
+      "title_key": "атака титанов финал расширенная версия",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "В поисках зомби",
+      "title_key": "в поисках зомби",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691424",
+        "shikimori": 62524
       }
     },
     {
@@ -19103,6 +19659,28 @@
     {
       "date": "2027-01-01",
       "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Ван-Пис",
+      "title_key": "ван пис",
+      "title_orig": "One Piece",
+      "aliases": [
+        "One Piece"
+      ],
+      "season": null,
+      "episode": 51,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 324625,
+        "imdb": "tt1012788",
+        "shikimori": 466,
+        "tvdb": 392276,
+        "tvmaze": 46065
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
       "title": "Герб демонов",
@@ -19236,7 +19814,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 7,
+      "episode": 6,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -20270,7 +20848,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 8,
+      "episode": 7,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21090,7 +21668,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 9,
+      "episode": 8,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21453,22 +22031,6 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Повелитель бесстрашного духа",
-      "title_key": "повелитель бесстрашного духа",
-      "title_orig": "武神主宰",
-      "aliases": [],
-      "season": null,
-      "episode": 729,
-      "type": "series",
-      "ids": {
-        "shikimori": 41409
-      }
-    },
-    {
-      "date": "2027-01-19",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Практикуя ци сто тысяч лет",
       "title_key": "практикуя ци сто тысяч лет",
       "title_orig": "炼气十万年",
@@ -21760,6 +22322,24 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2027-01-22",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "火旺",
+      "aliases": [],
+      "season": null,
       "episode": 10,
       "type": "series",
       "ids": {
@@ -21892,6 +22472,58 @@
         "kinopoisk": 8251366,
         "imdb": "tt37196475",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Повелитель бесстрашного духа",
+      "title_key": "повелитель бесстрашного духа",
+      "title_orig": "武神主宰",
+      "aliases": [],
+      "season": null,
+      "episode": 729,
+      "type": "series",
+      "ids": {
+        "shikimori": 41409
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Противостояние Святого",
+      "title_key": "противостояние святого",
+      "title_orig": "仙逆",
+      "aliases": [],
+      "season": null,
+      "episode": 177,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8883818,
+        "imdb": "tt27432264",
+        "shikimori": 55809
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Сказание о пастухе богов",
+      "title_key": "сказание о пастухе богов",
+      "title_orig": "牧神记",
+      "aliases": [],
+      "season": null,
+      "episode": 119,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9114286,
+        "imdb": "tt33501934",
+        "shikimori": 59953
       }
     },
     {
