@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-26T06:26:19Z",
+  "generated_at": "2026-12-26T12:29:18Z",
   "rows": [
     {
       "date": "2026-12-19",
@@ -10367,7 +10367,9 @@
       "ids": {
         "kinopoisk": 15305978,
         "imdb": "tt52101992",
-        "shikimori": null
+        "shikimori": null,
+        "tvdb": 485612,
+        "tvmaze": 95928
       }
     },
     {
@@ -13389,6 +13391,114 @@
     {
       "date": "2026-12-25",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Лазурное наследие",
+      "title_key": "лазурное наследие",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 40,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27497430",
+        "shikimori": 55655
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Герб демонов",
@@ -15202,6 +15312,26 @@
     },
     {
       "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [
+        "Shuiro no Kamen"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-26",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15238,6 +15368,22 @@
         "kinopoisk": 1049731,
         "imdb": "tt7441658",
         "shikimori": 34572
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "FoxForce",
+      "studio_key": "foxforce",
+      "title": "Чтобы восхищаться своим любимым сводным старшим братом, я проживу долгую жизнь!",
+      "title_key": "чтобы восхищаться своим любимым сводным старшим братом я проживу долгую жизнь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "shikimori": 61969
       }
     },
     {
@@ -15439,6 +15585,23 @@
       "ids": {
         "shikimori": 64555
       }
+    },
+    {
+      "date": "2026-12-26",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Расколотый камень",
+      "title_key": "расколотый камень",
+      "title_orig": "Split Rock",
+      "aliases": [
+        "Split Rock",
+        "raskolotyj kamen split rock 2026"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-26",
@@ -17715,6 +17878,28 @@
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Кольцо духов",
+      "title_key": "кольцо духов",
+      "title_orig": "Spirit Circle",
+      "aliases": [
+        "Spirit Circle"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15784640,
+        "imdb": "tt50591156",
+        "shikimori": 65323,
+        "tvdb": 484832,
+        "tvmaze": 96564
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
       "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
       "title_orig": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
@@ -19859,6 +20044,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "火旺",
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Стать единственным бессмертным в мире после катаклизма",
       "title_key": "стать единственным бессмертным в мире после катаклизма",
       "title_orig": "混在末日，独自成仙",
@@ -19908,6 +20111,22 @@
       "type": "series",
       "ids": {
         "shikimori": 60348
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Путешествие к бессмертию 5",
+      "title_key": "путешествие к бессмертию 5",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 31,
+      "type": "series",
+      "ids": {
+        "shikimori": 63240
       }
     },
     {
@@ -19996,6 +20215,26 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Содержанец принцессы-рыцаря",
+      "title_key": "содержанец принцессы рыцаря",
+      "title_orig": "Himekishi-sama no Himo",
+      "aliases": [
+        "Himekishi-sama no Himo"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15814144,
+        "imdb": "tt43691490",
+        "shikimori": 61015
       }
     },
     {
@@ -20689,6 +20928,26 @@
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Манчкин в ином мире: Быстрейшее покорение подземелья с единицей здоровья",
+      "title_key": "манчкин в ином мире быстрейшее покорение подземелья с единицей здоровья",
+      "title_orig": "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku",
+      "aliases": [
+        "Isekai Munchkin: HP1 no Mama de Saikyou Saisoku Dungeon Kouryaku"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt37038572",
+        "shikimori": 60253
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Мужчина, лишённый лицензии авантюриста, наслаждается спокойной жизнью, потому что у него есть прекрасная дочь",
       "title_key": "мужчина лишенный лицензии авантюриста наслаждается спокойной жизнью потому что у него есть прекрасная дочь",
       "title_orig": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
@@ -20880,7 +21139,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 7,
+      "episode": 8,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -21700,7 +21959,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 8,
+      "episode": 9,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -22342,24 +22601,6 @@
         "kinopoisk": 4962868,
         "imdb": "tt15816496",
         "shikimori": 49448
-      }
-    },
-    {
-      "date": "2027-01-22",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Пылающий огонь",
-      "title_key": "пылающий огонь",
-      "title_orig": "火旺",
-      "aliases": [],
-      "season": null,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 59637
       }
     },
     {
