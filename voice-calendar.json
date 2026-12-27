@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-27T12:27:07Z",
+  "generated_at": "2026-12-27T18:26:30Z",
   "rows": [
     {
       "date": "2026-12-20",
@@ -5209,8 +5209,8 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5231,8 +5231,8 @@
       "episode": 2,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5253,8 +5253,8 @@
       "episode": 3,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5275,8 +5275,8 @@
       "episode": 4,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5297,8 +5297,8 @@
       "episode": 5,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5319,8 +5319,8 @@
       "episode": 6,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5341,8 +5341,8 @@
       "episode": 7,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5363,8 +5363,8 @@
       "episode": 8,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -5385,8 +5385,8 @@
       "episode": 9,
       "type": "series",
       "ids": {
-        "kinopoisk": 592303,
-        "imdb": "tt0088604",
+        "kinopoisk": 15760868,
+        "imdb": "tt39000125",
         "shikimori": null,
         "tvdb": 482843,
         "tvmaze": 91404
@@ -10445,6 +10445,22 @@
       "episode": 12,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
     },
     {
       "date": "2026-12-24",
@@ -15977,6 +15993,24 @@
       "kind": "fact",
       "studio": "AniBaza",
       "studio_key": "anibaza",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
       "title": "Синяя дорога",
       "title_key": "синяя дорога",
       "title_orig": "The Blue Road",
@@ -16139,6 +16173,20 @@
     {
       "date": "2026-12-27",
       "kind": "fact",
+      "studio": "AniDub Online",
+      "studio_key": "anidub online",
+      "title": "Ранма ½ (2024) 3",
+      "title_key": "ранма 2024 3",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
       "title": "Блич",
@@ -16156,6 +16204,48 @@
         "shikimori": 269,
         "tvdb": 74796,
         "tvmaze": 1905
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons' Crest",
+      "aliases": [
+        "Demons' Crest"
+      ],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": "Kyoufu Collector",
+      "aliases": [
+        "Kyoufu Collector"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
       }
     },
     {
@@ -16242,6 +16332,26 @@
     },
     {
       "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Хантер х Хантер",
+      "title_key": "хантер х хантер",
+      "title_orig": "Hunter x Hunter (2011)",
+      "aliases": [
+        "Hunter x Hunter (2011)"
+      ],
+      "season": null,
+      "episode": 17,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 647602,
+        "imdb": "tt2098220",
+        "shikimori": 11061
+      }
+    },
+    {
+      "date": "2026-12-27",
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
@@ -16272,24 +16382,6 @@
         "kinopoisk": null,
         "imdb": "tt39395275",
         "shikimori": 63367
-      }
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Издалека",
-      "title_key": "издалека",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 13,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691315",
-        "shikimori": 63753
       }
     },
     {
@@ -16453,6 +16545,26 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": "Seitokai ni mo Ana wa Aru!",
+      "aliases": [
+        "Seitokai ni mo Ana wa Aru!"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Кольцо духов",
       "title_key": "кольцо духов",
       "title_orig": "Spirit Circle",
@@ -16497,6 +16609,28 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Кольцо духов",
+      "title_key": "кольцо духов",
+      "title_orig": "Spirit Circle",
+      "aliases": [
+        "Spirit Circle"
+      ],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15784640,
+        "imdb": "tt50591156",
+        "shikimori": 65323,
+        "tvdb": 484832,
+        "tvmaze": 96564
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Операция: Семейка Ёдзакура",
       "title_key": "операция семейка едзакура",
       "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season",
@@ -16510,6 +16644,48 @@
         "kinopoisk": null,
         "imdb": "tt31131310",
         "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Противостояние святого",
+      "title_key": "противостояние святого",
+      "title_orig": "Xian Ni",
+      "aliases": [
+        "Xian Ni"
+      ],
+      "season": null,
+      "episode": 173,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8883818,
+        "imdb": "tt27432264",
+        "shikimori": 55809,
+        "tvdb": 433335,
+        "tvmaze": 71544
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
+      "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
+      "title_orig": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "aliases": [
+        "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650265",
+        "shikimori": 63292
       }
     },
     {
@@ -16553,6 +16729,28 @@
     {
       "date": "2026-12-27",
       "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "aliases": [
+        "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41298100",
+        "shikimori": 60948,
+        "tvdb": 459942,
+        "tvmaze": 82481
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
       "title": "Марокканская мафия: Тоннано",
@@ -16587,6 +16785,20 @@
         "imdb": "tt13196080",
         "shikimori": 59088
       }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 14,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-27",
@@ -16626,6 +16838,60 @@
         "shikimori": null,
         "tvdb": 368401,
         "tvmaze": 43539
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "NextVoice",
+      "studio_key": "nextvoice",
+      "title": "НОЧЬ ДУРАКА",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "NextVoice",
+      "studio_key": "nextvoice",
+      "title": "НОЧЬ ДУРАКА",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "OnWave",
+      "studio_key": "onwave",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
       }
     },
     {
@@ -16789,6 +17055,42 @@
       "kind": "fact",
       "studio": "SHIZA Project",
       "studio_key": "shiza project",
+      "title": "Взбодритесь, пони: Полный аншлаг!",
+      "title_key": "взбодритесь пони полный аншлаг",
+      "title_orig": "Umayuru: Full Gate!",
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt46066849",
+        "shikimori": 64867
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "За гранью времени",
+      "title_key": "за гранью времени",
+      "title_orig": "Guangyin Zhi Wai",
+      "aliases": [],
+      "season": null,
+      "episode": 26,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62340
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
       "title": "Некий ITEM тёмной стороны",
       "title_key": "некий item темной стороны",
       "title_orig": "Toaru Anbu no Item",
@@ -16823,6 +17125,42 @@
     {
       "date": "2026-12-27",
       "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "С девяти до шести",
+      "title_key": "с девяти до шести",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11733091,
+        "imdb": "tt41743360",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
       "title": "Издалека",
@@ -16839,6 +17177,46 @@
         "imdb": "tt43691315",
         "shikimori": 63753
       }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Гарри Поттер",
+      "title_key": "гарри поттер",
+      "title_orig": "Harry Potter",
+      "aliases": [
+        "Harry Potter",
+        "garri potter harry potter sezon 1"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4324441,
+        "imdb": "tt13918446",
+        "shikimori": null,
+        "tvdb": 433637,
+        "tvmaze": 68803
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Призрачный солдат",
+      "title_key": "призрачный солдат",
+      "title_orig": "Ghost Soldier",
+      "aliases": [
+        "Ghost Soldier",
+        "prizrachnyj soldat ghost soldier 2026"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-27",
@@ -17723,6 +18101,28 @@
       ],
       "season": null,
       "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons' Crest",
+      "aliases": [
+        "Demons' Crest"
+      ],
+      "season": null,
+      "episode": 10,
       "type": "series",
       "ids": {
         "kinopoisk": 14411898,
@@ -19073,6 +19473,26 @@
       "episode": 1,
       "type": "series",
       "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
         "shikimori": 61563
       }
     },
@@ -19290,6 +19710,24 @@
         "kinopoisk": 14411895,
         "imdb": "tt44757191",
         "shikimori": 64326
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
       }
     },
     {
@@ -20377,6 +20815,26 @@
       "episode": 2,
       "type": "series",
       "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
         "shikimori": 61563
       }
     },
@@ -21155,6 +21613,26 @@
       "episode": 3,
       "type": "series",
       "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
         "shikimori": 61563
       }
     },
@@ -21822,9 +22300,11 @@
       "title_orig": "万相之王",
       "aliases": [],
       "season": null,
-      "episode": 4,
+      "episode": 7,
       "type": "series",
       "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
         "shikimori": 61563
       }
     },
