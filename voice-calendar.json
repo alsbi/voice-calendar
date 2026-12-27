@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-27T06:26:12Z",
+  "generated_at": "2026-12-27T12:27:07Z",
   "rows": [
     {
       "date": "2026-12-20",
@@ -13847,26 +13847,6 @@
       "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
-      "title": "Издалека",
-      "title_key": "издалека",
-      "title_orig": null,
-      "aliases": [
-        "izdaleka"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691315",
-        "shikimori": 63753
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
       "title": "Киберпанк: Бегущие по краю 2",
       "title_key": "киберпанк бегущие по краю 2",
       "title_orig": null,
@@ -15995,6 +15975,26 @@
     {
       "date": "2026-12-27",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Синяя дорога",
+      "title_key": "синяя дорога",
+      "title_orig": "The Blue Road",
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9088290,
+        "imdb": "tt38336631",
+        "shikimori": null,
+        "tvdb": 460319,
+        "tvmaze": 89972
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Даже у студсовета есть косяки!",
@@ -16134,6 +16134,28 @@
         "kinopoisk": 13435015,
         "imdb": "tt39122591",
         "shikimori": 53732
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Блич",
+      "title_key": "блич",
+      "title_orig": "Bleach",
+      "aliases": [
+        "Bleach"
+      ],
+      "season": null,
+      "episode": 362,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007427,
+        "imdb": "tt5979872",
+        "shikimori": 269,
+        "tvdb": 74796,
+        "tvmaze": 1905
       }
     },
     {
@@ -16388,6 +16410,26 @@
     },
     {
       "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [
+        "Ao no Hako Season 2"
+      ],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-27",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -16404,6 +16446,28 @@
         "kinopoisk": 6353148,
         "imdb": "tt32639706",
         "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Кольцо духов",
+      "title_key": "кольцо духов",
+      "title_orig": "Spirit Circle",
+      "aliases": [
+        "Spirit Circle"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15784640,
+        "imdb": "tt50591156",
+        "shikimori": 65323,
+        "tvdb": 484832,
+        "tvmaze": 96564
       }
     },
     {
@@ -16430,6 +16494,26 @@
     },
     {
       "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Операция: Семейка Ёдзакура",
+      "title_key": "операция семейка едзакура",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season"
+      ],
+      "season": 2,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31131310",
+        "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-27",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -16450,6 +16534,62 @@
     },
     {
       "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Путь аса: Второй акт",
+      "title_key": "путь аса второй акт",
+      "title_orig": "Diamond no Ace: Act II Second Season",
+      "aliases": [
+        "Diamond no Ace: Act II Second Season"
+      ],
+      "season": 2,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "shikimori": 58877
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Марокканская мафия: Тоннано",
+      "title_key": "марокканская мафия тоннано",
+      "title_orig": null,
+      "aliases": [
+        "Mocro Mafia: Tonnano"
+      ],
+      "season": 2,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38454816",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-27",
       "kind": "expected",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
@@ -16464,6 +16604,28 @@
       "type": "series",
       "ids": {
         "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "САС: Неизвестные герои",
+      "title_key": "сас неизвестные герои",
+      "title_orig": "SAS: Rogue Heroes",
+      "aliases": [
+        "SAS: Rogue Heroes"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4441587,
+        "imdb": "tt10405370",
+        "shikimori": null,
+        "tvdb": 368401,
+        "tvmaze": 43539
       }
     },
     {
@@ -16657,6 +16819,40 @@
         "imdb": "tt39394153",
         "shikimori": 63293
       }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [
+        "izdaleka"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Голубая шкатулка 2 сезон  / Ao no Hako season 2",
+      "title_key": "голубая шкатулка 2 сезон ao no hako season 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-27",
@@ -18869,6 +19065,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 61563
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -19079,6 +19291,20 @@
         "imdb": "tt44757191",
         "shikimori": 64326
       }
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Люблю тебя, мой босс",
+      "title_key": "люблю тебя мой босс",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2027-01-03",
@@ -20143,6 +20369,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 61563
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -20905,6 +21147,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 61563
+      }
+    },
+    {
+      "date": "2027-01-16",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -21552,6 +21810,22 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62340
+      }
+    },
+    {
+      "date": "2027-01-23",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "shikimori": 61563
       }
     },
     {
