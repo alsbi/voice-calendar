@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-28T12:26:26Z",
+  "generated_at": "2026-12-28T18:29:01Z",
   "rows": [
     {
       "date": "2026-12-21",
@@ -14156,6 +14156,144 @@
     },
     {
       "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Голубая шкатулка",
+      "title_key": "голубая шкатулка",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6353148,
+        "imdb": "tt32639706",
+        "shikimori": 57181
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Драконий жемчуг: Супер — Бирус",
+      "title_key": "драконий жемчуг супер бирус",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39395275",
+        "shikimori": 63367
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Операция: Семейка Ёдзакура",
+      "title_key": "операция семейка едзакура",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt31131310",
+        "shikimori": 53865
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15788005,
+        "imdb": "tt35995459",
+        "shikimori": 60260
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Противостояние святого",
+      "title_key": "противостояние святого",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 173,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8883818,
+        "imdb": "tt27432264",
+        "shikimori": 55809
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Прохождение параллельного мира вместе с богиней, у которой нет последователей: Слабейший маг среди одноклассников",
+      "title_key": "прохождение параллельного мира вместе с богиней у которой нет последователей слабейший маг среди одноклассников",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650265",
+        "shikimori": 63292
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Путь аса: Второй акт",
+      "title_key": "путь аса второй акт",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 25,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 60948
+      }
+    },
+    {
+      "date": "2026-12-27",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15636,6 +15774,26 @@
     },
     {
       "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Мобильный воин Гандам: Железнокровные сироты",
+      "title_key": "мобильный воин гандам железнокровные сироты",
+      "title_orig": "Kidou Senshi Gundam: Tekketsu no Orphans",
+      "aliases": [
+        "Kidou Senshi Gundam: Tekketsu no Orphans"
+      ],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007605,
+        "imdb": "tt5344382",
+        "shikimori": 31251
+      }
+    },
+    {
+      "date": "2026-12-28",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -15948,6 +16106,28 @@
     },
     {
       "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Псайрен",
+      "title_key": "псайрен",
+      "title_orig": "Psyren",
+      "aliases": [
+        "Psyren"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14212190,
+        "imdb": "tt39181351",
+        "shikimori": 63098,
+        "tvdb": 471609,
+        "tvmaze": 92733
+      }
+    },
+    {
+      "date": "2026-12-28",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -16081,6 +16261,22 @@
       "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako 2",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
       "title": "Даже у студсовета есть косяки!",
       "title_key": "даже у студсовета есть косяки",
       "title_orig": "Seitokai ni mo Ana wa Aru!",
@@ -16092,6 +16288,40 @@
         "kinopoisk": null,
         "imdb": "tt43650242",
         "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Маска вермильона",
+      "title_key": "маска вермильона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
+      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
+      "title_orig": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 60948
       }
     },
     {
@@ -16135,6 +16365,42 @@
       "episode": 15,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 16,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Третий лишний: Мультсериал",
+      "title_key": "третий лишний мультсериал",
+      "title_orig": "Ted: The Animated Series",
+      "aliases": [
+        "Ted: The Animated Series"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7918857,
+        "imdb": "tt36881756",
+        "shikimori": null,
+        "tvdb": 463501,
+        "tvmaze": 84576
+      }
     },
     {
       "date": "2026-12-28",
@@ -16407,6 +16673,24 @@
       "kind": "fact",
       "studio": "SHIZA Project",
       "studio_key": "shiza project",
+      "title": "Токийские мстители: Битва трёх небожителей",
+      "title_key": "токийские мстители битва трех небожителей",
+      "title_orig": "Tokyo Revengers: Santen Sensou-hen",
+      "aliases": [],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4294422,
+        "imdb": "tt13196080",
+        "shikimori": 59088
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
       "title": "Чёрный клевер 2",
       "title_key": "черный клевер 2",
       "title_orig": "Black Clover 2nd Season",
@@ -16416,6 +16700,94 @@
       "type": "series",
       "ids": {
         "shikimori": 61967
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Сигнал 2",
+      "title_key": "сигнал 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Хороший партнер 2",
+      "title_key": "хороший партнер 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SOFTBOX",
+      "studio_key": "softbox",
+      "title": "Хороший партнер 2",
+      "title_key": "хороший партнер 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Падение и взлёт Реджи Динкинса",
+      "title_key": "падение и взлет реджи динкинса",
+      "title_orig": "The Fall and Rise of Reggie Dinkins",
+      "aliases": [
+        "The Fall and Rise of Reggie Dinkins",
+        "padenie i vzljot redzhi dinkinsa the fall and rise of reggie dinkins sezon 2"
+      ],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 10646408,
+        "imdb": "tt36153709",
+        "shikimori": null,
+        "tvdb": 463588,
+        "tvmaze": 84605
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Сенсация",
+      "title_key": "сенсация",
+      "title_orig": "Scoop",
+      "aliases": [
+        "Scoop",
+        "sensatsiya scoop 2024"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 195367,
+        "imdb": "tt0479747",
+        "shikimori": null,
+        "tvdb": 425281,
+        "tvmaze": 68870
       }
     },
     {
@@ -18293,6 +18665,26 @@
     {
       "date": "2027-01-03",
       "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Мобильный воин Гандам: Железнокровные сироты",
+      "title_key": "мобильный воин гандам железнокровные сироты",
+      "title_orig": "Kidou Senshi Gundam: Tekketsu no Orphans",
+      "aliases": [
+        "Kidou Senshi Gundam: Tekketsu no Orphans"
+      ],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1007605,
+        "imdb": "tt5344382",
+        "shikimori": 31251
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
       "title": "Драконий жемчуг: Супер — Бирус",
@@ -18734,6 +19126,26 @@
         "kinopoisk": null,
         "imdb": "tt39395275",
         "shikimori": 63367
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Псайрен",
+      "title_key": "псайрен",
+      "title_orig": null,
+      "aliases": [
+        "psajren sezon 1"
+      ],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14212190,
+        "imdb": "tt39181351",
+        "shikimori": 63098
       }
     },
     {
