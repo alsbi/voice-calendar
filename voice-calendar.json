@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-28T06:26:09Z",
+  "generated_at": "2026-12-28T12:26:26Z",
   "rows": [
     {
       "date": "2026-12-21",
@@ -15363,6 +15363,66 @@
     {
       "date": "2026-12-28",
       "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "Hotaru no Yomeiri"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "Hotaru no Yomeiri"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Ancord",
+      "studio_key": "ancord",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "Hotaru no Yomeiri"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Голубая шкатулка",
@@ -15848,6 +15908,46 @@
     },
     {
       "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": "Kyoufu Collector",
+      "aliases": [
+        "Kyoufu Collector"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Отель для нелюдей",
+      "title_key": "отель для нелюдей",
+      "title_orig": "Hotel Inhumans 2",
+      "aliases": [
+        "Hotel Inhumans 2"
+      ],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15788005,
+        "imdb": "tt35995459",
+        "shikimori": 60260
+      }
+    },
+    {
+      "date": "2026-12-28",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -15871,6 +15971,114 @@
     {
       "date": "2026-12-28",
       "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Путешествие к Бессмертию",
+      "title_key": "путешествие к бессмертию",
+      "title_orig": "FanRen Xiu Xian Chuan",
+      "aliases": [
+        "FanRen Xiu Xian Chuan"
+      ],
+      "season": null,
+      "episode": 202,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8942289,
+        "imdb": "tt28512830",
+        "shikimori": 41219
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Контроль за животными",
+      "title_key": "контроль за животными",
+      "title_orig": null,
+      "aliases": [
+        "Animal Control"
+      ],
+      "season": 5,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5155291,
+        "imdb": "tt21376524",
+        "shikimori": null,
+        "tvdb": 423022,
+        "tvmaze": 63266
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Самые обычные мужики",
+      "title_key": "самые обычные мужики",
+      "title_orig": null,
+      "aliases": [
+        "Universal Basic Guys"
+      ],
+      "season": 3,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt23469464",
+        "shikimori": null,
+        "tvdb": 426957,
+        "tvmaze": 65072
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": null,
+      "aliases": [
+        "The Simpsons"
+      ],
+      "season": 38,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Уэнтуорт: Дом на полпути",
+      "title_key": "уэнтуорт дом на полпути",
+      "title_orig": null,
+      "aliases": [
+        "Wentworth: Halfway Home"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14336912,
+        "imdb": "tt39690171",
+        "shikimori": null,
+        "tvdb": 474399,
+        "tvmaze": 93302
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
       "studio": "Dream Cast",
       "studio_key": "dream cast",
       "title": "Даже у студсовета есть косяки!",
@@ -15889,6 +16097,20 @@
     {
       "date": "2026-12-28",
       "kind": "fact",
+      "studio": "Flarrow Films",
+      "studio_key": "flarrow films",
+      "title": "Бэтмен: Падение рыцаря. Часть первая",
+      "title_key": "бэтмен падение рыцаря часть первая",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
       "studio": "FoxForce",
       "studio_key": "foxforce",
       "title": "Винс + Парис",
@@ -15899,6 +16121,40 @@
       "episode": 1,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 15,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Памятное преступление",
+      "title_key": "памятное преступление",
+      "title_orig": "A Crime to Remember",
+      "aliases": [],
+      "season": 4,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 893869,
+        "imdb": "tt3044834",
+        "shikimori": null,
+        "tvdb": 275245,
+        "tvmaze": 1204
+      }
     },
     {
       "date": "2026-12-28",
@@ -16083,6 +16339,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Противостоящий небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": "逆天至尊",
+      "aliases": [],
+      "season": null,
+      "episode": 580,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Рассекая небеса",
       "title_key": "рассекая небеса",
       "title_orig": "一斩苍穹",
@@ -16091,6 +16365,76 @@
       "episode": 24,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": "Kyoufu Collector",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Маска вермилиона",
+      "title_key": "маска вермилиона",
+      "title_orig": "Shuiro no Kamen",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41153966",
+        "shikimori": 61999
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Чёрный клевер 2",
+      "title_key": "черный клевер 2",
+      "title_orig": "Black Clover 2nd Season",
+      "aliases": [],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 61967
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "fact",
+      "studio": "Кубик в Кубе",
+      "studio_key": "кубик в кубе",
+      "title": "НОКТЮРН",
+      "title_key": "ноктюрн",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 453163,
+        "imdb": "tt1957985",
+        "shikimori": 33908
+      }
     },
     {
       "date": "2026-12-28",
@@ -17031,6 +17375,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Безупречный мир",
+      "title_key": "безупречный мир",
+      "title_orig": "完美世界",
+      "aliases": [],
+      "season": null,
+      "episode": 289,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5357385,
+        "imdb": "tt14986786",
+        "shikimori": 47405
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Восставший против неба",
       "title_key": "восставший против неба",
       "title_orig": "逆天邪神",
@@ -17229,6 +17591,24 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Кольцо духов",
+      "title_key": "кольцо духов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15784640,
+        "imdb": "tt50591156",
+        "shikimori": 65323
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Хороший партнер 2",
       "title_key": "хороший партнер 2",
       "title_orig": null,
@@ -17356,7 +17736,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 580,
+      "episode": 581,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -17566,6 +17946,24 @@
         "kinopoisk": 14411895,
         "imdb": "tt44757191",
         "shikimori": 64326
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Я перевоплотилась в пухлую злодейку, и по какой-то причине мной оказался одержим последний босс-принц",
+      "title_key": "я перевоплотилась в пухлую злодейку и по какой то причине мной оказался одержим последний босс принц",
+      "title_orig": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "aliases": [
+        "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63476
       }
     },
     {
@@ -18163,6 +18561,24 @@
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Добро пожаловать в ад, Ирума! Эпизод «Мафия»",
+      "title_key": "добро пожаловать в ад ирума эпизод мафия",
+      "title_orig": "Mairimashita! Iruma-kun: If Episode of Mafia",
+      "aliases": [
+        "Mairimashita! Iruma-kun: If Episode of Mafia"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63419
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Замок владыки демонов Судати",
       "title_key": "замок владыки демонов судати",
       "title_orig": "Sudachi no Maoujou",
@@ -18278,7 +18694,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 581,
+      "episode": 582,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -18299,6 +18715,26 @@
       "episode": 25,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Драконий жемчуг: Супер — Бирус",
+      "title_key": "драконий жемчуг супер бирус",
+      "title_orig": null,
+      "aliases": [
+        "drakonij zhemchug super birus sezon 1"
+      ],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39395275",
+        "shikimori": 63367
+      }
     },
     {
       "date": "2027-01-05",
@@ -18589,6 +19025,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Безупречный мир",
+      "title_key": "безупречный мир",
+      "title_orig": "完美世界",
+      "aliases": [],
+      "season": null,
+      "episode": 290,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5357385,
+        "imdb": "tt14986786",
+        "shikimori": 47405
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Восставший против неба",
       "title_key": "восставший против неба",
       "title_orig": "逆天邪神",
@@ -18866,7 +19320,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 582,
+      "episode": 583,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -18946,6 +19400,48 @@
       "type": "series",
       "ids": {
         "shikimori": 64600
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Сказание об Аканэ",
+      "title_key": "сказание об аканэ",
+      "title_orig": "Akane-banashi 2nd Season",
+      "aliases": [
+        "Akane-banashi 2nd Season"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 11832989,
+        "imdb": "tt38797595",
+        "shikimori": 62164
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Хираясуми",
+      "title_key": "хираясуми",
+      "title_orig": "Hirayasumi",
+      "aliases": [
+        "Hirayasumi"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt38040644",
+        "shikimori": 62100,
+        "tvdb": 470384,
+        "tvmaze": 90865
       }
     },
     {
@@ -19318,7 +19814,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 583,
+      "episode": 584,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -19498,6 +19994,24 @@
         "kinopoisk": 4295380,
         "imdb": "tt12851524",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-14",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Безупречный мир",
+      "title_key": "безупречный мир",
+      "title_orig": "完美世界",
+      "aliases": [],
+      "season": null,
+      "episode": 291,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5357385,
+        "imdb": "tt14986786",
+        "shikimori": 47405
       }
     },
     {
@@ -19722,7 +20236,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 584,
+      "episode": 585,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -20042,7 +20556,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 585,
+      "episode": 586,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -20206,6 +20720,24 @@
         "kinopoisk": 4295380,
         "imdb": "tt12851524",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-21",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Безупречный мир",
+      "title_key": "безупречный мир",
+      "title_orig": "完美世界",
+      "aliases": [],
+      "season": null,
+      "episode": 292,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5357385,
+        "imdb": "tt14986786",
+        "shikimori": 47405
       }
     },
     {
@@ -20412,7 +20944,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 586,
+      "episode": 587,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -20694,7 +21226,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 587,
+      "episode": 588,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
