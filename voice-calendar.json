@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-29T00:26:31Z",
+  "generated_at": "2026-12-29T06:26:16Z",
   "rows": [
     {
       "date": "2026-12-22",
@@ -2136,24 +2136,6 @@
         "kinopoisk": null,
         "imdb": "tt39371353",
         "shikimori": 61492
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Сигнал",
-      "title_key": "сигнал",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 965848,
-        "imdb": "tt5332206",
-        "shikimori": null
       }
     },
     {
@@ -14596,6 +14578,24 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Сигнал",
+      "title_key": "сигнал",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 965848,
+        "imdb": "tt5332206",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-29",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14838,6 +14838,42 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459
+      }
+    },
+    {
+      "date": "2026-12-29",
       "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
@@ -14899,6 +14935,22 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Владыка множества миров",
+      "title_key": "владыка множества миров",
+      "title_orig": "万界独尊",
+      "aliases": [],
+      "season": null,
+      "episode": 514,
+      "type": "series",
+      "ids": {
+        "shikimori": 48684
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Окутывая небеса",
       "title_key": "окутывая небеса",
       "title_orig": "遮天",
@@ -14933,12 +14985,46 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Повелитель бесстрашного духа",
+      "title_key": "повелитель бесстрашного духа",
+      "title_orig": "武神主宰",
+      "aliases": [],
+      "season": null,
+      "episode": 723,
+      "type": "series",
+      "ids": {
+        "shikimori": 41409
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Практикуя ци сто тысяч лет",
       "title_key": "практикуя ци сто тысяч лет",
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
       "episode": 407,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8870185,
+        "imdb": "tt28210907",
+        "shikimori": 54437
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Практикуя ци сто тысяч лет",
+      "title_key": "практикуя ци сто тысяч лет",
+      "title_orig": "炼气十万年",
+      "aliases": [],
+      "season": null,
+      "episode": 408,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -16094,7 +16180,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 514,
+      "episode": 515,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -16200,7 +16286,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 408,
+      "episode": 409,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -16612,7 +16698,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 723,
+      "episode": 724,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -17102,7 +17188,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 515,
+      "episode": 516,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -17136,7 +17222,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 724,
+      "episode": 725,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -17152,12 +17238,52 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 409,
+      "episode": 410,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Копэн",
+      "title_key": "копэн",
+      "title_orig": null,
+      "aliases": [
+        "kopjen sezon 1"
+      ],
+      "season": 1,
+      "episode": 91,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt36270045",
+        "shikimori": 60534
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Покемон (2023)",
+      "title_key": "покемон 2023",
+      "title_orig": null,
+      "aliases": [
+        "pokemon 2023 sezon 1"
+      ],
+      "season": 1,
+      "episode": 163,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5354401,
+        "imdb": "tt26692417",
+        "shikimori": 53876
       }
     },
     {
@@ -17770,7 +17896,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 516,
+      "episode": 517,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -17876,7 +18002,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 410,
+      "episode": 411,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -18008,7 +18134,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 725,
+      "episode": 726,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -18142,7 +18268,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 517,
+      "episode": 518,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -18176,7 +18302,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 726,
+      "episode": 727,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -18192,7 +18318,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 411,
+      "episode": 412,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -18586,7 +18712,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 518,
+      "episode": 519,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -18692,7 +18818,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 412,
+      "episode": 413,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -18750,7 +18876,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 727,
+      "episode": 728,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -18904,7 +19030,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 519,
+      "episode": 520,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -18938,7 +19064,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 728,
+      "episode": 729,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -18954,7 +19080,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 413,
+      "episode": 414,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -19276,7 +19402,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 520,
+      "episode": 521,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -19364,7 +19490,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 414,
+      "episode": 415,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
@@ -19402,7 +19528,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 729,
+      "episode": 730,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -19586,7 +19712,7 @@
       "title_orig": "万界独尊",
       "aliases": [],
       "season": null,
-      "episode": 521,
+      "episode": 522,
       "type": "series",
       "ids": {
         "shikimori": 48684
@@ -19620,7 +19746,7 @@
       "title_orig": "武神主宰",
       "aliases": [],
       "season": null,
-      "episode": 730,
+      "episode": 731,
       "type": "series",
       "ids": {
         "shikimori": 41409
@@ -19636,7 +19762,7 @@
       "title_orig": "炼气十万年",
       "aliases": [],
       "season": null,
-      "episode": 415,
+      "episode": 416,
       "type": "series",
       "ids": {
         "kinopoisk": 8870185,
