@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-29T12:26:21Z",
+  "generated_at": "2026-12-29T18:26:57Z",
   "rows": [
     {
       "date": "2026-12-22",
@@ -14690,6 +14690,26 @@
     },
     {
       "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Некий ITEM тёмной стороны",
+      "title_key": "некий item темной стороны",
+      "title_orig": "Toaru Anbu no Item",
+      "aliases": [
+        "Toaru Anbu no Item"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295083",
+        "shikimori": 61014
+      }
+    },
+    {
+      "date": "2026-12-29",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14859,6 +14879,46 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "Huowang",
+      "aliases": [
+        "Huowang"
+      ],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Расколотая битвой синева небес: Битва двух императоров",
+      "title_key": "расколотая битвой синева небес битва двух императоров",
+      "title_orig": "Doupo Cangqiong Movie: Shuang Di Zhi Zhan",
+      "aliases": [
+        "Doupo Cangqiong Movie: Shuang Di Zhi Zhan"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15592496,
+        "imdb": null,
+        "shikimori": 64448
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Титосэ внутри бутылки рамунэ",
       "title_key": "титосэ внутри бутылки рамунэ",
       "title_orig": "Chitose-kun wa Ramune Bin no Naka",
@@ -14879,6 +14939,76 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Завязавшие",
+      "title_key": "завязавшие",
+      "title_orig": null,
+      "aliases": [
+        "Quitters"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "tvdb": 485211,
+        "tvmaze": 96460
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Завязавшие",
+      "title_key": "завязавшие",
+      "title_orig": null,
+      "aliases": [
+        "Quitters"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "tvdb": 485211,
+        "tvmaze": 96460
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Нераскрытое дело: Кампус Антверпен",
+      "title_key": "нераскрытое дело кампус антверпен",
+      "title_orig": null,
+      "aliases": [
+        "Onopgelost Campus Antwerpen"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Нераскрытое дело: Кампус Антверпен",
+      "title_key": "нераскрытое дело кампус антверпен",
+      "title_orig": null,
+      "aliases": [
+        "Onopgelost Campus Antwerpen"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Под кайфом: Наркокризис в Корее",
       "title_key": "под кайфом наркокризис в корее",
       "title_orig": null,
@@ -14887,6 +15017,102 @@
       ],
       "season": 1,
       "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Под кайфом: Наркокризис в Корее",
+      "title_key": "под кайфом наркокризис в корее",
+      "title_orig": null,
+      "aliases": [
+        "High Korea: Under the Influence"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Под кайфом: Наркокризис в Корее",
+      "title_key": "под кайфом наркокризис в корее",
+      "title_orig": null,
+      "aliases": [
+        "High Korea: Under the Influence"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Под кайфом: Наркокризис в Корее",
+      "title_key": "под кайфом наркокризис в корее",
+      "title_orig": null,
+      "aliases": [
+        "High Korea: Under the Influence"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Под кайфом: Наркокризис в Корее",
+      "title_key": "под кайфом наркокризис в корее",
+      "title_orig": null,
+      "aliases": [
+        "High Korea: Under the Influence"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Под кайфом: Наркокризис в Корее",
+      "title_key": "под кайфом наркокризис в корее",
+      "title_orig": null,
+      "aliases": [
+        "High Korea: Under the Influence"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Под кайфом: Наркокризис в Корее",
+      "title_key": "под кайфом наркокризис в корее",
+      "title_orig": null,
+      "aliases": [
+        "High Korea: Under the Influence"
+      ],
+      "season": 1,
+      "episode": 7,
       "type": "series",
       "ids": {}
     },
@@ -14948,6 +15174,44 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "FoxForce",
+      "studio_key": "foxforce",
+      "title": "Чтобы восхищаться своим любимым сводным старшим братом, я проживу долгую жизнь!",
+      "title_key": "чтобы восхищаться своим любимым сводным старшим братом я проживу долгую жизнь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "shikimori": 61969
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Третий лишний: Мультсериал",
+      "title_key": "третий лишний мультсериал",
+      "title_orig": "Ted: The Animated Series",
+      "aliases": [
+        "Ted: The Animated Series"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7918857,
+        "imdb": "tt36881756",
+        "shikimori": null,
+        "tvdb": 463501,
+        "tvmaze": 84576
       }
     },
     {
@@ -15149,6 +15413,80 @@
     {
       "date": "2026-12-29",
       "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako Season 2",
+      "aliases": [],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": "Seitokai ni mo Ana wa Aru!",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": "Fool Night",
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "SHIZA Project",
+      "studio_key": "shiza project",
+      "title": "Ночь дурака",
+      "title_key": "ночь дурака",
+      "title_orig": "Fool Night",
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43613803",
+        "shikimori": 64459,
+        "tvdb": 479566,
+        "tvmaze": 92747
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
       "studio": "Viruse Project",
       "studio_key": "viruse project",
       "title": "Врушакарма",
@@ -15162,6 +15500,456 @@
       "episode": null,
       "type": "movie",
       "ids": {}
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "Закадровый Отдел",
+      "studio_key": "закадровый отдел",
+      "title": "Одолженная магия",
+      "title_key": "одолженная магия",
+      "title_orig": "Kashita Maryoku wa \\\"Ribobarai\\\" de Kyousei Choushuu: Youzumi to Party Tsuihou Sareta Ore wa, Kawaii Support Yousei to Issho ni Toritateta Maryoku o Unyou Shite Saikyou o Mezasu.",
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650419",
+        "shikimori": 62922
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Мэдака Куроива не понимает моей привлекательности",
+      "title_key": "мэдака куроива не понимает моей привлекательности",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6802673,
+        "imdb": "tt32550272",
+        "shikimori": 58853
+      }
     },
     {
       "date": "2026-12-29",
@@ -19216,6 +20004,22 @@
     {
       "date": "2027-01-19",
       "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "title_key": "удар монстра мэра и смерть необычная любовь между мной и богиней смерти",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 65078
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Дни Сакамото",
@@ -19231,6 +20035,24 @@
         "kinopoisk": 9164643,
         "imdb": "tt38488719",
         "shikimori": 58939
+      }
+    },
+    {
+      "date": "2027-01-19",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "title_key": "удар монстра мэра и смерть необычная любовь между мной и богиней смерти",
+      "title_orig": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "aliases": [
+        "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi"
+      ],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 65078
       }
     },
     {
