@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-30T12:26:07Z",
+  "generated_at": "2026-12-30T18:26:16Z",
   "rows": [
     {
       "date": "2026-12-23",
@@ -5691,26 +5691,6 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Коллекционер ужасов",
-      "title_key": "коллекционер ужасов",
-      "title_orig": null,
-      "aliases": [
-        "kollekcioner uzhasov"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt48391033",
-        "shikimori": 63053
       }
     },
     {
@@ -12945,6 +12925,9 @@
       "episode": 1,
       "type": "series",
       "ids": {
+        "kinopoisk": null,
+        "imdb": "tt33336225",
+        "shikimori": null,
         "tvdb": 485211,
         "tvmaze": 96460
       }
@@ -12964,6 +12947,9 @@
       "episode": 2,
       "type": "series",
       "ids": {
+        "kinopoisk": null,
+        "imdb": "tt33336225",
+        "shikimori": null,
         "tvdb": 485211,
         "tvmaze": 96460
       }
@@ -14415,6 +14401,24 @@
     {
       "date": "2026-12-30",
       "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Детектив уже мёртв",
+      "title_key": "детектив уже мертв",
+      "title_orig": "Tantei wa Mou, Shindeiru. Season 2",
+      "aliases": [
+        "Tantei wa Mou, Shindeiru. Season 2"
+      ],
+      "season": 2,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
       "title": "Игры Биста",
@@ -14523,6 +14527,38 @@
     {
       "date": "2026-12-30",
       "kind": "fact",
+      "studio": "Dream Cast",
+      "studio_key": "dream cast",
+      "title": "Очень приятно, Бог",
+      "title_key": "очень приятно бог",
+      "title_orig": "Kamisama Hajimemashita",
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 707097,
+        "imdb": "tt2320220",
+        "shikimori": 14713
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Семейный план 2",
+      "title_key": "семейный план 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
       "title": "Гарри Поттер",
@@ -14554,6 +14590,28 @@
         "kinopoisk": 4324441,
         "imdb": "tt13918446",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Эмили в Париже",
+      "title_key": "эмили в париже",
+      "title_orig": "Emily in Paris",
+      "aliases": [
+        "Emily in Paris"
+      ],
+      "season": 6,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1190441,
+        "imdb": "tt8962124",
+        "shikimori": null,
+        "tvdb": 364439,
+        "tvmaze": 41632
       }
     },
     {
@@ -14675,6 +14733,26 @@
       "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
+      "title": "Коллекционер ужасов",
+      "title_key": "коллекционер ужасов",
+      "title_orig": null,
+      "aliases": [
+        "kollekcioner uzhasov"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48391033",
+        "shikimori": 63053
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
       "title": "Свадьба светлячков",
       "title_key": "свадьба светлячков",
       "title_orig": null,
@@ -14684,6 +14762,24 @@
       "season": null,
       "episode": null,
       "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Youkai Studio",
+      "studio_key": "youkai studio",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": "tt39394153",
@@ -14774,6 +14870,24 @@
     },
     {
       "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
+      "title_key": "эльф реинкарнатор достигший вершин магии стал живой легендой благодаря своей долгой жизни",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15936722,
+        "imdb": "tt48276204",
+        "shikimori": 62978
+      }
+    },
+    {
+      "date": "2026-12-30",
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
@@ -14808,6 +14922,24 @@
         "kinopoisk": 7679842,
         "imdb": "tt27617390",
         "shikimori": 51289
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "полукрекеры",
+      "studio_key": "полукрекеры",
+      "title": "Отель Хазбин",
+      "title_key": "отель хазбин",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1322678,
+        "imdb": "tt7216636",
+        "shikimori": null
       }
     },
     {
@@ -15608,6 +15740,24 @@
         "kinopoisk": 8870185,
         "imdb": "tt28210907",
         "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "expected",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Кот и дракон",
+      "title_key": "кот и дракон",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13142099,
+        "imdb": "tt41278620",
+        "shikimori": 61048
       }
     },
     {
@@ -16757,6 +16907,24 @@
     {
       "date": "2027-01-06",
       "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
+      "title_key": "эльф реинкарнатор достигший вершин магии стал живой легендой благодаря своей долгой жизни",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15936722,
+        "imdb": "tt48276204",
+        "shikimori": 62978
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Мэдака Куроива не понимает моей привлекательности",
@@ -16924,6 +17092,24 @@
         "kinopoisk": 4530192,
         "imdb": "tt13695606",
         "shikimori": 41923
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": null,
+      "aliases": [
+        "iskazhennaja strana chudes jepizod savanaklo sezon 2"
+      ],
+      "season": 2,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 60348
       }
     },
     {
