@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-30T00:26:11Z",
+  "generated_at": "2026-12-30T06:26:17Z",
   "rows": [
     {
       "date": "2026-12-23",
@@ -14202,6 +14202,20 @@
     },
     {
       "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Мера × Смерть: Странная любовь между мной и жнецом",
+      "title_key": "мера смерть странная любовь между мной и жнецом",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14306,6 +14320,50 @@
       "type": "series",
       "ids": {
         "shikimori": 60348
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Король гольфа",
+      "title_key": "король гольфа",
+      "title_orig": null,
+      "aliases": [
+        "Stick"
+      ],
+      "season": 2,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5511685,
+        "imdb": "tt31710249",
+        "shikimori": null,
+        "tvdb": 455562,
+        "tvmaze": 82227
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Плохая обезьяна",
+      "title_key": "плохая обезьяна",
+      "title_orig": null,
+      "aliases": [
+        "Bad Monkey"
+      ],
+      "season": 2,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4527030,
+        "imdb": "tt15203646",
+        "shikimori": null,
+        "tvdb": 408436,
+        "tvmaze": 56778
       }
     },
     {
@@ -14431,7 +14489,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15936722,
         "imdb": "tt48276204",
         "shikimori": 62978
       }
@@ -14449,7 +14507,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15936722,
         "imdb": "tt48276204",
         "shikimori": 62978
       }
@@ -16515,7 +16573,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15936722,
         "imdb": "tt48276204",
         "shikimori": 62978
       }
@@ -16679,7 +16737,7 @@
       "episode": 1,
       "type": "series",
       "ids": {
-        "kinopoisk": null,
+        "kinopoisk": 15935780,
         "imdb": "tt37038572",
         "shikimori": 60253
       }
@@ -17205,6 +17263,8 @@
       "episode": 1,
       "type": "series",
       "ids": {
+        "kinopoisk": 15936132,
+        "imdb": "tt43691480",
         "shikimori": 62188
       }
     },
