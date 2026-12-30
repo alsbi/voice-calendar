@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-30T06:26:17Z",
+  "generated_at": "2026-12-30T12:26:07Z",
   "rows": [
     {
       "date": "2026-12-23",
@@ -7231,26 +7231,6 @@
     {
       "date": "2026-12-26",
       "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [
-        "svadba svetljachkov"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "fact",
       "studio": "Viruse Project",
       "studio_key": "viruse project",
       "title": "Голодные игры: Рассвет Жатвы",
@@ -12783,6 +12763,96 @@
     {
       "date": "2026-12-29",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": null,
+      "aliases": [],
+      "season": 4,
+      "episode": 26,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Дух битвы [Перезапуск]: Небеса изолированного мира",
+      "title_key": "дух битвы перезапуск небеса изолированного мира",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt41295113",
+        "shikimori": 63818
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Окутывая небеса",
+      "title_key": "окутывая небеса",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 196,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7679842,
+        "imdb": "tt27617390",
+        "shikimori": 51289
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "title_key": "удар монстра мэра и смерть необычная любовь между мной и богиней смерти",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53333343",
+        "shikimori": 65078
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "title_key": "удар монстра мэра и смерть необычная любовь между мной и богиней смерти",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53333343",
+        "shikimori": 65078
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Вечная воля",
@@ -14237,6 +14307,26 @@
       "kind": "fact",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": "Marronnier Oukoku no Shichinin no Kishi",
+      "aliases": [
+        "Marronnier Oukoku no Shichinin no Kishi"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
       "title": "Токийские мстители: Арка Трёх Небожителей",
       "title_key": "токийские мстители арка трех небожителей",
       "title_orig": "Tokyo Revengers: Santen Sensou-hen",
@@ -14327,6 +14417,50 @@
       "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
+      "title": "Игры Биста",
+      "title_key": "игры биста",
+      "title_orig": null,
+      "aliases": [
+        "Beast Games"
+      ],
+      "season": 3,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6862575,
+        "imdb": "tt31812476",
+        "shikimori": null,
+        "tvdb": 447806,
+        "tvmaze": 75430
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Игры Биста",
+      "title_key": "игры биста",
+      "title_orig": null,
+      "aliases": [
+        "Beast Games"
+      ],
+      "season": 3,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 6862575,
+        "imdb": "tt31812476",
+        "shikimori": null,
+        "tvdb": 447806,
+        "tvmaze": 75430
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
       "title": "Король гольфа",
       "title_key": "король гольфа",
       "title_orig": null,
@@ -14388,6 +14522,62 @@
     },
     {
       "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Гарри Поттер",
+      "title_key": "гарри поттер",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4324441,
+        "imdb": "tt13918446",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Гарри Поттер",
+      "title_key": "гарри поттер",
+      "title_orig": null,
+      "aliases": [],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4324441,
+        "imdb": "tt13918446",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "OMSKBIRD",
+      "studio_key": "omskbird",
+      "title": "Симпсоны",
+      "title_key": "симпсоны",
+      "title_orig": "The Simpsons",
+      "aliases": [],
+      "season": 38,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 77164,
+        "imdb": "tt0096697",
+        "shikimori": null,
+        "tvdb": 71663,
+        "tvmaze": 83
+      }
+    },
+    {
+      "date": "2026-12-30",
       "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
@@ -14431,6 +14621,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Стать единственным бессмертным в мире после катаклизма",
+      "title_key": "стать единственным бессмертным в мире после катаклизма",
+      "title_orig": "混在末日，独自成仙",
+      "aliases": [],
+      "season": null,
+      "episode": 16,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Стражи гробниц",
       "title_key": "стражи гробниц",
       "title_orig": "大夏守墓人",
@@ -14443,6 +14651,58 @@
         "imdb": null,
         "shikimori": 62218
       }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Стражи гробниц",
+      "title_key": "стражи гробниц",
+      "title_orig": "大夏守墓人",
+      "aliases": [],
+      "season": null,
+      "episode": 30,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62218
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Свадьба светлячков",
+      "title_key": "свадьба светлячков",
+      "title_orig": null,
+      "aliases": [
+        "svadba svetljachkov"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39394153",
+        "shikimori": 63293
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Искажённая страна чудес: Эпизод Саванакло / Disney Twisted-Wonderland 2",
+      "title_key": "искаженная страна чудес эпизод саванакло disney twisted wonderland 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-30",
@@ -14724,7 +14984,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 30,
+      "episode": 31,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15050,7 +15310,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 16,
+      "episode": 17,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16015,6 +16275,26 @@
     {
       "date": "2027-01-04",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Маг поддержки на побегушках ещё не осознал, что он сильнейший",
+      "title_key": "маг поддержки на побегушках еще не осознал что он сильнейший",
+      "title_orig": "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made",
+      "aliases": [
+        "Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691476",
+        "shikimori": 63763
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Король Фриско",
@@ -16257,6 +16537,26 @@
     {
       "date": "2027-01-05",
       "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Семь рыцарей королевства Марронье",
+      "title_key": "семь рыцарей королевства марронье",
+      "title_orig": "Marronnier Oukoku no Shichinin no Kishi",
+      "aliases": [
+        "Marronnier Oukoku no Shichinin no Kishi"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411895,
+        "imdb": "tt44757191",
+        "shikimori": 64326
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Брачный токсин",
@@ -16407,6 +16707,22 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Непревзойденный царь небес",
+      "title_key": "непревзойденный царь небес",
+      "title_orig": null,
+      "aliases": [
+        "neprevzojdennyj car nebes sezon 3 2021 1080 hd"
+      ],
+      "season": 3,
+      "episode": 543,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Покемон (2023)",
       "title_key": "покемон 2023",
       "title_orig": null,
@@ -16420,6 +16736,22 @@
         "kinopoisk": 5354401,
         "imdb": "tt26692417",
         "shikimori": 53876
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "shikimori": 60348
       }
     },
     {
@@ -16512,7 +16844,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 17,
+      "episode": 18,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16530,12 +16862,220 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 31,
+      "episode": 32,
       "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62218
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Боевой континент 2: Непревзойдённая секта Тан",
+      "title_key": "боевой континент 2 непревзойденная секта тан",
+      "title_orig": null,
+      "aliases": [
+        "boevoj kontinent 2 neprevzojdennaja sekta tan sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 186,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Боевой мастер",
+      "title_key": "боевой мастер",
+      "title_orig": null,
+      "aliases": [
+        "boevoj_master_sezon_1_2020_1080_hd"
+      ],
+      "season": 1,
+      "episode": 723,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4291417,
+        "imdb": null,
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Вечная воля",
+      "title_key": "вечная воля",
+      "title_orig": null,
+      "aliases": [
+        "vechnaja volja sezon 4"
+      ],
+      "season": 4,
+      "episode": 27,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4530192,
+        "imdb": "tt13695606",
+        "shikimori": 41923
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": null,
+      "aliases": [
+        "kontinent sily i duha sezon 1"
+      ],
+      "season": 1,
+      "episode": 246,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Окутывая небеса",
+      "title_key": "окутывая небеса",
+      "title_orig": null,
+      "aliases": [
+        "okutyvaja nebesa sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 197,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7679842,
+        "imdb": "tt27617390",
+        "shikimori": 51289
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Поглощая звезду",
+      "title_key": "поглощая звезду",
+      "title_orig": null,
+      "aliases": [
+        "pogloschaja zvezdu sezon 2 2022 1080 hd"
+      ],
+      "season": 2,
+      "episode": 231,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Почтенный мастер всех миров",
+      "title_key": "почтенный мастер всех миров",
+      "title_orig": null,
+      "aliases": [
+        "pochtennyj master vseh mirov sezon 3"
+      ],
+      "season": 3,
+      "episode": 240,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Практикуя ци сто тысяч лет",
+      "title_key": "практикуя ци сто тысяч лет",
+      "title_orig": null,
+      "aliases": [
+        "praktikuja ci sto tysjach let sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 408,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8870185,
+        "imdb": "tt28210907",
+        "shikimori": 54437
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Противостояние Святого",
+      "title_key": "противостояние святого",
+      "title_orig": null,
+      "aliases": [
+        "protivostojanie svjatogo sezon 1 2023 1080 hd"
+      ],
+      "season": 1,
+      "episode": 174,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8883818,
+        "imdb": "tt27432264",
+        "shikimori": 55809
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Противостоящий Небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": null,
+      "aliases": [
+        "protivostojaschij nebesam sezon 1 2021 1080 hd"
+      ],
+      "season": 1,
+      "episode": 580,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Рассекая небосвод",
+      "title_key": "рассекая небосвод",
+      "title_orig": null,
+      "aliases": [
+        "rassekaja nebosvod sezon 1"
+      ],
+      "season": 1,
+      "episode": 25,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15020761,
+        "imdb": "tt44687828",
+        "shikimori": 62789
       }
     },
     {
@@ -16556,6 +17096,24 @@
         "tvdb": 464221,
         "tvmaze": 96144,
         "shikimori": 61756
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Иссики хочет узнать о любви",
+      "title_key": "иссики хочет узнать о любви",
+      "title_orig": "Isshiki-san wa Koi wo Shiritai.",
+      "aliases": [
+        "Isshiki-san wa Koi wo Shiritai."
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 62808
       }
     },
     {
@@ -16692,7 +17250,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 32,
+      "episode": 33,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16956,7 +17514,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 18,
+      "episode": 19,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16982,6 +17540,26 @@
         "tvdb": 472221,
         "tvmaze": 96135,
         "shikimori": 63215
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Мобильная маргаритка",
+      "title_key": "мобильная маргаритка",
+      "title_orig": "Dengeki Daisy",
+      "aliases": [
+        "Dengeki Daisy"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "tvdb": 479020,
+        "tvmaze": 96136,
+        "shikimori": 64374
       }
     },
     {
@@ -17481,6 +18059,26 @@
     {
       "date": "2027-01-12",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Гигантская леди",
+      "title_key": "гигантская леди",
+      "title_orig": "Giant Ojousama",
+      "aliases": [
+        "Giant Ojousama"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt45120312",
+        "shikimori": 61135
+      }
+    },
+    {
+      "date": "2027-01-12",
+      "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
       "title": "Владыка множества миров",
@@ -17572,7 +18170,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 19,
+      "episode": 20,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17590,7 +18188,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 33,
+      "episode": 34,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17732,7 +18330,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 34,
+      "episode": 35,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17914,7 +18512,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 20,
+      "episode": 21,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18356,7 +18954,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 21,
+      "episode": 22,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18374,7 +18972,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 35,
+      "episode": 36,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18480,7 +19078,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 36,
+      "episode": 37,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18642,7 +19240,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 22,
+      "episode": 23,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19088,7 +19686,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 23,
+      "episode": 24,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19106,7 +19704,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 37,
+      "episode": 38,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19212,7 +19810,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 38,
+      "episode": 39,
       "type": "series",
       "ids": {
         "kinopoisk": null,
