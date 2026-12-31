@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-31T00:28:48Z",
+  "generated_at": "2026-12-31T06:26:00Z",
   "rows": [
     {
       "date": "2026-12-24",
@@ -36,22 +36,6 @@
         "kinopoisk": 4294422,
         "imdb": "tt13196080",
         "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Детектив уже мёртв",
-      "title_key": "детектив уже мертв",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 46471
       }
     },
     {
@@ -4297,7 +4281,11 @@
       "season": null,
       "episode": null,
       "type": "movie",
-      "ids": {}
+      "ids": {
+        "kinopoisk": 14974174,
+        "imdb": "tt38958590",
+        "shikimori": null
+      }
     },
     {
       "date": "2026-12-26",
@@ -7816,26 +7804,6 @@
         "kinopoisk": 11733091,
         "imdb": "tt41743360",
         "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Издалека",
-      "title_key": "издалека",
-      "title_orig": null,
-      "aliases": [
-        "izdaleka"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691315",
-        "shikimori": 63753
       }
     },
     {
@@ -12211,6 +12179,22 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
+      "title": "Детектив уже мёртв",
+      "title_key": "детектив уже мертв",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
       "title": "Искажённая страна чудес: Эпизод Саванакло",
       "title_key": "искаженная страна чудес эпизод саванакло",
       "title_orig": null,
@@ -12275,6 +12259,70 @@
       "ids": {
         "shikimori": 61323
       }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "New Horizons",
+      "studio_key": "new horizons",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Архитектон",
+      "title_key": "архитектон",
+      "title_orig": null,
+      "aliases": [
+        "Architecton"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Марк глазами Софии",
+      "title_key": "марк глазами софии",
+      "title_orig": null,
+      "aliases": [
+        "Marc by Sofia"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "Pazl Voice",
+      "studio_key": "pazl voice",
+      "title": "Тони Айомми: Крёстный отец хэви‑метала",
+      "title_key": "тони айомми крестный отец хэви метала",
+      "title_orig": null,
+      "aliases": [
+        "Tony Iommi: The Godfather of Heavy Metal"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-31",
@@ -12418,6 +12466,26 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62218
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Издалека",
+      "title_key": "издалека",
+      "title_orig": null,
+      "aliases": [
+        "izdaleka"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691315",
+        "shikimori": 63753
       }
     },
     {
@@ -12920,6 +12988,26 @@
       "type": "series",
       "ids": {
         "shikimori": 60348
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Кольцо духов",
+      "title_key": "кольцо духов",
+      "title_orig": null,
+      "aliases": [
+        "kolco duhov sezon 1"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15784640,
+        "imdb": "tt50591156",
+        "shikimori": 65323
       }
     },
     {
@@ -14302,6 +14390,26 @@
         "kinopoisk": 5354401,
         "imdb": "tt26692417",
         "shikimori": 53876
+      }
+    },
+    {
+      "date": "2027-01-05",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "title_key": "удар монстра мэра и смерть необычная любовь между мной и богиней смерти",
+      "title_orig": null,
+      "aliases": [
+        "udar monstra mjera i smert neobychnaja ljubov mezhdu mnoj i boginej smerti sezon 1"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53333343",
+        "shikimori": 65078
       }
     },
     {
