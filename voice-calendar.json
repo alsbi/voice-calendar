@@ -1,2915 +1,7 @@
 {
   "version": 3,
-  "generated_at": "2026-12-30T18:26:16Z",
+  "generated_at": "2026-12-31T00:28:48Z",
   "rows": [
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AlexFilm",
-      "studio_key": "alexfilm",
-      "title": "Херши",
-      "title_key": "херши",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniBaza",
-      "studio_key": "anibaza",
-      "title": "Голубая шкатулка 2",
-      "title_key": "голубая шкатулка 2",
-      "title_orig": "Ao no Hako TV2",
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "shikimori": 61323
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniBaza",
-      "studio_key": "anibaza",
-      "title": "Я хочу любить тебя до самой смерти",
-      "title_key": "я хочу любить тебя до самой смерти",
-      "title_orig": "Kimi ga Shinu made Koi wo Shitai",
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "shikimori": 61126
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Авария",
-      "title_key": "авария",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 471130,
-        "imdb": "tt1753465",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Безжалостная леди Ния Листон: Единственная в своём роде история воительницы-богоубийцы, перевоплотившейся в болезненную аристократку",
-      "title_key": "безжалостная леди ния листон единственная в своем роде история воительницы богоубийцы перевоплотившейся в болезненную аристократку",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 63382
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Пупелль из города дымоходов: Часовая башня обещания",
-      "title_key": "пупелль из города дымоходов часовая башня обещания",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39371353",
-        "shikimori": 61492
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Тёмная машина",
-      "title_key": "темная машина",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39390769",
-        "shikimori": 59415
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniDub Online",
-      "studio_key": "anidub online",
-      "title": "Даже у студсовета есть косяки!",
-      "title_key": "даже у студсовета есть косяки",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43650242",
-        "shikimori": 61578
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Аой Ашито 2",
-      "title_key": "аой ашито 2",
-      "title_orig": "Aoashi Season 2",
-      "aliases": [
-        "Aoashi Season 2"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Во всеоружии: Сила артефактов",
-      "title_key": "во всеоружии сила артефактов",
-      "title_orig": "Tempal: Item no Chikara",
-      "aliases": [
-        "Tempal: Item no Chikara"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691353",
-        "shikimori": 64340
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Военная хроника Ромелии",
-      "title_key": "военная хроника ромелии",
-      "title_orig": "Romelia Senki",
-      "aliases": [
-        "Romelia Senki"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42727894",
-        "shikimori": 59787
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Издалека",
-      "title_key": "издалека",
-      "title_orig": "Kanata kara",
-      "aliases": [
-        "Kanata kara"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691315",
-        "shikimori": 63753
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
-      "title_key": "операция семейка едзакура 2 часть 2",
-      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-      "aliases": [
-        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "shikimori": 64503
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
-      "title_key": "операция семейка едзакура 2 часть 2",
-      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
-      "aliases": [
-        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "shikimori": 64503
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Отель для нелюдей 2",
-      "title_key": "отель для нелюдей 2",
-      "title_orig": "Hotel Inhumans 2nd Season",
-      "aliases": [
-        "Hotel Inhumans 2nd Season"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 62590
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Путь аса: Акт II 2. Часть 2",
-      "title_key": "путь аса акт ii 2 часть 2",
-      "title_orig": "Diamond no Ace: Act II Second Season Part 2",
-      "aliases": [
-        "Diamond no Ace: Act II Second Season Part 2"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 840074,
-        "imdb": "tt3105422",
-        "shikimori": 64505
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Ранма 1/2 (2024) 3",
-      "title_key": "ранма 1 2 2024 3",
-      "title_orig": "Ranma ½ (2024) 3rd Season",
-      "aliases": [
-        "Ranma ½ (2024) 3rd Season"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 63801
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Семь рыцарей королевства Марронье",
-      "title_key": "семь рыцарей королевства марронье",
-      "title_orig": "Marronnier Oukoku no Shichinin no Kishi",
-      "aliases": [
-        "Marronnier Oukoku no Shichinin no Kishi"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14411895,
-        "imdb": "tt44757191",
-        "shikimori": 64326
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": "Gensou Suikoden",
-      "aliases": [
-        "Gensou Suikoden"
-      ],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": "Gensou Suikoden",
-      "aliases": [
-        "Gensou Suikoden"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": "Gensou Suikoden",
-      "aliases": [
-        "Gensou Suikoden"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Я очнулся будучи пилотом сильнейшего космического корабля, а потому решил стать межгалактическим наёмником",
-      "title_key": "я очнулся будучи пилотом сильнейшего космического корабля а потому решил стать межгалактическим наемником",
-      "title_orig": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-      "aliases": [
-        "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 60948
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Я перевоплотился в гоблина, вопросы есть?",
-      "title_key": "я перевоплотился в гоблина вопросы есть",
-      "title_orig": "Tensei Goblin dakedo Shitsumon Aru?",
-      "aliases": [
-        "Tensei Goblin dakedo Shitsumon Aru?"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691383",
-        "shikimori": 63712
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Я перевоплотился в гоблина, вопросы есть?",
-      "title_key": "я перевоплотился в гоблина вопросы есть",
-      "title_orig": "Tensei Goblin dakedo Shitsumon Aru?",
-      "aliases": [
-        "Tensei Goblin dakedo Shitsumon Aru?"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43691383",
-        "shikimori": 63712
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Детектив уже мёртв 2",
-      "title_key": "детектив уже мертв 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 52480
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Магия вернувшегося должна быть особенной 2",
-      "title_key": "магия вернувшегося должна быть особенной 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 57612
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AniMaunt",
-      "studio_key": "animaunt",
-      "title": "Сасаки и Пи 2",
-      "title_key": "сасаки и пи 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 58518
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniSquad",
-      "studio_key": "anisquad",
-      "title": "Забывчивая святая дева неосознанно изливает свою силу",
-      "title_key": "забывчивая святая дева неосознанно изливает свою силу",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41278636",
-        "shikimori": 62080
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniStar",
-      "studio_key": "anistar",
-      "title": "Детектив уже мёртв 2",
-      "title_key": "детектив уже мертв 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 52480
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniStar",
-      "studio_key": "anistar",
-      "title": "Задача трёх тел: Параллельные миры",
-      "title_key": "задача трех тел параллельные миры",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 65529
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniStar",
-      "studio_key": "anistar",
-      "title": "Задача трёх тел: Параллельные миры",
-      "title_key": "задача трех тел параллельные миры",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 65529
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniStar",
-      "studio_key": "anistar",
-      "title": "Искажённая страна чудес: Эпизод Саванакло",
-      "title_key": "искаженная страна чудес эпизод саванакло",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "shikimori": 60348
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniStar",
-      "studio_key": "anistar",
-      "title": "Магия вернувшегося должна быть особенной",
-      "title_key": "магия вернувшегося должна быть особенной",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 54852
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AniStar",
-      "studio_key": "anistar",
-      "title": "Сасаки и Пи 2",
-      "title_key": "сасаки и пи 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 58518
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Вечная воля",
-      "title_key": "вечная воля",
-      "title_orig": "Yi Nian Yong Heng: Wanjie Ji",
-      "aliases": [
-        "Yi Nian Yong Heng: Wanjie Ji"
-      ],
-      "season": 4,
-      "episode": 25,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4530192,
-        "imdb": "tt13695606",
-        "shikimori": 41923
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Детектив уже мёртв",
-      "title_key": "детектив уже мертв",
-      "title_orig": "Tantei wa Mou, Shindeiru. Season 2",
-      "aliases": [
-        "Tantei wa Mou, Shindeiru. Season 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Магия вернувшегося должна быть особенной",
-      "title_key": "магия вернувшегося должна быть особенной",
-      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "aliases": [
-        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 54852
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Магия вернувшегося должна быть особенной",
-      "title_key": "магия вернувшегося должна быть особенной",
-      "title_orig": "Kikansha no Mahou wa Tokubetsu desu 2nd Season",
-      "aliases": [
-        "Kikansha no Mahou wa Tokubetsu desu 2nd Season"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 54852
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Не слишком ли ты сладкая, Бог соли Сато?",
-      "title_key": "не слишком ли ты сладкая бог соли сато",
-      "title_orig": "Shiotaiou no Satou-san ga Ore ni dake Amai",
-      "aliases": [
-        "Shiotaiou no Satou-san ga Ore ni dake Amai"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15070760,
-        "imdb": "tt43691365",
-        "shikimori": 63754
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": "Sasaki to Pii-chan Season 2",
-      "aliases": [
-        "Sasaki to Pii-chan Season 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": "Sasaki to Pii-chan Season 2",
-      "aliases": [
-        "Sasaki to Pii-chan Season 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Сильнейшая ведьма в мире стартовала",
-      "title_key": "сильнейшая ведьма в мире стартовала",
-      "title_orig": "Sekai Saikyou no Majo, Hajimemashita",
-      "aliases": [
-        "Sekai Saikyou no Majo, Hajimemashita"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14670340,
-        "imdb": "tt43691408",
-        "shikimori": 64084
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "AnimeVost",
-      "studio_key": "animevost",
-      "title": "Сильнейшая ведьма в мире стартовала",
-      "title_key": "сильнейшая ведьма в мире стартовала",
-      "title_orig": "Sekai Saikyou no Majo, Hajimemashita",
-      "aliases": [
-        "Sekai Saikyou no Majo, Hajimemashita"
-      ],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14670340,
-        "imdb": "tt43691408",
-        "shikimori": 64084
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Декстер: Воскрешение",
-      "title_key": "декстер воскрешение",
-      "title_orig": null,
-      "aliases": [
-        "Dexter: Resurrection"
-      ],
-      "season": 2,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6058297,
-        "imdb": "tt33043892",
-        "shikimori": null,
-        "tvdb": 452595,
-        "tvmaze": 78665
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Зачистка",
-      "title_key": "зачистка",
-      "title_orig": null,
-      "aliases": [
-        "The Cleaner"
-      ],
-      "season": 4,
-      "episode": 0,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4531090,
-        "imdb": "tt20833440",
-        "shikimori": null,
-        "tvdb": 387642,
-        "tvmaze": 49930
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Игры Биста",
-      "title_key": "игры биста",
-      "title_orig": null,
-      "aliases": [
-        "Beast Games"
-      ],
-      "season": 3,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6862575,
-        "imdb": "tt31812476",
-        "shikimori": null,
-        "tvdb": 447806,
-        "tvmaze": 75430
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Игры Биста",
-      "title_key": "игры биста",
-      "title_orig": null,
-      "aliases": [
-        "Beast Games"
-      ],
-      "season": 3,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6862575,
-        "imdb": "tt31812476",
-        "shikimori": null,
-        "tvdb": 447806,
-        "tvmaze": 75430
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Король гольфа",
-      "title_key": "король гольфа",
-      "title_orig": null,
-      "aliases": [
-        "Stick"
-      ],
-      "season": 2,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5511685,
-        "imdb": "tt31710249",
-        "shikimori": null,
-        "tvdb": 455562,
-        "tvmaze": 82227
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Макстон-холл",
-      "title_key": "макстон холл",
-      "title_orig": null,
-      "aliases": [
-        "Maxton Hall: The World Between Us"
-      ],
-      "season": 3,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5454228,
-        "imdb": "tt27792190",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Макстон-холл",
-      "title_key": "макстон холл",
-      "title_orig": null,
-      "aliases": [
-        "Maxton Hall: The World Between Us"
-      ],
-      "season": 3,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5454228,
-        "imdb": "tt27792190",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Ноктюрн",
-      "title_key": "ноктюрн",
-      "title_orig": null,
-      "aliases": [
-        "Nocturne"
-      ],
-      "season": 1,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 453163,
-        "imdb": "tt1957985",
-        "shikimori": 33908,
-        "tvdb": 430654,
-        "tvmaze": 66811
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Плохая обезьяна",
-      "title_key": "плохая обезьяна",
-      "title_orig": null,
-      "aliases": [
-        "Bad Monkey"
-      ],
-      "season": 2,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4527030,
-        "imdb": "tt15203646",
-        "shikimori": null,
-        "tvdb": 408436,
-        "tvmaze": 56778
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Проклятие острова Оук",
-      "title_key": "проклятие острова оук",
-      "title_orig": null,
-      "aliases": [
-        "The Curse of Oak Island"
-      ],
-      "season": 14,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 820519,
-        "imdb": "tt3455408",
-        "shikimori": null,
-        "tvdb": 276515,
-        "tvmaze": 1209
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "ColdFilm",
-      "studio_key": "coldfilm",
-      "title": "Тимберлейк",
-      "title_key": "тимберлейк",
-      "title_orig": null,
-      "aliases": [
-        "Timberlake"
-      ],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15305978,
-        "imdb": "tt52101992",
-        "shikimori": null,
-        "tvdb": 485612,
-        "tvmaze": 95928
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "DOBROVOICE",
-      "studio_key": "dobrovoice",
-      "title": "Тайный контракт ведьмы",
-      "title_key": "тайный контракт ведьмы",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "HighHopes",
-      "studio_key": "highhopes",
-      "title": "Семейный план",
-      "title_key": "семейный план",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5436874,
-        "imdb": "tt31510539",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "HighHopes",
-      "studio_key": "highhopes",
-      "title": "Семейный план 2",
-      "title_key": "семейный план 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "HighHopes",
-      "studio_key": "highhopes",
-      "title": "Слава любой ценой",
-      "title_key": "слава любой ценой",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "KAIJU SOUND",
-      "studio_key": "kaiju sound",
-      "title": "Киберпанк: Бегущие по краю 2",
-      "title_key": "киберпанк бегущие по краю 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 2000102,
-        "imdb": "tt12590266",
-        "shikimori": 61990
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "LostFilm",
-      "studio_key": "lostfilm",
-      "title": "САС: Неизвестные герои",
-      "title_key": "сас неизвестные герои",
-      "title_orig": "SAS: Rogue Heroes",
-      "aliases": [
-        "SAS: Rogue Heroes"
-      ],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4441587,
-        "imdb": "tt10405370",
-        "shikimori": null,
-        "tvdb": 368401,
-        "tvmaze": 43539
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "LostFilm",
-      "studio_key": "lostfilm",
-      "title": "Третий лишний: Мультсериал",
-      "title_key": "третий лишний мультсериал",
-      "title_orig": "Ted: The Animated Series",
-      "aliases": [
-        "Ted: The Animated Series"
-      ],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 7918857,
-        "imdb": "tt36881756",
-        "shikimori": null,
-        "tvdb": 463501,
-        "tvmaze": 84576
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "New Horizons",
-      "studio_key": "new horizons",
-      "title": "Некий ITEM тёмной стороны",
-      "title_key": "некий item темной стороны",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Red Head Sound",
-      "studio_key": "red head sound",
-      "title": "Третий лишний. Анимационный сериал",
-      "title_key": "третий лишний анимационный сериал",
-      "title_orig": null,
-      "aliases": [
-        "tretii lisnii"
-      ],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Стать единственным бессмертным в мире после катаклизма",
-      "title_key": "стать единственным бессмертным в мире после катаклизма",
-      "title_orig": "混在末日，独自成仙",
-      "aliases": [],
-      "season": null,
-      "episode": 13,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Стражи гробниц",
-      "title_key": "стражи гробниц",
-      "title_orig": "大夏守墓人",
-      "aliases": [],
-      "season": null,
-      "episode": 27,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 62218
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "SOFTBOX",
-      "studio_key": "softbox",
-      "title": "Дар",
-      "title_key": "дар",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1253036,
-        "imdb": "tt10075318",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Дядечка, которому нравятся милые вещи - 11",
-      "title_key": "дядечка которому нравятся милые вещи 11",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 12,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Маска Вермильона",
-      "title_key": "маска вермильона",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41153966",
-        "shikimori": 61999
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Некий ITEM тёмной стороны",
-      "title_key": "некий item темной стороны",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41295083",
-        "shikimori": 61014
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Свадьба светлячков",
-      "title_key": "свадьба светлячков",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt39394153",
-        "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Youkai Studio",
-      "studio_key": "youkai studio",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "КОМНАТА ДИДИ",
-      "studio_key": "комната диди",
-      "title": "Искажённая страна чудес: Эпизод Саванакло / Disney Twisted-Wonderland 2",
-      "title_key": "искаженная страна чудес эпизод саванакло disney twisted wonderland 2",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 1,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 3,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 7,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 8,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 9,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 10,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 11,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 13,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 14,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 15,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 16,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 17,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 18,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 19,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 20,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 21,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 22,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 23,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Весь мир ждёт, пока вы расстанетесь",
-      "title_key": "весь мир ждет пока вы расстанетесь",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 24,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Детектив уже мёртв",
-      "title_key": "детектив уже мертв",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Детектив уже мёртв",
-      "title_key": "детектив уже мертв",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 13,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 14,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 15,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 16,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 17,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 18,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 19,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 20,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 21,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 22,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 23,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Другая Душа во Мне",
-      "title_key": "другая душа во мне",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 24,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751998,
-        "imdb": "tt33004803",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Сильнейшая ведьма в мире стартовала",
-      "title_key": "сильнейшая ведьма в мире стартовала",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14670340,
-        "imdb": "tt43691408",
-        "shikimori": 64084
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Сильнейшая ведьма в мире стартовала",
-      "title_key": "сильнейшая ведьма в мире стартовала",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14670340,
-        "imdb": "tt43691408",
-        "shikimori": 64084
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 2,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 3,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 4,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 9,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 11,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 13,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 14,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 15,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 16,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 17,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 18,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 19,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 20,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 21,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 22,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 23,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "РуАниме / DEEP",
-      "studio_key": "руаниме deep",
-      "title": "Удивительные девушки",
-      "title_key": "удивительные девушки",
-      "title_orig": null,
-      "aliases": [],
-      "season": 1,
-      "episode": 24,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 6751730,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Вечное царство богов",
-      "title_key": "вечное царство богов",
-      "title_orig": null,
-      "aliases": [
-        "vechnoe carstvo bogov sezon 1"
-      ],
-      "season": 1,
-      "episode": 76,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 59593
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Детектив уже мертв",
-      "title_key": "детектив уже мертв",
-      "title_orig": null,
-      "aliases": [
-        "detektiv uzhe mertv sezon 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Достойный небес",
-      "title_key": "достойный небес",
-      "title_orig": null,
-      "aliases": [
-        "dostojnyj nebes sezon 1"
-      ],
-      "season": 1,
-      "episode": 18,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 62618
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Король зверей и воинственный бог — Дендивайн",
-      "title_key": "король зверей и воинственный бог дендивайн",
-      "title_orig": null,
-      "aliases": [
-        "korol zverej i voinstvennyj bog dendivajn sezon 1"
-      ],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43339903",
-        "shikimori": 64344
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Магия вернувшегося должна быть особенной",
-      "title_key": "магия вернувшегося должна быть особенной",
-      "title_orig": null,
-      "aliases": [
-        "magija vernuvshegosja dolzhna byt osobennoj sezon 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 5425339,
-        "imdb": "tt28313387",
-        "shikimori": 54852
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Окутывая небеса",
-      "title_key": "окутывая небеса",
-      "title_orig": null,
-      "aliases": [
-        "okutyvaja nebesa sezon 1 2023 1080 hd"
-      ],
-      "season": 1,
-      "episode": 195,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 7679842,
-        "imdb": "tt27617390",
-        "shikimori": 51289
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Почтенный мастер всех миров",
-      "title_key": "почтенный мастер всех миров",
-      "title_orig": null,
-      "aliases": [
-        "pochtennyj master vseh mirov sezon 3"
-      ],
-      "season": 3,
-      "episode": 236,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Практикуя ци сто тысяч лет",
-      "title_key": "практикуя ци сто тысяч лет",
-      "title_orig": null,
-      "aliases": [
-        "praktikuja ci sto tysjach let sezon 1 2023 1080 hd"
-      ],
-      "season": 1,
-      "episode": 404,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 8870185,
-        "imdb": "tt28210907",
-        "shikimori": 54437
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Противостоящий Небесам",
-      "title_key": "противостоящий небесам",
-      "title_orig": null,
-      "aliases": [
-        "protivostojaschij nebesam sezon 1 2021 1080 hd"
-      ],
-      "season": 1,
-      "episode": 576,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4962868,
-        "imdb": "tt15816496",
-        "shikimori": 49448
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Сасаки и Пи",
-      "title_key": "сасаки и пи",
-      "title_orig": null,
-      "aliases": [
-        "sasaki i pi sezon 2"
-      ],
-      "season": 2,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 27524116,
-        "imdb": "tt27524116",
-        "shikimori": 52482
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "expected",
-      "studio": "Студийная Банда",
-      "studio_key": "студийная банда",
-      "title": "Сильнейшая ведьма в мире стартовала",
-      "title_key": "сильнейшая ведьма в мире стартовала",
-      "title_orig": null,
-      "aliases": [
-        "silnejshaja vedma v mire startovala sezon 1"
-      ],
-      "season": 1,
-      "episode": 12,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 14670340,
-        "imdb": "tt43691408",
-        "shikimori": 64084
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Творческая студия МИР",
-      "studio_key": "творческая студия мир",
-      "title": "Аватар: Семь убежищ",
-      "title_key": "аватар семь убежищ",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "fact",
-      "studio": "Творческая студия МИР",
-      "studio_key": "творческая студия мир",
-      "title": "Маска вермильона",
-      "title_key": "маска вермильона",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt41153966",
-        "shikimori": 61999
-      }
-    },
     {
       "date": "2026-12-24",
       "kind": "fact",
@@ -2960,22 +52,6 @@
       "type": "movie",
       "ids": {
         "shikimori": 46471
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Искажённая страна чудес: Эпизод Саванакло",
-      "title_key": "искаженная страна чудес эпизод саванакло",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "shikimori": 60348
       }
     },
     {
@@ -4092,26 +1168,6 @@
         "shikimori": 21,
         "tvdb": 392276,
         "tvmaze": 46065
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "fact",
-      "studio": "Silver AniAge",
-      "studio_key": "silver aniage",
-      "title": "Ледяная стена",
-      "title_key": "ледяная стена",
-      "title_orig": null,
-      "aliases": [
-        "ledjanaja stena"
-      ],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 13837656,
-        "imdb": "tt39123061",
-        "shikimori": 60852
       }
     },
     {
@@ -14272,6 +11328,62 @@
     },
     {
       "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "aliases": [
+        "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 60348
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Мой счастливый брак: Спецвыпуски",
+      "title_key": "мой счастливый брак спецвыпуски",
+      "title_orig": "Watashi no Shiawase na Kekkon Special",
+      "aliases": [
+        "Watashi no Shiawase na Kekkon Special"
+      ],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 61440
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
+      "aliases": [
+        "Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+      ],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-30",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14326,26 +11438,6 @@
         "kinopoisk": 4294422,
         "imdb": "tt13196080",
         "shikimori": 59088
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "expected",
-      "studio": "AniLiberty",
-      "studio_key": "aniliberty",
-      "title": "Фантазии Речных заводей",
-      "title_key": "фантазии речных заводей",
-      "title_orig": "Gensou Suikoden",
-      "aliases": [
-        "Gensou Suikoden"
-      ],
-      "season": null,
-      "episode": 13,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt42938834",
-        "shikimori": 61140
       }
     },
     {
@@ -14414,6 +11506,26 @@
       "type": "series",
       "ids": {
         "shikimori": 46471
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
+      "title_key": "эльф реинкарнатор достигший вершин магии стал живой легендой благодаря своей долгой жизни",
+      "title_orig": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "aliases": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15936722,
+        "imdb": "tt48276204",
+        "shikimori": 62978
       }
     },
     {
@@ -14597,6 +11709,82 @@
       "kind": "fact",
       "studio": "LostFilm",
       "studio_key": "lostfilm",
+      "title": "Новые похождения Клиффа Бута",
+      "title_key": "новые похождения клиффа бута",
+      "title_orig": "The Further Mis-Adventures of Cliff Booth",
+      "aliases": [
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "САС: Неизвестные герои",
+      "title_key": "сас неизвестные герои",
+      "title_orig": "SAS: Rogue Heroes",
+      "aliases": [
+        "SAS: Rogue Heroes"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4441587,
+        "imdb": "tt10405370",
+        "shikimori": null,
+        "tvdb": 368401,
+        "tvmaze": 43539
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Скрудж",
+      "title_key": "скрудж",
+      "title_orig": "Ebenezer",
+      "aliases": [
+        "Ebenezer"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Хорошая дочь",
+      "title_key": "хорошая дочь",
+      "title_orig": "The Good Daughter",
+      "aliases": [
+        "The Good Daughter"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 12395264,
+        "imdb": "tt31842126",
+        "shikimori": null,
+        "tvdb": 447848,
+        "tvmaze": 75488
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
       "title": "Эмили в Париже",
       "title_key": "эмили в париже",
       "title_orig": "Emily in Paris",
@@ -14679,48 +11867,12 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Стать единственным бессмертным в мире после катаклизма",
-      "title_key": "стать единственным бессмертным в мире после катаклизма",
-      "title_orig": "混在末日，独自成仙",
-      "aliases": [],
-      "season": null,
-      "episode": 16,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Стражи гробниц",
       "title_key": "стражи гробниц",
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
       "episode": 29,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 62218
-      }
-    },
-    {
-      "date": "2026-12-30",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Стражи гробниц",
-      "title_key": "стражи гробниц",
-      "title_orig": "大夏守墓人",
-      "aliases": [],
-      "season": null,
-      "episode": 30,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14753,6 +11905,26 @@
       "kind": "fact",
       "studio": "Silver AniAge",
       "studio_key": "silver aniage",
+      "title": "Ледяная стена",
+      "title_key": "ледяная стена",
+      "title_orig": null,
+      "aliases": [
+        "ledjanaja stena"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 13837656,
+        "imdb": "tt39123061",
+        "shikimori": 60852
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
       "title": "Свадьба светлячков",
       "title_key": "свадьба светлячков",
       "title_orig": null,
@@ -14767,6 +11939,24 @@
         "imdb": "tt39394153",
         "shikimori": 63293
       }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "Viruse Project",
+      "studio_key": "viruse project",
+      "title": "Крылья ужаса",
+      "title_key": "крылья ужаса",
+      "title_orig": "Wan Mi Wei Ji",
+      "aliases": [
+        "Wan Mi Wei Ji",
+        "Fists on a Plane: Wings of Dread",
+        "krylya uzhasa wan mi wei ji fists on a plane wings of dread 2026"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2026-12-30",
@@ -14791,12 +11981,70 @@
       "kind": "fact",
       "studio": "КОМНАТА ДИДИ",
       "studio_key": "комната диди",
+      "title": "Герб демонов / Demons' Crest",
+      "title_key": "герб демонов demons crest",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
       "title": "Искажённая страна чудес: Эпизод Саванакло / Disney Twisted-Wonderland 2",
       "title_key": "искаженная страна чудес эпизод саванакло disney twisted wonderland 2",
       "title_orig": null,
       "aliases": [],
       "season": null,
       "episode": 2,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Маска вермильона  / Shuiro no Kamen",
+      "title_key": "маска вермильона shuiro no kamen",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Операция: Семейка Ёдзакура 2. Часть 2",
+      "title_key": "операция семейка едзакура 2 часть 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 64503
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Шальной последний босс явился! / Yasei no Last Boss ga Arawareta!",
+      "title_key": "шальной последний босс явился yasei no last boss ga arawareta",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 12,
       "type": "series",
       "ids": {}
     },
@@ -14944,6 +12192,38 @@
     },
     {
       "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": "Ao no Hako TV2",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 60348
+      }
+    },
+    {
+      "date": "2026-12-31",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -14978,6 +12258,22 @@
         "kinopoisk": null,
         "imdb": "tt39673639",
         "shikimori": 62740
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "Kazoku Project",
+      "studio_key": "kazoku project",
+      "title": "Голубая шкатулка 2",
+      "title_key": "голубая шкатулка 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "shikimori": 61323
       }
     },
     {
@@ -15116,13 +12412,115 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 31,
+      "episode": 30,
       "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62218
       }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "Silver AniAge",
+      "studio_key": "silver aniage",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": null,
+      "aliases": [
+        "iskazhennaja strana chudes jepizod savanaklo"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 60348
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Чёрный факел / Black Torch",
+      "title_key": "черный факел black torch",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Чёрный факел / Black Torch",
+      "title_key": "черный факел black torch",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Чёрный факел / Black Torch",
+      "title_key": "черный факел black torch",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Чёрный факел / Black Torch",
+      "title_key": "черный факел black torch",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Чёрный факел / Black Torch",
+      "title_key": "черный факел black torch",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "РуАниме / DEEP",
+      "studio_key": "руаниме deep",
+      "title": "Замок начинающего владыки демонов",
+      "title_key": "замок начинающего владыки демонов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2026-12-31",
@@ -15236,6 +12634,24 @@
         "shikimori": 466,
         "tvdb": 392276,
         "tvmaze": 46065
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "title_key": "искаженная страна чудес эпизод саванакло",
+      "title_orig": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "aliases": [
+        "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw"
+      ],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 60348
       }
     },
     {
@@ -15442,7 +12858,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 17,
+      "episode": 16,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -16891,6 +14307,26 @@
     {
       "date": "2027-01-06",
       "kind": "expected",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Фантазии Речных заводей",
+      "title_key": "фантазии речных заводей",
+      "title_orig": "Gensou Suikoden",
+      "aliases": [
+        "Gensou Suikoden"
+      ],
+      "season": null,
+      "episode": 13,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt42938834",
+        "shikimori": 61140
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
       "title": "Искажённая страна чудес: Эпизод Саванакло",
@@ -16983,6 +14419,26 @@
     {
       "date": "2027-01-06",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
+      "title_key": "эльф реинкарнатор достигший вершин магии стал живой легендой благодаря своей долгой жизни",
+      "title_orig": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "aliases": [
+        "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+      ],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15936722,
+        "imdb": "tt48276204",
+        "shikimori": 62978
+      }
+    },
+    {
+      "date": "2027-01-06",
+      "kind": "expected",
       "studio": "Red Head Sound",
       "studio_key": "red head sound",
       "title": "Эмили в Париже",
@@ -17012,7 +14468,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 18,
+      "episode": 17,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17030,7 +14486,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 32,
+      "episode": 31,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17265,6 +14721,26 @@
       }
     },
     {
+      "date": "2027-01-06",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Эльф-реинкарнатор, достигший вершин магии, стал живой легендой благодаря своей долгой жизни",
+      "title_key": "эльф реинкарнатор достигший вершин магии стал живой легендой благодаря своей долгой жизни",
+      "title_orig": null,
+      "aliases": [
+        "jelf reinkarnator dostigshij vershin magii stal zhivoj legendoj blagodarja svoej dolgoj zhizni sezon 1"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15936722,
+        "imdb": "tt48276204",
+        "shikimori": 62978
+      }
+    },
+    {
       "date": "2027-01-07",
       "kind": "expected",
       "studio": "AnimeVost",
@@ -17299,6 +14775,8 @@
       "episode": 1,
       "type": "series",
       "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691466",
         "shikimori": 62808
       }
     },
@@ -17436,7 +14914,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 33,
+      "episode": 32,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17700,7 +15178,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 19,
+      "episode": 18,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -17743,9 +15221,11 @@
       "episode": 1,
       "type": "series",
       "ids": {
+        "kinopoisk": null,
+        "imdb": "tt48272557",
+        "shikimori": 64374,
         "tvdb": 479020,
-        "tvmaze": 96136,
-        "shikimori": 64374
+        "tvmaze": 96136
       }
     },
     {
@@ -18356,7 +15836,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 20,
+      "episode": 19,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18374,7 +15854,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 34,
+      "episode": 33,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18516,7 +15996,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 35,
+      "episode": 34,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -18698,7 +16178,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 21,
+      "episode": 20,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19140,7 +16620,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 22,
+      "episode": 21,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19158,7 +16638,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 36,
+      "episode": 35,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19264,7 +16744,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 37,
+      "episode": 36,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19426,7 +16906,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 23,
+      "episode": 22,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19635,44 +17115,12 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Континент силы и духа",
-      "title_key": "континент силы и духа",
-      "title_orig": "灵武大陆",
-      "aliases": [],
-      "season": null,
-      "episode": 254,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43615608",
-        "shikimori": 59410
-      }
-    },
-    {
-      "date": "2027-01-25",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Непревзойдённый духовный император",
       "title_key": "непревзойденный духовный император",
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
       "episode": 678,
-      "type": "series",
-      "ids": {}
-    },
-    {
-      "date": "2027-01-25",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Непревзойдённый духовный император",
-      "title_key": "непревзойденный духовный император",
-      "title_orig": "无上神帝",
-      "aliases": [],
-      "season": null,
-      "episode": 679,
       "type": "series",
       "ids": {}
     },
@@ -19705,24 +17153,6 @@
       "aliases": [],
       "season": null,
       "episode": 587,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4962868,
-        "imdb": "tt15816496",
-        "shikimori": 49448
-      }
-    },
-    {
-      "date": "2027-01-25",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Противостоящий небесам",
-      "title_key": "противостоящий небесам",
-      "title_orig": "逆天至尊",
-      "aliases": [],
-      "season": null,
-      "episode": 588,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -19872,7 +17302,7 @@
       "title_orig": "混在末日，独自成仙",
       "aliases": [],
       "season": null,
-      "episode": 24,
+      "episode": 23,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19890,7 +17320,7 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
-      "episode": 38,
+      "episode": 37,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -19996,6 +17426,24 @@
       "title_orig": "大夏守墓人",
       "aliases": [],
       "season": null,
+      "episode": 38,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62218
+      }
+    },
+    {
+      "date": "2027-01-28",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Стражи гробниц",
+      "title_key": "стражи гробниц",
+      "title_orig": "大夏守墓人",
+      "aliases": [],
+      "season": null,
       "episode": 39,
       "type": "series",
       "ids": {
@@ -20024,6 +17472,146 @@
         "shikimori": null,
         "tvdb": 408436,
         "tvmaze": 56778
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": "灵武大陆",
+      "aliases": [],
+      "season": null,
+      "episode": 254,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Лазурное наследие",
+      "title_key": "лазурное наследие",
+      "title_orig": "沧元图",
+      "aliases": [],
+      "season": null,
+      "episode": 114,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27497430",
+        "shikimori": 55655
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Некромант: Я катастрофа",
+      "title_key": "некромант я катастрофа",
+      "title_orig": "死灵法师！我即是天灾",
+      "aliases": [],
+      "season": null,
+      "episode": 52,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt37517738",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Непревзойдённый духовный император",
+      "title_key": "непревзойденный духовный император",
+      "title_orig": "无上神帝",
+      "aliases": [],
+      "season": null,
+      "episode": 679,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Пробуждение источника силы",
+      "title_key": "пробуждение источника силы",
+      "title_orig": "启运丹田：开局签到至尊丹田",
+      "aliases": [],
+      "season": null,
+      "episode": 49,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62526
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Противостоящий небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": "逆天至尊",
+      "aliases": [],
+      "season": null,
+      "episode": 588,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "火旺",
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2027-01-29",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Стать единственным бессмертным в мире после катаклизма",
+      "title_key": "стать единственным бессмертным в мире после катаклизма",
+      "title_orig": "混在末日，独自成仙",
+      "aliases": [],
+      "season": null,
+      "episode": 24,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": null
       }
     },
     {
