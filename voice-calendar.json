@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-31T06:26:00Z",
+  "generated_at": "2026-12-31T12:26:13Z",
   "rows": [
     {
       "date": "2026-12-24",
@@ -12177,6 +12177,24 @@
     {
       "date": "2026-12-31",
       "kind": "fact",
+      "studio": "AniBaza",
+      "studio_key": "anibaza",
+      "title": "Даже у студсовета есть косяки!",
+      "title_key": "даже у студсовета есть косяки",
+      "title_orig": "Seitokai ni mo Ana wa Aru!",
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43650242",
+        "shikimori": 61578
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
       "title": "Детектив уже мёртв",
@@ -12228,6 +12246,28 @@
     },
     {
       "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Псайрен",
+      "title_key": "псайрен",
+      "title_orig": "Psyren",
+      "aliases": [
+        "Psyren"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14212190,
+        "imdb": "tt39181351",
+        "shikimori": 63098,
+        "tvdb": 471609,
+        "tvmaze": 92733
+      }
+    },
+    {
+      "date": "2026-12-31",
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
@@ -12247,6 +12287,86 @@
     {
       "date": "2026-12-31",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "День",
+      "title_key": "день",
+      "title_orig": null,
+      "aliases": [
+        "The Day"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1235092,
+        "imdb": "tt6144672",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "День",
+      "title_key": "день",
+      "title_orig": null,
+      "aliases": [
+        "The Day"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1235092,
+        "imdb": "tt6144672",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "День",
+      "title_key": "день",
+      "title_orig": null,
+      "aliases": [
+        "The Day"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1235092,
+        "imdb": "tt6144672",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "День",
+      "title_key": "день",
+      "title_orig": null,
+      "aliases": [
+        "The Day"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1235092,
+        "imdb": "tt6144672",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
       "studio": "Kazoku Project",
       "studio_key": "kazoku project",
       "title": "Голубая шкатулка 2",
@@ -12258,6 +12378,50 @@
       "type": "series",
       "ids": {
         "shikimori": 61323
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Золотая секира",
+      "title_key": "золотая секира",
+      "title_orig": "Golden Axe",
+      "aliases": [
+        "Golden Axe"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5511699,
+        "imdb": "tt32149571",
+        "shikimori": null,
+        "tvdb": 449103,
+        "tvmaze": 76188
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Хорошая дочь",
+      "title_key": "хорошая дочь",
+      "title_orig": "The Good Daughter",
+      "aliases": [
+        "The Good Daughter"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 12395264,
+        "imdb": "tt31842126",
+        "shikimori": null,
+        "tvdb": 447848,
+        "tvmaze": 75488
       }
     },
     {
@@ -14846,6 +15010,24 @@
         "kinopoisk": 15936722,
         "imdb": "tt48276204",
         "shikimori": 62978
+      }
+    },
+    {
+      "date": "2027-01-07",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Отвага меча среди снегов",
+      "title_key": "отвага меча среди снегов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt39673639",
+        "shikimori": 62740
       }
     },
     {
