@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2027-01-01T12:26:44Z",
+  "generated_at": "2027-01-01T18:26:32Z",
   "rows": [
     {
       "date": "2026-12-25",
@@ -10833,24 +10833,6 @@
       }
     },
     {
-      "date": "2026-12-30",
-      "kind": "fact",
-      "studio": "полукрекеры",
-      "studio_key": "полукрекеры",
-      "title": "Отель Хазбин",
-      "title_key": "отель хазбин",
-      "title_orig": null,
-      "aliases": [],
-      "season": 2,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 1322678,
-        "imdb": "tt7216636",
-        "shikimori": null
-      }
-    },
-    {
       "date": "2026-12-31",
       "kind": "fact",
       "studio": "AniBaza",
@@ -11030,6 +11012,78 @@
         "kinopoisk": null,
         "imdb": "tt39673639",
         "shikimori": 62740
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Безупречный мир",
+      "title_key": "безупречный мир",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 289,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5357385,
+        "imdb": "tt14986786",
+        "shikimori": 47405
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Безупречный мир",
+      "title_key": "безупречный мир",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 290,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5357385,
+        "imdb": "tt14986786",
+        "shikimori": 47405
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Восставший против неба",
+      "title_key": "восставший против неба",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 40,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27517921",
+        "shikimori": 55745
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Звёздные врата",
+      "title_key": "звездные врата",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53629278",
+        "shikimori": 62748
       }
     },
     {
@@ -11863,6 +11917,28 @@
     {
       "date": "2027-01-01",
       "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons Crest",
+      "aliases": [
+        "Demons Crest"
+      ],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
       "studio": "ColdFilm",
       "studio_key": "coldfilm",
       "title": "Близнец",
@@ -12107,6 +12183,138 @@
       "episode": 18,
       "type": "series",
       "ids": {}
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Жестокие игры",
+      "title_key": "жестокие игры",
+      "title_orig": "Cruel Intentions",
+      "aliases": [
+        "Cruel Intentions"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 466527,
+        "imdb": "tt0339968",
+        "shikimori": null,
+        "tvdb": 397950,
+        "tvmaze": 67928
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Золотая секира",
+      "title_key": "золотая секира",
+      "title_orig": "Golden Axe",
+      "aliases": [
+        "Golden Axe"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 5511699,
+        "imdb": "tt32149571",
+        "shikimori": null,
+        "tvdb": 449103,
+        "tvmaze": 76188
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "САС: Неизвестные герои",
+      "title_key": "сас неизвестные герои",
+      "title_orig": "SAS: Rogue Heroes",
+      "aliases": [
+        "SAS: Rogue Heroes"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4441587,
+        "imdb": "tt10405370",
+        "shikimori": null,
+        "tvdb": 368401,
+        "tvmaze": 43539
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Третий лишний: Мультсериал",
+      "title_key": "третий лишний мультсериал",
+      "title_orig": "Ted: The Animated Series",
+      "aliases": [
+        "Ted: The Animated Series"
+      ],
+      "season": 1,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 7918857,
+        "imdb": "tt36881756",
+        "shikimori": null,
+        "tvdb": 463501,
+        "tvmaze": 84576
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Хорошая дочь",
+      "title_key": "хорошая дочь",
+      "title_orig": "The Good Daughter",
+      "aliases": [
+        "The Good Daughter"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 12395264,
+        "imdb": "tt31842126",
+        "shikimori": null,
+        "tvdb": 447848,
+        "tvmaze": 75488
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Чудовище внутри меня",
+      "title_key": "чудовище внутри меня",
+      "title_orig": "The Beast in Me",
+      "aliases": [
+        "The Beast in Me"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9167314,
+        "imdb": "tt31974367",
+        "shikimori": null,
+        "tvdb": 448245,
+        "tvmaze": 75701
+      }
     },
     {
       "date": "2027-01-01",
@@ -12398,6 +12606,24 @@
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62526
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "полукрекеры",
+      "studio_key": "полукрекеры",
+      "title": "Отель Хазбин",
+      "title_key": "отель хазбин",
+      "title_orig": null,
+      "aliases": [],
+      "season": 2,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1322678,
+        "imdb": "tt7216636",
+        "shikimori": null
       }
     },
     {
@@ -14437,6 +14663,42 @@
       }
     },
     {
+      "date": "2027-01-07",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
+      "title": "Замок владыки демонов Судати",
+      "title_key": "замок владыки демонов судати",
+      "title_orig": null,
+      "aliases": [
+        "zamok vladyki demonov sudati sezon 1"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691488",
+        "shikimori": 64467
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Я перевоплотилась в пухлую злодейку, и по какой-то причине мной оказался одержим последний босс-принц",
+      "title_key": "я перевоплотилась в пухлую злодейку и по какой то причине мной оказался одержим последний босс принц",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 63476
+      }
+    },
+    {
       "date": "2027-01-08",
       "kind": "expected",
       "studio": "AnimeVost",
@@ -14517,6 +14779,44 @@
         "imdb": "tt43691472",
         "shikimori": 63174
       }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": "Demons' Crest",
+      "aliases": [
+        "Demons' Crest"
+      ],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045,
+        "tvdb": 471128,
+        "tvmaze": 95047
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "FumoDub",
+      "studio_key": "fumodub",
+      "title": "Наводнившие мир зомби не нападают только на меня",
+      "title_key": "наводнившие мир зомби не нападают только на меня",
+      "title_orig": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "aliases": [
+        "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+      ],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2027-01-08",
