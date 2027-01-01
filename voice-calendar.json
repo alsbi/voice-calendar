@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2027-01-01T00:26:26Z",
+  "generated_at": "2027-01-01T06:25:58Z",
   "rows": [
     {
       "date": "2026-12-25",
@@ -11731,6 +11731,20 @@
         "imdb": null,
         "shikimori": 62734
       }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Цикл историй: Межсезонье и сезон монстров — История деяний: Огр Карэн",
+      "title_key": "цикл историй межсезонье и сезон монстров история деяний огр карэн",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {}
     },
     {
       "date": "2027-01-01",
