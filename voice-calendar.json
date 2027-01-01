@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2027-01-01T06:25:58Z",
+  "generated_at": "2027-01-01T12:26:44Z",
   "rows": [
     {
       "date": "2026-12-25",
@@ -11717,6 +11717,26 @@
       "kind": "expected",
       "studio": "Студийная Банда",
       "studio_key": "студийная банда",
+      "title": "Звёздные врата",
+      "title_key": "звездные врата",
+      "title_orig": null,
+      "aliases": [
+        "zvezdnye vrata sezon 1"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53629278",
+        "shikimori": 62748
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "expected",
+      "studio": "Студийная Банда",
+      "studio_key": "студийная банда",
       "title": "Странники духовного мира",
       "title_key": "странники духовного мира",
       "title_orig": null,
@@ -11842,6 +11862,204 @@
     },
     {
       "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Близнец",
+      "title_key": "близнец",
+      "title_orig": null,
+      "aliases": [
+        "The Twin"
+      ],
+      "season": 1,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1318867,
+        "imdb": "tt6710454",
+        "shikimori": null,
+        "tvdb": 447578,
+        "tvmaze": 75360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Близнец",
+      "title_key": "близнец",
+      "title_orig": null,
+      "aliases": [
+        "The Twin"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1318867,
+        "imdb": "tt6710454",
+        "shikimori": null,
+        "tvdb": 447578,
+        "tvmaze": 75360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Близнец",
+      "title_key": "близнец",
+      "title_orig": null,
+      "aliases": [
+        "The Twin"
+      ],
+      "season": 1,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1318867,
+        "imdb": "tt6710454",
+        "shikimori": null,
+        "tvdb": 447578,
+        "tvmaze": 75360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Близнец",
+      "title_key": "близнец",
+      "title_orig": null,
+      "aliases": [
+        "The Twin"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1318867,
+        "imdb": "tt6710454",
+        "shikimori": null,
+        "tvdb": 447578,
+        "tvmaze": 75360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Близнец",
+      "title_key": "близнец",
+      "title_orig": null,
+      "aliases": [
+        "The Twin"
+      ],
+      "season": 1,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1318867,
+        "imdb": "tt6710454",
+        "shikimori": null,
+        "tvdb": 447578,
+        "tvmaze": 75360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Близнец",
+      "title_key": "близнец",
+      "title_orig": null,
+      "aliases": [
+        "The Twin"
+      ],
+      "season": 1,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1318867,
+        "imdb": "tt6710454",
+        "shikimori": null,
+        "tvdb": 447578,
+        "tvmaze": 75360
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Долина соблазна",
+      "title_key": "долина соблазна",
+      "title_orig": null,
+      "aliases": [
+        "P-Valley"
+      ],
+      "season": 3,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1220026,
+        "imdb": "tt9340526",
+        "shikimori": null,
+        "tvdb": 356405,
+        "tvmaze": 19678
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Король Фриско",
+      "title_key": "король фриско",
+      "title_orig": null,
+      "aliases": [
+        "Frisco King"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 8251366,
+        "imdb": "tt37196475",
+        "shikimori": null,
+        "tvdb": 464494,
+        "tvmaze": 85216
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Шершни",
+      "title_key": "шершни",
+      "title_orig": null,
+      "aliases": [
+        "Yellowjackets"
+      ],
+      "season": 4,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 1321182,
+        "imdb": "tt11041332",
+        "shikimori": null,
+        "tvdb": 399731,
+        "tvmaze": 36672
+      }
+    },
+    {
+      "date": "2027-01-01",
       "kind": "expected",
       "studio": "FumoDub",
       "studio_key": "fumodub",
@@ -11861,6 +12079,34 @@
         "tvdb": 471128,
         "tvmaze": 95047
       }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 17,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "HighHopes",
+      "studio_key": "highhopes",
+      "title": "Слава любой ценой",
+      "title_key": "слава любой ценой",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 18,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2027-01-01",
