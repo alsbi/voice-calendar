@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2027-01-02T06:26:31Z",
+  "generated_at": "2027-01-02T12:26:28Z",
   "rows": [
     {
       "date": "2026-12-26",
@@ -9333,7 +9333,9 @@
       "ids": {
         "kinopoisk": 1235092,
         "imdb": "tt6144672",
-        "shikimori": null
+        "shikimori": null,
+        "tvdb": 476597,
+        "tvmaze": 91281
       }
     },
     {
@@ -9353,7 +9355,9 @@
       "ids": {
         "kinopoisk": 1235092,
         "imdb": "tt6144672",
-        "shikimori": null
+        "shikimori": null,
+        "tvdb": 476597,
+        "tvmaze": 91281
       }
     },
     {
@@ -9373,7 +9377,9 @@
       "ids": {
         "kinopoisk": 1235092,
         "imdb": "tt6144672",
-        "shikimori": null
+        "shikimori": null,
+        "tvdb": 476597,
+        "tvmaze": 91281
       }
     },
     {
@@ -9393,7 +9399,9 @@
       "ids": {
         "kinopoisk": 1235092,
         "imdb": "tt6144672",
-        "shikimori": null
+        "shikimori": null,
+        "tvdb": 476597,
+        "tvmaze": 91281
       }
     },
     {
@@ -10107,6 +10115,112 @@
     {
       "date": "2027-01-01",
       "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Звёздные врата",
+      "title_key": "звездные врата",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53629278",
+        "shikimori": 62748
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Лазурное наследие",
+      "title_key": "лазурное наследие",
+      "title_orig": null,
+      "aliases": [],
+      "season": 3,
+      "episode": 41,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27497430",
+        "shikimori": 55655
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Наводнившие мир зомби не нападают только на меня",
+      "title_key": "наводнившие мир зомби не нападают только на меня",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt47597385",
+        "shikimori": 57990
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
+      "studio": "AniStar",
+      "studio_key": "anistar",
+      "title": "Я перевоплотилась в пухлую злодейку, и по какой-то причине мной оказался одержим последний босс-принц",
+      "title_key": "я перевоплотилась в пухлую злодейку и по какой то причине мной оказался одержим последний босс принц",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63476
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Герб демонов",
@@ -10786,6 +10900,26 @@
     },
     {
       "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniLiberty",
+      "studio_key": "aniliberty",
+      "title": "Наводнившие мир зомби не нападают только на меня",
+      "title_key": "наводнившие мир зомби не нападают только на меня",
+      "title_orig": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "aliases": [
+        "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt47597385",
+        "shikimori": 57990
+      }
+    },
+    {
+      "date": "2027-01-02",
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
@@ -10835,6 +10969,82 @@
     {
       "date": "2027-01-02",
       "kind": "fact",
+      "studio": "AniSquad",
+      "studio_key": "anisquad",
+      "title": "Последний Серафим",
+      "title_key": "последний серафим",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 916108,
+        "imdb": "tt4584326",
+        "shikimori": 26243
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniSquad",
+      "studio_key": "anisquad",
+      "title": "Последний Серафим",
+      "title_key": "последний серафим",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 916108,
+        "imdb": "tt4584326",
+        "shikimori": 26243
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Замок владыки демонов Судати",
+      "title_key": "замок владыки демонов судати",
+      "title_orig": "Sudachi no Maoujou",
+      "aliases": [
+        "Sudachi no Maoujou"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691488",
+        "shikimori": 64467
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Звёздные врата",
+      "title_key": "звездные врата",
+      "title_orig": "Xing Men",
+      "aliases": [
+        "Xing Men"
+      ],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt53629278",
+        "shikimori": 62748
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
       "title": "Наводнившие мир зомби не нападают только на меня",
@@ -10873,6 +11083,50 @@
     {
       "date": "2027-01-02",
       "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Доктор Фостер",
+      "title_key": "доктор фостер",
+      "title_orig": null,
+      "aliases": [
+        "Doctor Foster"
+      ],
+      "season": 3,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 927671,
+        "imdb": "tt4602768",
+        "shikimori": null,
+        "tvdb": 299845,
+        "tvmaze": 3142
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "ColdFilm",
+      "studio_key": "coldfilm",
+      "title": "Доктор Фостер",
+      "title_key": "доктор фостер",
+      "title_orig": null,
+      "aliases": [
+        "Doctor Foster"
+      ],
+      "season": 3,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 927671,
+        "imdb": "tt4602768",
+        "shikimori": null,
+        "tvdb": 299845,
+        "tvmaze": 3142
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
       "studio": "FRONDA STUDIO",
       "studio_key": "fronda studio",
       "title": "Саундтрек № 2",
@@ -10906,6 +11160,72 @@
         "kinopoisk": 1049190,
         "imdb": "tt6994582",
         "shikimori": 33654
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "САС: Неизвестные герои",
+      "title_key": "сас неизвестные герои",
+      "title_orig": "SAS: Rogue Heroes",
+      "aliases": [
+        "SAS: Rogue Heroes"
+      ],
+      "season": 2,
+      "episode": 3,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4441587,
+        "imdb": "tt10405370",
+        "shikimori": null,
+        "tvdb": 368401,
+        "tvmaze": 43539
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Хорошая дочь",
+      "title_key": "хорошая дочь",
+      "title_orig": "The Good Daughter",
+      "aliases": [
+        "The Good Daughter"
+      ],
+      "season": 1,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 12395264,
+        "imdb": "tt31842126",
+        "shikimori": null,
+        "tvdb": 447848,
+        "tvmaze": 75488
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "LostFilm",
+      "studio_key": "lostfilm",
+      "title": "Чудовище внутри меня",
+      "title_key": "чудовище внутри меня",
+      "title_orig": "The Beast in Me",
+      "aliases": [
+        "The Beast in Me"
+      ],
+      "season": 1,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 9167314,
+        "imdb": "tt31974367",
+        "shikimori": null,
+        "tvdb": 448245,
+        "tvmaze": 75701
       }
     },
     {
@@ -11031,6 +11351,286 @@
         "imdb": "tt28210907",
         "shikimori": 54437
       }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы / Mashle",
+      "title_key": "магия и мускулы mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 3,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 9,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 10,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 11,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "КОМНАТА ДИДИ",
+      "studio_key": "комната диди",
+      "title": "Магия и мускулы: Экзамен на звание Вестника Бога / Mashle",
+      "title_key": "магия и мускулы экзамен на звание вестника бога mashle",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 12,
+      "type": "series",
+      "ids": {}
     },
     {
       "date": "2027-01-02",
@@ -11815,12 +12415,44 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Континент силы и духа",
+      "title_key": "континент силы и духа",
+      "title_orig": "灵武大陆",
+      "aliases": [],
+      "season": null,
+      "episode": 247,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43615608",
+        "shikimori": 59410
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Непревзойдённый духовный император",
       "title_key": "непревзойденный духовный император",
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
       "episode": 671,
+      "type": "series",
+      "ids": {}
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Непревзойдённый духовный император",
+      "title_key": "непревзойденный духовный император",
+      "title_orig": "无上神帝",
+      "aliases": [],
+      "season": null,
+      "episode": 672,
       "type": "series",
       "ids": {}
     },
@@ -11853,6 +12485,24 @@
       "aliases": [],
       "season": null,
       "episode": 580,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 4962868,
+        "imdb": "tt15816496",
+        "shikimori": 49448
+      }
+    },
+    {
+      "date": "2027-01-04",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Противостоящий небесам",
+      "title_key": "противостоящий небесам",
+      "title_orig": "逆天至尊",
+      "aliases": [],
+      "season": null,
+      "episode": 581,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -13142,7 +13792,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 247,
+      "episode": 248,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -13173,6 +13823,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Лазурное наследие",
+      "title_key": "лазурное наследие",
+      "title_orig": "沧元图",
+      "aliases": [],
+      "season": null,
+      "episode": 111,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt27497430",
+        "shikimori": 55655
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Некромант: Я катастрофа",
       "title_key": "некромант я катастрофа",
       "title_orig": "死灵法师！我即是天灾",
@@ -13191,12 +13859,30 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Некромант: Я катастрофа",
+      "title_key": "некромант я катастрофа",
+      "title_orig": "死灵法师！我即是天灾",
+      "aliases": [],
+      "season": null,
+      "episode": 50,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt37517738",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Непревзойдённый духовный император",
       "title_key": "непревзойденный духовный император",
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 672,
+      "episode": 673,
       "type": "series",
       "ids": {}
     },
@@ -13223,12 +13909,30 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Пробуждение источника силы",
+      "title_key": "пробуждение источника силы",
+      "title_orig": "启运丹田：开局签到至尊丹田",
+      "aliases": [],
+      "season": null,
+      "episode": 46,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62526
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Противостоящий небесам",
       "title_key": "противостоящий небесам",
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 581,
+      "episode": 582,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -13330,6 +14034,22 @@
         "kinopoisk": null,
         "imdb": "tt48281893",
         "shikimori": 63476
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
+      "title": "Путешествие к бессмертию 5",
+      "title_key": "путешествие к бессмертию 5",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 32,
+      "type": "series",
+      "ids": {
+        "shikimori": 63240
       }
     },
     {
@@ -13789,6 +14509,26 @@
     {
       "date": "2027-01-11",
       "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Замок владыки демонов Судати",
+      "title_key": "замок владыки демонов судати",
+      "title_orig": "Sudachi no Maoujou",
+      "aliases": [
+        "Sudachi no Maoujou"
+      ],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt43691488",
+        "shikimori": 64467
+      }
+    },
+    {
+      "date": "2027-01-11",
+      "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
       "title": "Континент силы и духа",
@@ -13796,7 +14536,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 248,
+      "episode": 249,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -13814,7 +14554,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 673,
+      "episode": 674,
       "type": "series",
       "ids": {}
     },
@@ -13846,7 +14586,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 582,
+      "episode": 583,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -14202,7 +14942,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 249,
+      "episode": 250,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14220,7 +14960,7 @@
       "title_orig": "沧元图",
       "aliases": [],
       "season": null,
-      "episode": 111,
+      "episode": 112,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14251,12 +14991,30 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Некромант: Я катастрофа",
+      "title_key": "некромант я катастрофа",
+      "title_orig": "死灵法师！我即是天灾",
+      "aliases": [],
+      "season": null,
+      "episode": 51,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt37517738",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-15",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Непревзойдённый духовный император",
       "title_key": "непревзойденный духовный император",
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 674,
+      "episode": 675,
       "type": "series",
       "ids": {}
     },
@@ -14270,7 +15028,7 @@
       "title_orig": "启运丹田：开局签到至尊丹田",
       "aliases": [],
       "season": null,
-      "episode": 46,
+      "episode": 47,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14288,7 +15046,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 583,
+      "episode": 584,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -14558,7 +15316,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 250,
+      "episode": 251,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14576,7 +15334,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 675,
+      "episode": 676,
       "type": "series",
       "ids": {}
     },
@@ -14608,7 +15366,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 584,
+      "episode": 585,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -14930,7 +15688,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 251,
+      "episode": 252,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14948,7 +15706,7 @@
       "title_orig": "沧元图",
       "aliases": [],
       "season": null,
-      "episode": 112,
+      "episode": 113,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14966,7 +15724,7 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 50,
+      "episode": 52,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -14984,7 +15742,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 676,
+      "episode": 677,
       "type": "series",
       "ids": {}
     },
@@ -14998,7 +15756,7 @@
       "title_orig": "启运丹田：开局签到至尊丹田",
       "aliases": [],
       "season": null,
-      "episode": 47,
+      "episode": 48,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15016,7 +15774,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 585,
+      "episode": 586,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -15248,7 +16006,7 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 252,
+      "episode": 253,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15266,7 +16024,7 @@
       "title_orig": "无上神帝",
       "aliases": [],
       "season": null,
-      "episode": 677,
+      "episode": 678,
       "type": "series",
       "ids": {}
     },
@@ -15298,7 +16056,7 @@
       "title_orig": "逆天至尊",
       "aliases": [],
       "season": null,
-      "episode": 586,
+      "episode": 587,
       "type": "series",
       "ids": {
         "kinopoisk": 4962868,
@@ -15598,48 +16356,12 @@
       "title_orig": "灵武大陆",
       "aliases": [],
       "season": null,
-      "episode": 253,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt43615608",
-        "shikimori": 59410
-      }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Континент силы и духа",
-      "title_key": "континент силы и духа",
-      "title_orig": "灵武大陆",
-      "aliases": [],
-      "season": null,
       "episode": 254,
       "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": "tt43615608",
         "shikimori": 59410
-      }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Лазурное наследие",
-      "title_key": "лазурное наследие",
-      "title_orig": "沧元图",
-      "aliases": [],
-      "season": null,
-      "episode": 113,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt27497430",
-        "shikimori": 55655
       }
     },
     {
@@ -15670,45 +16392,13 @@
       "title_orig": "死灵法师！我即是天灾",
       "aliases": [],
       "season": null,
-      "episode": 51,
+      "episode": 53,
       "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": "tt37517738",
         "shikimori": null
       }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Некромант: Я катастрофа",
-      "title_key": "некромант я катастрофа",
-      "title_orig": "死灵法师！我即是天灾",
-      "aliases": [],
-      "season": null,
-      "episode": 52,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": "tt37517738",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Непревзойдённый духовный император",
-      "title_key": "непревзойденный духовный император",
-      "title_orig": "无上神帝",
-      "aliases": [],
-      "season": null,
-      "episode": 678,
-      "type": "series",
-      "ids": {}
     },
     {
       "date": "2027-01-29",
@@ -15734,48 +16424,12 @@
       "title_orig": "启运丹田：开局签到至尊丹田",
       "aliases": [],
       "season": null,
-      "episode": 48,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 62526
-      }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Пробуждение источника силы",
-      "title_key": "пробуждение источника силы",
-      "title_orig": "启运丹田：开局签到至尊丹田",
-      "aliases": [],
-      "season": null,
       "episode": 49,
       "type": "series",
       "ids": {
         "kinopoisk": null,
         "imdb": null,
         "shikimori": 62526
-      }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Противостоящий небесам",
-      "title_key": "противостоящий небесам",
-      "title_orig": "逆天至尊",
-      "aliases": [],
-      "season": null,
-      "episode": 587,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 4962868,
-        "imdb": "tt15816496",
-        "shikimori": 49448
       }
     },
     {
