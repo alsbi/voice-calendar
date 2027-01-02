@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2027-01-02T00:28:37Z",
+  "generated_at": "2027-01-02T06:26:31Z",
   "rows": [
     {
       "date": "2026-12-26",
@@ -43,24 +43,6 @@
       "kind": "fact",
       "studio": "AniDUB",
       "studio_key": "anidub",
-      "title": "Герб демонов",
-      "title_key": "герб демонов",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 14411898,
-        "imdb": "tt41054228",
-        "shikimori": 63045
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
       "title": "Некий ITEM тёмной стороны",
       "title_key": "некий item темной стороны",
       "title_orig": null,
@@ -90,24 +72,6 @@
         "kinopoisk": null,
         "imdb": "tt39394153",
         "shikimori": 63293
-      }
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Семейный план",
-      "title_key": "семейный план",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5436874,
-        "imdb": "tt31510539",
-        "shikimori": null
       }
     },
     {
@@ -3340,42 +3304,6 @@
         "kinopoisk": null,
         "imdb": "tt41153966",
         "shikimori": 61999
-      }
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Твоё поле",
-      "title_key": "твое поле",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 10368718,
-        "imdb": "tt44981510",
-        "shikimori": null
-      }
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "fact",
-      "studio": "AniDUB",
-      "studio_key": "anidub",
-      "title": "Хороший партнер",
-      "title_key": "хороший партнер",
-      "title_orig": null,
-      "aliases": [],
-      "season": null,
-      "episode": null,
-      "type": "movie",
-      "ids": {
-        "kinopoisk": 5900587,
-        "imdb": "tt32840498",
-        "shikimori": null
       }
     },
     {
@@ -10750,6 +10678,94 @@
     },
     {
       "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Герб демонов",
+      "title_key": "герб демонов",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 14411898,
+        "imdb": "tt41054228",
+        "shikimori": 63045
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Семейный план",
+      "title_key": "семейный план",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5436874,
+        "imdb": "tt31510539",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Твоё поле",
+      "title_key": "твое поле",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 10368718,
+        "imdb": "tt44981510",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Хороший партнер",
+      "title_key": "хороший партнер",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5900587,
+        "imdb": "tt32840498",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AniDUB",
+      "studio_key": "anidub",
+      "title": "Я перевоплотилась в пухлую злодейку, и по какой-то причине мной оказался одержим последний босс-принц",
+      "title_key": "я перевоплотилась в пухлую злодейку и по какой то причине мной оказался одержим последний босс принц",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "shikimori": 63476
+      }
+    },
+    {
+      "date": "2027-01-02",
       "kind": "expected",
       "studio": "AniLiberty",
       "studio_key": "aniliberty",
@@ -10818,6 +10834,26 @@
     },
     {
       "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Наводнившие мир зомби не нападают только на меня",
+      "title_key": "наводнившие мир зомби не нападают только на меня",
+      "title_orig": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+      "aliases": [
+        "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": "tt47597385",
+        "shikimori": 57990
+      }
+    },
+    {
+      "date": "2027-01-02",
       "kind": "expected",
       "studio": "AnimeVost",
       "studio_key": "animevost",
@@ -10832,6 +10868,26 @@
       "type": "series",
       "ids": {
         "shikimori": 63476
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "FRONDA STUDIO",
+      "studio_key": "fronda studio",
+      "title": "Саундтрек № 2",
+      "title_key": "саундтрек 2",
+      "title_orig": null,
+      "aliases": [
+        "saundtrek 2"
+      ],
+      "season": null,
+      "episode": null,
+      "type": "movie",
+      "ids": {
+        "kinopoisk": 5416033,
+        "imdb": null,
+        "shikimori": null
       }
     },
     {
