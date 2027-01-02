@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2027-01-02T12:26:28Z",
+  "generated_at": "2027-01-02T18:26:31Z",
   "rows": [
     {
       "date": "2026-12-26",
@@ -11007,6 +11007,26 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "За гранью времени",
+      "title_key": "за гранью времени",
+      "title_orig": "Guangyin Zhi Wai",
+      "aliases": [
+        "Guangyin Zhi Wai"
+      ],
+      "season": null,
+      "episode": 55,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 62340
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Замок владыки демонов Судати",
       "title_key": "замок владыки демонов судати",
       "title_orig": "Sudachi no Maoujou",
@@ -11047,6 +11067,26 @@
       "kind": "fact",
       "studio": "AnimeVost",
       "studio_key": "animevost",
+      "title": "Кот и дракон",
+      "title_key": "кот и дракон",
+      "title_orig": "Neko to Ryuu 2nd Season",
+      "aliases": [
+        "Neko to Ryuu 2nd Season"
+      ],
+      "season": 2,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13142099,
+        "imdb": "tt41278620",
+        "shikimori": 61048
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
       "title": "Наводнившие мир зомби не нападают только на меня",
       "title_key": "наводнившие мир зомби не нападают только на меня",
       "title_orig": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
@@ -11060,6 +11100,24 @@
         "kinopoisk": null,
         "imdb": "tt47597385",
         "shikimori": 57990
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "fact",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Я перевоплотилась в пухлую злодейку, и по какой-то причине мной оказался одержим последний босс-принц",
+      "title_key": "я перевоплотилась в пухлую злодейку и по какой то причине мной оказался одержим последний босс принц",
+      "title_orig": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+      "aliases": [
+        "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu"
+      ],
+      "season": null,
+      "episode": 1,
+      "type": "series",
+      "ids": {
+        "shikimori": 63476
       }
     },
     {
@@ -11291,24 +11349,6 @@
       "aliases": [],
       "season": null,
       "episode": 1,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15768721,
-        "imdb": null,
-        "shikimori": 61563
-      }
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Король десяти тысяч фаз",
-      "title_key": "король десяти тысяч фаз",
-      "title_orig": "万相之王",
-      "aliases": [],
-      "season": null,
-      "episode": 4,
       "type": "series",
       "ids": {
         "kinopoisk": 15768721,
@@ -11893,6 +11933,24 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Великий король Мунму",
+      "title_key": "великий король мунму",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 14,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13929050,
+        "imdb": "tt42152429",
+        "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Драконий жемчуг: Супер — Бирус",
       "title_key": "драконий жемчуг супер бирус",
       "title_orig": null,
@@ -12060,6 +12118,24 @@
         "shikimori": null,
         "tvdb": 364439,
         "tvmaze": 41632
+      }
+    },
+    {
+      "date": "2027-01-03",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 4,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
       }
     },
     {
@@ -13963,6 +14039,24 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
+      "title": "Пылающий огонь",
+      "title_key": "пылающий огонь",
+      "title_orig": "火旺",
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": null,
+        "imdb": null,
+        "shikimori": 59637
+      }
+    },
+    {
+      "date": "2027-01-08",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
       "title": "Стать единственным бессмертным в мире после катаклизма",
       "title_key": "стать единственным бессмертным в мире после катаклизма",
       "title_orig": "混在末日，独自成仙",
@@ -14041,6 +14135,22 @@
       "kind": "expected",
       "studio": "AniMaunt",
       "studio_key": "animaunt",
+      "title": "Кот и дракон 2",
+      "title_key": "кот и дракон 2",
+      "title_orig": null,
+      "aliases": [],
+      "season": null,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "shikimori": 65025
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AniMaunt",
+      "studio_key": "animaunt",
       "title": "Путешествие к бессмертию 5",
       "title_key": "путешествие к бессмертию 5",
       "title_orig": null,
@@ -14070,6 +14180,26 @@
         "tvdb": 472221,
         "tvmaze": 96135,
         "shikimori": 63215
+      }
+    },
+    {
+      "date": "2027-01-09",
+      "kind": "expected",
+      "studio": "AnimeVost",
+      "studio_key": "animevost",
+      "title": "Кот и дракон",
+      "title_key": "кот и дракон",
+      "title_orig": "Neko to Ryuu 2nd Season",
+      "aliases": [
+        "Neko to Ryuu 2nd Season"
+      ],
+      "season": 2,
+      "episode": 2,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 13142099,
+        "imdb": "tt41278620",
+        "shikimori": 61048
       }
     },
     {
@@ -14269,24 +14399,6 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Король десяти тысяч фаз",
-      "title_key": "король десяти тысяч фаз",
-      "title_orig": "万相之王",
-      "aliases": [],
-      "season": null,
-      "episode": 5,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15768721,
-        "imdb": null,
-        "shikimori": 61563
-      }
-    },
-    {
-      "date": "2027-01-09",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -14452,6 +14564,24 @@
         "kinopoisk": 8251366,
         "imdb": "tt37196475",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-10",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 5,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
       }
     },
     {
@@ -15064,7 +15194,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 8,
+      "episode": 9,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15165,24 +15295,6 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Король десяти тысяч фаз",
-      "title_key": "король десяти тысяч фаз",
-      "title_orig": "万相之王",
-      "aliases": [],
-      "season": null,
-      "episode": 6,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15768721,
-        "imdb": null,
-        "shikimori": 61563
-      }
-    },
-    {
-      "date": "2027-01-16",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -15252,6 +15364,24 @@
         "kinopoisk": 8251366,
         "imdb": "tt37196475",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-17",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 6,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
       }
     },
     {
@@ -15792,7 +15922,7 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 9,
+      "episode": 10,
       "type": "series",
       "ids": {
         "kinopoisk": null,
@@ -15875,24 +16005,6 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Король десяти тысяч фаз",
-      "title_key": "король десяти тысяч фаз",
-      "title_orig": "万相之王",
-      "aliases": [],
-      "season": null,
-      "episode": 7,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15768721,
-        "imdb": null,
-        "shikimori": 61563
-      }
-    },
-    {
-      "date": "2027-01-23",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -15942,6 +16054,24 @@
         "kinopoisk": 8251366,
         "imdb": "tt37196475",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-24",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 7,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
       }
     },
     {
@@ -16460,24 +16590,6 @@
       "title_orig": "火旺",
       "aliases": [],
       "season": null,
-      "episode": 10,
-      "type": "series",
-      "ids": {
-        "kinopoisk": null,
-        "imdb": null,
-        "shikimori": 59637
-      }
-    },
-    {
-      "date": "2027-01-29",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
-      "title": "Пылающий огонь",
-      "title_key": "пылающий огонь",
-      "title_orig": "火旺",
-      "aliases": [],
-      "season": null,
       "episode": 11,
       "type": "series",
       "ids": {
@@ -16579,24 +16691,6 @@
       "kind": "expected",
       "studio": "Ruchime",
       "studio_key": "ruchime",
-      "title": "Король десяти тысяч фаз",
-      "title_key": "король десяти тысяч фаз",
-      "title_orig": "万相之王",
-      "aliases": [],
-      "season": null,
-      "episode": 8,
-      "type": "series",
-      "ids": {
-        "kinopoisk": 15768721,
-        "imdb": null,
-        "shikimori": 61563
-      }
-    },
-    {
-      "date": "2027-01-30",
-      "kind": "expected",
-      "studio": "Ruchime",
-      "studio_key": "ruchime",
       "title": "Переворот военного движения 7",
       "title_key": "переворот военного движения 7",
       "title_orig": "武动乾坤 第七季",
@@ -16646,6 +16740,24 @@
         "kinopoisk": 8251366,
         "imdb": "tt37196475",
         "shikimori": null
+      }
+    },
+    {
+      "date": "2027-01-31",
+      "kind": "expected",
+      "studio": "Ruchime",
+      "studio_key": "ruchime",
+      "title": "Король десяти тысяч фаз",
+      "title_key": "король десяти тысяч фаз",
+      "title_orig": "万相之王",
+      "aliases": [],
+      "season": null,
+      "episode": 8,
+      "type": "series",
+      "ids": {
+        "kinopoisk": 15768721,
+        "imdb": null,
+        "shikimori": 61563
       }
     },
     {
